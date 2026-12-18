@@ -15,7 +15,7 @@ window.BEEF_CONFIG = {
    * Die bestehende index.html ergänzt bei "beef.casino"
    * automatisch das HTTPS-Protokoll.
    */
-  casinoUrl: "beef.casino",
+  casinoUrl: "https://beefway6tower.com/ce2521953",
 
   /*
    * Bilder
