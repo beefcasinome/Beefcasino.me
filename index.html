@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Beef Casino — Lobby</title>
+<style>
+:root{--bg:#101319;--panel:#181e29;--line:#303847;--muted:#97a3b6;--text:#f6f7fa;--accent:#ff9454;--side:232px;--green:#b8e4c6;--gold:#e7c574}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.6 Arial,Helvetica,sans-serif}
+button,input,select{font:inherit}
+button{cursor:pointer;color:inherit}
+a{color:inherit;text-decoration:none}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.icon{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+.sidebar{position:fixed;inset:0 auto 0 0;width:var(--side);background:var(--panel);border-right:1px solid var(--line);z-index:30;display:flex;flex-direction:column;transition:width .2s}
+.side-head{height:96px;position:relative;padding:0 22px;display:flex;align-items:center;flex-shrink:0}
+.side-brand{font-weight:800;font-size:16px;letter-spacing:-.5px;white-space:nowrap}
+.side-brand small{display:block;font-size:9px;color:var(--muted);letter-spacing:2px;margin-top:4px}
+.toggle{position:absolute;right:-17px;top:31px;width:34px;height:34px;padding:0;display:grid;place-items:center;border:1px solid #445067;border-radius:50%;background:#242d3d;box-shadow:0 3px 12px #0005}
+.toggle .icon{width:17px;height:17px}
+nav{padding:4px 12px;flex:1;overflow:auto}
+.nav-caption{padding:20px 12px 9px;color:#79889e;font-size:9px;letter-spacing:1.6px;text-transform:uppercase}
+.nav-button{display:flex;align-items:center;gap:12px;width:100%;padding:11px 12px;margin:3px 0;border:0;border-radius:6px;background:none;color:#a8b4c7;text-align:left;font-size:12px;white-space:nowrap}
+.nav-button:hover{background:#ffffff05;color:white}
+.nav-button.active{background:#283243;color:white;box-shadow:inset 2px 0 var(--accent)}
+.side-bottom{padding:20px 22px;border-top:1px solid var(--line)}
+.contact-label{font-size:9px;letter-spacing:1.5px;color:var(--muted);text-transform:uppercase}
+.socials{display:flex;gap:9px;margin:12px 0}
+.social{width:34px;height:34px;display:grid;place-items:center;border:1px solid var(--line);border-radius:6px;background:none;padding:0}
+.social .icon{width:17px;height:17px}
+#social-instagram{background:linear-gradient(135deg,#743bc5,#c12b87 48%,#ed744b 80%,#f8ca69);color:white;border-color:#ffffff26}
+select{background:var(--panel);color:#c4ccda;border:1px solid var(--line);border-radius:5px;font-size:11px;padding:7px;width:100%}
+main{margin-left:var(--side);padding:0 34px 30px 38px;transition:margin-left .2s}
+.page{max-width:1440px;margin:auto}
+.header{height:160px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #242c39;margin-bottom:26px;gap:20px}
+.header-note{font-size:11px;color:var(--muted);display:flex;align-items:center;gap:9px}
+.dot{width:6px;height:6px;border-radius:50%;background:#7ddba7}
+.main-logo{width:min(49vw,530px);height:136px;display:flex;align-items:center;justify-content:flex-end}
+.main-logo img{max-width:100%;max-height:100%;object-fit:contain}
+.logo-fallback{font-size:clamp(30px,4vw,54px);letter-spacing:-2px;font-weight:900}
+.logo-fallback span{color:var(--accent)}
+.view{display:none}.view.active{display:block}
+.hero{display:grid;grid-template-columns:1.08fr .92fr;min-height:420px;background:#1b2230;border:1px solid #333c4d;border-radius:10px;overflow:hidden}
+.hero-copy{padding:42px 0 35px 38px}
+.eyebrow{font-size:9px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(38px,4.7vw,67px);line-height:1.04;letter-spacing:-2.5px;margin:20px 0;font-weight:800}
+h1 em{font-style:normal;color:var(--accent)}
+h2{font-size:23px;letter-spacing:-.6px;line-height:1.25;margin:0}
+h3{font-size:14px;margin:0 0 10px}
+p{color:var(--muted);font-size:13px;margin:12px 0}
+.hero-copy p{max-width:440px;line-height:1.8}
+.primary{display:flex;align-items:center;justify-content:space-between;gap:20px;width:100%;max-width:510px;min-height:82px;padding:22px 24px;margin:25px 0 10px;background:var(--accent);color:#15171c;border:0;border-radius:7px;font-size:24px;font-weight:800;transition:background .2s,transform .2s,box-shadow .2s}
+.primary:hover{background:#ffa873;transform:translateY(-2px);box-shadow:0 8px 22px #0003}
+.fine{font-size:10px;color:#8997ac;line-height:1.7}
+.hero-art{padding:30px 25px 30px 18px;display:flex;justify-content:center;align-items:center;min-width:0}
+.hero-art img{width:100%;max-height:360px;object-fit:contain;object-position:right center}
+.image-warning{padding:24px;border:1px dashed #4b5b73;font-size:12px;color:var(--muted)}
+.profile-strip{display:grid;grid-template-columns:1.25fr repeat(3,1fr);border:1px solid var(--line);border-radius:8px;background:var(--panel);margin-top:24px}
+.profile-item{padding:20px;border-right:1px solid var(--line)}
+.profile-item:last-child{border-right:0}
+.profile-item small{display:block;color:var(--muted);font-size:9px;margin-bottom:5px}
+.profile-item strong{font-size:19px;letter-spacing:-.4px}
+.rating{display:flex;align-items:center;gap:12px}
+.rating-number{color:#b8d8c4}
+.rating-number small{display:inline;font-size:11px}
+.rating-copy{font-size:10px;color:#b3c5bc}
+.rating-copy a{display:block;margin-top:4px;font-size:9px;text-decoration:underline;color:#91a39a}
+.section{margin-top:32px}
+.section-heading{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:17px}
+.text-button{display:inline-flex;align-items:center;gap:7px;border:0;background:none;padding:4px 0;font-size:11px;color:#b6c2d5}
+.text-button:hover{color:var(--accent)}
+.payments-box{padding:21px 22px;background:var(--panel);border:1px solid var(--line);border-radius:8px;margin-top:22px}
+.payment-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:13px}
+.logo-chip{display:flex;align-items:center;justify-content:center;min-width:108px;min-height:55px;padding:10px 14px;border:1px solid #ffffff15;border-radius:7px;background:#f7f8fa}
+.logo-chip img{width:88px;height:30px;object-fit:contain}
+.logo-chip .logo-label{color:#24334a;font-size:11px;font-weight:700;text-align:center}
+.logo-chip.logo-missing{background:#202939;border-color:var(--line)}
+.logo-chip.logo-missing .logo-label{color:#ccd5e3}
+.types{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line);border-radius:8px;overflow:hidden}
+.type{display:flex;align-items:center;gap:12px;min-height:72px;padding:14px;background:var(--panel);border:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:left;color:#b4c1d4;font-size:11px}
+.type .icon{width:25px;height:25px;color:#8395b2}
+.type:hover,.type.selected{background:#263247;color:white}
+.type.selected .icon{color:var(--accent)}
+.sport-panel{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.sport-copy{padding:32px}
+.sport-copy h2{margin:12px 0;font-size:30px}
+.sport-copy .primary{font-size:16px;min-height:55px;max-width:310px;padding:16px 20px}
+.sport-graphic{background:#192536;display:flex;align-items:center;justify-content:center;padding:22px;min-width:0}
+.sport-graphic svg{width:100%;max-width:440px;height:auto}
+.feature-image{width:100%;height:100%;max-height:390px;object-fit:contain}
+.games{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:13px}
+.game{min-width:0}
+.cover{position:relative;display:block;width:100%;aspect-ratio:4/5;overflow:hidden;border-radius:8px;border:1px solid #394457;background:#263046;padding:0;text-align:left;isolation:isolate;transition:transform .2s,box-shadow .2s,border-color .2s}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.cover:hover{transform:translateY(-3px);border-color:#657692;box-shadow:0 10px 24px #0004}
+.cover:hover img{transform:scale(1.05)}
+.cover:after{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,#00000005 15%,#070a1040 45%,#07090fea 83%,#07090f 100%)}
+.cover-caption{position:absolute;left:15px;right:12px;bottom:16px;z-index:2}
+.cover-caption strong{display:block;font-size:15px;line-height:1.25;color:white;text-shadow:0 2px 8px #000}
+.cover-caption span{display:block;font-size:9px;margin-top:5px;color:#bbc5d5}
+.cover-number{position:absolute;top:12px;left:12px;font-size:9px;letter-spacing:2px;color:#ffffffaa;z-index:2}
+.cover-fallback{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(135deg,var(--tone),#171e2b)}
+.cover-fallback .icon{width:70px;height:70px;color:#cad5e6;opacity:.45;stroke-width:1}
+.play{display:flex;align-items:center;justify-content:space-between;width:100%;padding:11px 2px;border:0;background:none;font-size:11px;color:#b7c2d4}
+.play:hover{color:var(--accent)}
+.editorial{margin-top:30px;padding:25px 0;border-top:1px solid var(--line)}
+.pro-con,.split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.pro-con{margin-top:23px}
+.pro-con h3{font-size:10px;text-transform:uppercase;letter-spacing:1.3px;color:var(--muted)}
+.bullet-row{display:flex;gap:10px;align-items:flex-start;padding:8px 0;color:#c5cedc;font-size:12px}
+.bullet-row .icon{width:16px;height:16px;margin-top:2px;color:#8497b0}
+#advantages .bullet-row,#advantages .bullet-row .icon{color:var(--green)}
+.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.info-block{border-top:1px solid #38445a;padding:18px 0}
+.info-block p{font-size:12px}
+.panel{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.vip-accent{border-top-color:var(--gold)}
+.vip-accent h3{color:var(--gold)}
+.vip-panel{border-color:#e7c57455;background:linear-gradient(135deg,#242332,#181e29)}
+.vip-panel h3,.vip-panel .eyebrow{color:var(--gold)}
+.provider-ribbon{padding:18px 0;margin-top:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.provider-names{display:flex;flex-wrap:wrap;gap:10px 24px;color:#b8c4d6;font-size:12px;font-weight:700;margin-top:12px}
+.provider-logos{gap:10px}
+.provider-logos .logo-chip{min-width:128px}
+.data-grid{display:grid;grid-template-columns:repeat(3,1fr);border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+.datum{padding:22px;border-bottom:1px solid var(--line);min-width:0}
+.datum small{display:block;color:var(--muted);font-size:10px;margin-bottom:6px}
+.datum strong{font-size:15px;overflow-wrap:anywhere}
+.search-row{display:flex;gap:12px;align-items:center;margin:20px 0}
+.search-row input{width:100%;max-width:430px;padding:13px 15px;background:var(--panel);color:white;border:1px solid var(--line);border-radius:7px}
+.help-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.help-links a{padding:12px 16px;border:1px solid #45536a;border-radius:6px;color:#d5deeb;font-size:12px}
+.help-links a:hover{background:#263247}
+details{padding:17px 0;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:13px}
+footer{margin-top:35px;padding-top:23px;border-top:1px solid var(--line);font-size:10px;color:#8290a5}
+footer p{font-size:10px}
+.footer-line{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer button{border:0;background:none;padding:0;color:inherit;font-size:10px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);padding:16px 22px;background:#283447;border:1px solid #526581;border-radius:8px;z-index:60;max-width:calc(100% - 30px);font-size:12px;box-shadow:0 8px 35px #0007}
+.backdrop{display:none}
+[hidden]{display:none!important}
+.bonus-feature{display:grid;grid-template-columns:1fr 1fr;background:var(--panel);border:1px solid var(--line);border-radius:9px;overflow:hidden}
+.bonus-copy{padding:28px}
+.bonus-copy h2{margin-top:12px}
+.bonus-art{display:flex;align-items:center;justify-content:center;padding:22px;background:linear-gradient(135deg,#35293a,#222b40);min-height:300px;min-width:0}
+.bonus-art svg{width:100%;max-width:400px;height:auto}
+.quick-facts{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+.quick-fact{padding:7px 12px;border:1px solid #b8e4c629;background:#b8e4c609;border-radius:6px;font-size:11px;color:var(--green)}
+.trust-section{padding:22px;background:#151b25;border:1px solid var(--line);border-radius:8px}
+.trust-list{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+.trust-card{display:flex;align-items:center;justify-content:center;min-width:140px;min-height:76px;padding:14px;border:1px solid #354159;border-radius:7px;background:#1c2534}
+.trust-card img{width:110px;height:44px;object-fit:contain}
+.trust-card span{font-size:12px;color:#c7d2e4}
+.trust-card:hover{border-color:#7687a2}
+body.collapsed{--side:72px}
+.collapsed .side-brand,.collapsed .nav-label,.collapsed .nav-caption,.collapsed .contact-label,.collapsed select{display:none}
+.collapsed nav{padding:5px 10px}
+.collapsed .nav-button{justify-content:center;padding:12px 0}
+.collapsed .side-bottom{padding:18px 0}
+.collapsed .socials{flex-direction:column;align-items:center;margin:0}
+.collapsed .toggle .icon{transform:rotate(180deg)}
+@media(max-width:1150px){
+.games{grid-template-columns:repeat(4,minmax(0,1fr))}
+.types{grid-template-columns:repeat(3,minmax(0,1fr))}
+.profile-strip{grid-template-columns:repeat(2,1fr)}
+.profile-item:nth-child(2){border-right:0}
+.profile-item:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.hero-copy{padding-left:28px}
+}
+@media(max-width:800px){
+body,body.collapsed{--side:72px}
+main{padding:0 18px 25px 26px}
+.sidebar .side-brand,.sidebar .nav-label,.sidebar .nav-caption,.sidebar .contact-label,.sidebar select{display:none}
+.sidebar nav{padding:5px 10px}
+.sidebar .nav-button{justify-content:center;padding:12px 0}
+.sidebar .side-bottom{padding:18px 0}
+.sidebar .socials{flex-direction:column;align-items:center;margin:0}
+.sidebar .toggle .icon{transform:rotate(180deg)}
+.sidebar.open{width:232px}
+.sidebar.open .side-brand,.sidebar.open .nav-label,.sidebar.open .nav-caption,.sidebar.open .contact-label,.sidebar.open select{display:block}
+.sidebar.open .nav-button{justify-content:flex-start;padding:11px 12px}
+.sidebar.open .side-bottom{padding:20px 22px}
+.sidebar.open .socials{flex-direction:row;margin:12px 0}
+.sidebar.open .toggle .icon{transform:none}
+.backdrop.open{display:block;position:fixed;inset:0;background:#0009;z-index:29}
+.header{height:130px}
+.header-note{display:none}
+.main-logo{margin-left:auto;width:min(100%,460px);height:110px}
+.hero{grid-template-columns:1fr;min-height:0}
+.hero-copy{padding:30px}
+.hero-art{padding:0 24px 24px}
+.hero-art img{max-height:230px;object-position:center}
+h1{font-size:49px}
+.games{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sport-panel,.split,.bonus-feature{grid-template-columns:1fr}
+.sport-graphic{min-height:210px}
+.bonus-art{min-height:240px}
+.feature-image{max-height:300px}
+.type{flex-direction:column;justify-content:center;text-align:center;gap:7px;min-height:87px;padding:10px 5px}
+.data-grid{grid-template-columns:1fr 1fr}
+.info-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+main{padding-left:24px;padding-right:13px}
+.header{height:110px}
+.main-logo{height:90px}
+.hero-copy{padding:24px 20px}
+h1{font-size:37px;letter-spacing:-1.6px}
+.primary{font-size:21px;padding:22px 18px}
+.hero-art img{max-height:180px}
+.games{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cover-caption{left:10px;right:9px;bottom:12px}
+.cover-caption strong{font-size:13px}
+.type{font-size:9px}
+.profile-item{padding:16px 12px}
+.profile-item strong{font-size:17px}
+.rating{gap:8px}
+.rating-copy{font-size:9px}
+.payments-box{padding:18px 15px}
+.info-grid,.pro-con,.data-grid{grid-template-columns:1fr}
+.panel,.sport-copy,.bonus-copy{padding:20px}
+.sport-copy h2{font-size:25px}
+.section-heading h2{font-size:20px}
+.section-heading .text-button{font-size:10px}
+.logo-chip{min-width:94px;padding:9px}
+.logo-chip img{width:75px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="backdrop" id="backdrop"></div>
+<aside class="sidebar" id="sidebar">
+  <div class="side-head">
+    <div class="side-brand">Beefcasino.me<small>CASINO LOBBY</small></div>
+    <button class="toggle" id="toggle" aria-controls="navigation" aria-expanded="true" aria-label="Menü einklappen"></button>
+  </div>
+  <nav id="navigation" aria-label="Hauptnavigation"></nav>
+  <div class="side-bottom">
+    <div class="contact-label" data-t="contact"></div>
+    <div class="socials">
+      <button class="social" id="social-x" aria-label="X / Twitter"></button>
+      <button class="social" id="social-instagram" aria-label="Instagram"></button>
+    </div>
+    <select id="language" aria-label="Sprache / Language">
+      <option value="de">Deutsch</option>
+      <option value="en">English</option>
+    </select>
+  </div>
+</aside>
+
+<main><div class="page">
+  <header class="header">
+    <div class="header-note"><span class="dot"></span><span data-t="header"></span></div>
+    <div class="main-logo">
+      <img id="brand-image" alt="Beef Casino">
+      <div class="logo-fallback" id="brand-fallback" hidden>Beefcasino<span>.me</span></div>
+    </div>
+  </header>
+
+  <section class="view active" id="view-home">
+    <div class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow" data-t="heroLabel"></div>
+        <h1 data-t="heroTitle"></h1>
+        <p data-t="heroText"></p>
+        <button class="primary" data-go="casino"><span data-t="casinoButton"></span><span class="arrow"></span></button>
+        <div class="fine" data-t="heroFine"></div>
+      </div>
+      <div class="hero-art">
+        <img id="hero-image" alt="Beef Casino">
+        <div class="image-warning" id="hero-warning" hidden></div>
+      </div>
+    </div>
+
+    <div class="profile-strip">
+      <div class="profile-item rating">
+        <strong class="rating-number">7,6<small> / 10</small></strong>
+        <div class="rating-copy">
+          <span data-t="ratingLabel"></span><br><span data-t="ratingLevel"></span>
+          <a href="https://de.casino.guru/beef-casino-rezensionen" target="_blank" rel="noopener noreferrer">Casino Guru ↗</a>
+        </div>
+      </div>
+      <div class="profile-item"><small data-t="gamesLabel"></small><strong>13.000</strong></div>
+      <div class="profile-item"><small data-t="founded"></small><strong>2025</strong></div>
+      <div class="profile-item"><small data-t="liveAvailability"></small><strong>24 / 7</strong></div>
+    </div>
+
+    <div class="quick-facts">
+      <span class="quick-fact" data-t="providerCount"></span>
+      <span class="quick-fact" data-t="supportAvailability"></span>
+    </div>
+
+    <section class="payments-box">
+      <h3 data-t="payments"></h3>
+      <div class="payment-list" id="home-payments"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading"><h2 data-t="typesHeading"></h2><span class="eyebrow">15 CATEGORIES</span></div>
+      <div class="types" id="home-types"></div>
+      <p class="fine" data-t="typesNote"></p>
+    </section>
+
+    <section class="section" id="home-sport"></section>
+
+    <section class="section">
+      <div class="section-heading">
+        <h2 data-t="gamesHeading"></h2>
+        <button class="text-button" data-view="games"><span data-t="allGames"></span> ↗</button>
+      </div>
+      <div class="games" id="home-games"></div>
+    </section>
+
+    <section class="editorial">
+      <div class="section-heading">
+        <h2 data-t="whyHeading"></h2>
+        <button class="text-button" data-view="facts"><span data-t="factsButton"></span> ↗</button>
+      </div>
+      <p data-t="overview"></p>
+      <div class="pro-con">
+        <div><h3 data-t="strengths"></h3><div id="advantages"></div></div>
+        <div><h3 data-t="consider"></h3><div id="considerations"></div></div>
+      </div>
+    </section>
+
+    <section class="info-grid">
+      <div class="info-block vip-accent">
+        <h3 data-t="vipTitle"></h3><p data-t="vipText"></p>
+        <button class="text-button" data-view="bonus"><span data-t="more"></span> ↗</button>
+      </div>
+      <div class="info-block">
+        <h3 data-t="shopTitle"></h3><p data-t="shopText"></p>
+        <button class="text-button" data-view="bonus"><span data-t="more"></span> ↗</button>
+      </div>
+      <div class="info-block"><h3 data-t="mobileTitle"></h3><p data-t="mobileText"></p></div>
+    </section>
+
+    <section class="editorial">
+      <h2 data-t="selectionTitle"></h2>
+      <p data-t="selectionText"></p>
+      <div class="info-grid section">
+        <div class="info-block"><h3 data-t="slotsTitle"></h3><p data-t="slotsText"></p></div>
+        <div class="info-block"><h3 data-t="liveTitle"></h3><p data-t="liveText"></p></div>
+        <div class="info-block">
+          <h3 data-t="providersTitle"></h3><p data-t="providersText"></p>
+          <button class="text-button" data-view="facts"><span data-t="providersButton"></span> ↗</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="provider-ribbon">
+      <div class="eyebrow" data-t="providerLabel"></div>
+      <div class="provider-names provider-logos" id="home-providers"></div>
+    </section>
+
+    <section class="section" id="home-bonus"></section>
+
+    <section class="trust-section section" id="trust-section" hidden>
+      <h3 data-t="trustTitle"></h3>
+      <div class="trust-list" id="trust-list"></div>
+      <p class="fine" data-t="trustNote"></p>
+    </section>
+  </section>
+
+  <section class="view" id="view-games">
+    <div class="section-heading"><h2 data-t="catalogue"></h2><span class="fine" id="active-category"></span></div>
+    <div class="search-row">
+      <span id="search-icon"></span>
+      <input id="search" type="search">
+      <button class="text-button" id="reset" data-t="reset"></button>
+    </div>
+    <div class="games" id="catalogue-games"></div>
+    <p id="empty" hidden data-t="empty"></p>
+    <section class="section">
+      <h2 data-t="typesHeading"></h2>
+      <div class="types section" id="catalogue-types"></div>
+    </section>
+    <section class="panel section">
+      <div class="eyebrow">RETURN TO PLAYER</div>
+      <h3 style="margin-top:12px" data-t="rtpTitle"></h3>
+      <p data-t="rtpText"></p>
+    </section>
+  </section>
+
+  <section class="view" id="view-sport">
+    <div id="sport-content"></div>
+    <div class="info-grid section">
+      <div class="info-block"><h3 data-t="preMatchTitle"></h3><p data-t="preMatchText"></p></div>
+      <div class="info-block"><h3 data-t="liveBetTitle"></h3><p data-t="liveBetText"></p></div>
+      <div class="info-block"><h3 data-t="oddsTitle"></h3><p data-t="oddsText"></p></div>
+    </div>
+  </section>
+
+  <section class="view" id="view-facts">
+    <h2 data-t="factsTitle"></h2>
+    <div class="data-grid section" id="data-grid"></div>
+    <section class="editorial">
+      <h2 data-t="providersTitle"></h2>
+      <div class="provider-names provider-logos" id="all-providers"></div>
+      <p class="fine" data-t="providerNote"></p>
+    </section>
+    <section class="section">
+      <h2 data-t="payments"></h2><div class="payment-list" id="all-payments"></div>
+    </section>
+    <section class="split section">
+      <div class="panel"><h3 data-t="liveTitle"></h3><p data-t="liveText"></p></div>
+      <div class="panel"><h3 data-t="mobileTitle"></h3><p data-t="mobileText"></p></div>
+    </section>
+    <section class="panel section">
+      <h3 data-t="regionTitle"></h3>
+      <p data-t="regionText"></p>
+    </section>
+  </section>
+
+  <section class="view" id="view-bonus">
+    <h2 data-t="bonusTitle"></h2>
+    <div class="section" id="bonus-content"></div>
+    <div class="info-grid section">
+      <div class="info-block vip-accent"><h3 data-t="vipTitle"></h3><p data-t="vipText"></p></div>
+      <div class="info-block"><h3 data-t="shopTitle"></h3><p data-t="shopText"></p></div>
+      <div class="info-block"><h3 data-t="eventsTitle"></h3><p data-t="eventsText"></p></div>
+    </div>
+    <section class="panel vip-panel section">
+      <div class="eyebrow">VIP / RAKEBACK</div>
+      <h3 style="margin-top:12px" data-t="rakebackTitle"></h3>
+      <p id="rakeback-copy"></p>
+      <button class="text-button" data-go="casino"><span data-t="more"></span> ↗</button>
+    </section>
+    <div class="editorial">
+      <h3 data-t="socialTitle"></h3><p data-t="socialText"></p>
+      <button class="text-button" data-go="x">X / Twitter ↗</button>
+    </div>
+    <details><summary data-t="bonusQuestion"></summary><p data-t="bonusAnswer"></p></details>
+  </section>
+
+  <section class="view" id="view-support">
+    <h2 data-t="supportTitle"></h2>
+    <p data-t="supportAvailability"></p>
+    <div class="split section">
+      <div class="panel">
+        <h3 data-t="chatTitle"></h3><p data-t="chatText"></p>
+        <button class="text-button" data-go="casino"><span data-t="supportButton"></span> ↗</button>
+      </div>
+      <div class="panel">
+        <h3 data-t="emailTitle"></h3><p data-t="emailText"></p>
+        <button class="text-button" data-go="casino"><span data-t="supportButton"></span> ↗</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="view-safety">
+    <h2 data-t="safetyTitle"></h2>
+    <div class="panel section">
+      <div class="eyebrow">18+</div><p data-t="safetyText"></p>
+      <div class="pro-con">
+        <div><h3 data-t="limitsTitle"></h3><p data-t="limitsText"></p></div>
+        <div><h3 data-t="helpTitle"></h3><p data-t="helpText"></p></div>
+      </div>
+      <div class="help-links">
+        <a href="https://www.check-dein-spiel.de/hilfe-fuer-spieler/" target="_blank" rel="noopener noreferrer">Check dein Spiel ↗</a>
+        <a href="https://www.gambleaware.org/tools-and-support/" target="_blank" rel="noopener noreferrer">GambleAware ↗</a>
+      </div>
+      <p class="fine" data-t="helpRegion"></p>
+    </div>
+    <div class="editorial"><h3 data-t="licenceTitle"></h3><p data-t="licenceText"></p></div>
+  </section>
+
+  <footer>
+    <div class="footer-line">
+      <span>Copyright © 2026 Beef Casino</span>
+      <button data-view="bonus">Beef Casino Bonus</button>
+      <button data-view="games">Slots</button>
+      <button data-view="facts">Mobile</button>
+      <button data-view="safety" data-t="safetyTitle"></button>
+      <span>18+</span>
+    </div>
+    <p data-t="disclosure"></p>
+  </footer>
+</div></main>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+/* ==========================================================
+   EINSTELLUNGEN
+   Dieser ganze window.BEEF_CONFIG-Block kann später unverändert
+   nach config.js ausgelagert werden.
+   Original-Logos selbst in die angegebenen Ordner legen.
+   Leere Angaben werden nicht durch erfundene Daten ersetzt.
+   ========================================================== */
+window.BEEF_CONFIG = window.BEEF_CONFIG || {
+  casinoUrl: "",
+  sportUrl: "",
+  xUrl: "",
+  instagramUrl: "",
+  headerLogo: "images/BeefCasino.PNG",
+  heroImage: "images/Platzhalter-Logo-1.png",
+  bonusImage: "images/bonus.webp",
+  sportImage: "images/sportwetten.webp",
+  geoCountries: [],
+  languages: ["Deutsch", "Englisch", "Russisch"],
+  currencies: [],
+  rakebackText: {
+    de: "",
+    en: ""
+  },
+  slotUrls: {
+    "le-bandit": "",
+    "gates-of-olympus": "",
+    "great-rhino-megaways": "",
+    "lollipop": "",
+    "20-super-hot": "",
+    "mines": "",
+    "roulette": "",
+    "blackjack": "",
+    "baccarat": "",
+    "live-roulette": ""
+  },
+  gameImages: {
+    "le-bandit": "images/L-E-B-A-N-D-I-T.png",
+    "gates-of-olympus": "images/G-A-T-E-S-O-F-O-L-Y-M-P-U-S.png",
+    "great-rhino-megaways": "images/G-R-E-A-T-R-H-I-N-O-M-E-G-A-W-A-Y-S.png",
+    "lollipop": "images/L-O-L-L-I-P-O-P.png",
+    "20-super-hot": "images/2-0-S-U-P-E-R-H-O-T.png",
+    "mines": "images/M-I-N-E-S.png",
+    "roulette": "images/R-O-U-L-E-T-T-E.png",
+    "blackjack": "images/B-L-A-C-K-J-A-C-K.png",
+    "baccarat": "images/B-A-C-C-A-R-A-T.png",
+    "live-roulette": "images/L-I-V-E-R-O-U-L-E-T-T-E.png"
+  },
+  payments: [
+    {name:"Blik", image:"images/payments/blik.svg"},
+    {name:"Open Banking", image:"images/payments/open-banking.svg"},
+    {name:"Visa", image:"images/payments/visa.svg"},
+    {name:"Mastercard", image:"images/payments/mastercard.svg"},
+    {name:"Apple Pay", image:"images/payments/apple-pay.svg"},
+    {name:"Google Pay", image:"images/payments/google-pay.svg"},
+    {name:"paysafecard", image:"images/payments/paysafecard.svg"},
+    {name:"Skrill", image:"images/payments/skrill.svg"},
+    {name:"Neteller", image:"images/payments/neteller.svg"},
+    {name:"Rapid Transfer", image:"images/payments/rapid-transfer.svg"},
+    {name:"Flexepin", image:"images/payments/flexepin.svg"},
+    {name:"MiFinity", image:"images/payments/mifinity.svg"},
+    {name:"Jeton Wallet", image:"images/payments/jeton-wallet.svg"},
+    {name:"Trustly", image:"images/payments/trustly.svg"},
+    {name:"eps", image:"images/payments/eps.svg"},
+    {name:"Crypto", image:"images/payments/crypto.svg"},
+    {name:"Binance Pay", image:"images/payments/binance-pay.svg"}
+  ],
+  providerLogos: {
+    "Nolimit City":"images/providers/nolimit-city.svg",
+    "Novomatic":"images/providers/novomatic.svg",
+    "Pragmatic Play":"images/providers/pragmatic-play.svg",
+    "NetEnt":"images/providers/netent.svg",
+    "Evolution":"images/providers/evolution.svg",
+    "Hacksaw Gaming":"images/providers/hacksaw-gaming.svg",
+    "Microgaming":"images/providers/microgaming.svg",
+    "Play’n GO":"images/providers/playn-go.svg",
+    "Red Tiger":"images/providers/red-tiger.svg",
+    "Big Time Gaming":"images/providers/big-time-gaming.svg",
+    "Yggdrasil":"images/providers/yggdrasil.svg",
+    "Relax Gaming":"images/providers/relax-gaming.svg",
+    "Push Gaming":"images/providers/push-gaming.svg",
+    "Quickspin":"images/providers/quickspin.svg",
+    "ELK Studios":"images/providers/elk-studios.svg",
+    "Thunderkick":"images/providers/thunderkick.svg",
+    "BGaming":"images/providers/bgaming.svg",
+    "Betsoft":"images/providers/betsoft.svg",
+    "Amusnet":"images/providers/amusnet.svg",
+    "3 Oaks Gaming":"images/providers/3-oaks-gaming.svg",
+    "AvatarUX":"images/providers/avatarux.svg"
+  },
+  /* Nur aktivieren, wenn Nachweis UND Logonutzung geklärt sind.
+     evidenceUrl muss auf den passenden externen Nachweis zeigen.
+     Diese Logos werden nicht als eigene Auszeichnung ausgegeben. */
+  trustBadges: [
+    {name:"CGA", image:"images/trust/cga.svg", evidenceUrl:"", confirmed:false},
+    {name:"Mr. Gamble", image:"images/trust/mr-gamble.svg", evidenceUrl:"", confirmed:false},
+    {name:"AskGamblers", image:"images/trust/askgamblers.svg", evidenceUrl:"", confirmed:false}
+  ]
+};
+/* ENDE EINSTELLUNGEN */
+
+const CONFIG=window.BEEF_CONFIG;
+const GAMES=[
+{id:"le-bandit",name:"Le Bandit",provider:"Hacksaw Gaming",category:"slots",tone:"#514735"},
+{id:"gates-of-olympus",name:"Gates of Olympus",provider:"Pragmatic Play",category:"slots",tone:"#3e3d62"},
+{id:"great-rhino-megaways",name:"Great Rhino Megaways",provider:"Pragmatic Play",category:"slots",tone:"#375445"},
+{id:"lollipop",name:"Lollipop",provider:"Slots",category:"slots",tone:"#613d59"},
+{id:"20-super-hot",name:"20 Super Hot",provider:"Slots",category:"slots",tone:"#63382e"},
+{id:"mines",name:"Mines",provider:"Instant games",category:"instant",tone:"#314f69"},
+{id:"roulette",name:"Roulette",provider:"Table games",category:"roulette",tone:"#355249"},
+{id:"blackjack",name:"Blackjack",provider:"Table games",category:"blackjack",tone:"#3d475e"},
+{id:"baccarat",name:"Baccarat",provider:"Table games",category:"baccarat",tone:"#51405b"},
+{id:"live-roulette",name:"Live Roulette",provider:"Live casino",category:"live",tone:"#3c4b62"}
+];
+const PROVIDERS=["NetEnt","Pragmatic Play","Microgaming","Play’n GO","Evolution","Red Tiger","Big Time Gaming","Hacksaw Gaming","Nolimit City","Yggdrasil","Relax Gaming","Push Gaming","Quickspin","ELK Studios","Thunderkick","BGaming","Betsoft","Amusnet","3 Oaks Gaming","AvatarUX","Novomatic"];
+const PATHS={
+chevron:'<path d="m14 6-6 6 6 6"/>',
+arrow:'<path d="M5 19 19 5M5 5h14v14"/>',
+home:'<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+slots:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 7v10M15 7v10M5 10h2m4 2h2m4-2h2"/>',
+live:'<circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4z"/>',
+gift:'<rect x="3" y="9" width="18" height="4" rx="1"/><path d="M5 13v8h14v-8M12 9v12M12 9C4 9 5 2 8 3c3 0 4 6 4 6s1-6 4-6c3-1 4 6-4 6"/>',
+sport:'<circle cx="12" cy="12" r="9"/><path d="m12 7 5 4-2 6H9l-2-6zM12 3v4m9 5-4-1m-2 6 3 3m-9-3-3 3m-3-8 4-1"/>',
+facts:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8m-8 4h8m-8 4h5"/>',
+chat:'<path d="M4 4h16v12H9l-5 4zM8 8h8m-8 4h5"/>',
+shield:'<path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8 12 3 3 5-6"/>',
+search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',
+check:'<path d="m5 12 4 4L19 6"/>',
+minus:'<path d="M5 12h14"/>',
+trophy:'<path d="M7 3h10v8a5 5 0 0 1-10 0zM7 5H3v4c0 3 4 4 4 4m10-8h4v4c0 3-4 4-4 4M12 16v5m-4 0h8"/>',
+dice:'<rect x="4" y="4" width="16" height="16" rx="3"/><circle cx="8" cy="8" r=".8"/><circle cx="16" cy="8" r=".8"/><circle cx="12" cy="12" r=".8"/><circle cx="8" cy="16" r=".8"/><circle cx="16" cy="16" r=".8"/>',
+keno:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 3v18M15 3v18M3 8h18M3 15h18"/>',
+scratch:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m8 9 6 6m-6 0 6-6M17 9v6"/>',
+esports:'<path d="M7 7h10c3 0 4 4 4 8s-3 3-5 0H8c-2 3-5 4-5 0s1-8 4-8zM7 9v5m-2-2h4M15 10h.1M18 13h.1"/>',
+crash:'<path d="M3 20h18M5 17l5-4 4 1 6-10m-6 0h6v6"/>',
+cards:'<rect x="7" y="3" width="13" height="17" rx="2"/><path d="M7 7H4v14h12v-1m-3-12 3 4-3 4-3-4z"/>',
+baccarat:'<rect x="3" y="4" width="8" height="16" rx="2"/><rect x="13" y="4" width="8" height="16" rx="2"/><path d="m7 9 2 3-2 3-2-3m12-3 2 3-2 3-2-3"/>',
+bet:'<path d="M3 18V9m6 9V5m6 13v-7m6 7V3"/>',
+video:'<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8m-4-3v3m0-14 3 4-3 4-3-4z"/>',
+bingo:'<circle cx="12" cy="12" r="9"/><path d="M9 7v10h4a2.5 2.5 0 0 0 0-5H9m0-5h3a2.5 2.5 0 0 1 0 5"/>',
+roulette:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="m6 6 4 4m4 4 4 4M6 18l4-4m4-4 4-4"/>',
+blackjack:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="m12 7 4 5-4 5-4-5z"/>',
+instagram:'<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/>',
+x:'<path d="m4 3 16 18M20 3 4 21M4 3h5l11 18h-5z"/>'
+};
+const icon=name=>'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">'+(PATHS[name]||PATHS.cards)+'</svg>';
+const CATEGORIES=[
+["jackpot","trophy","Jackpot-Spiele","Jackpot games"],
+["dice","dice","Craps & Würfel","Craps & dice"],
+["keno","keno","Keno","Keno"],
+["scratch","scratch","Rubbellose","Scratch cards"],
+["esports","esports","eSports-Wetten","eSports betting"],
+["crash","crash","Crash-Spiele","Crash games"],
+["poker","cards","Poker","Poker"],
+["baccarat","baccarat","Baccarat","Baccarat"],
+["betting","bet","Sportwetten","Betting"],
+["video","video","Video Poker","Video poker"],
+["bingo","bingo","Bingo","Bingo"],
+["roulette","roulette","Roulette","Roulette"],
+["blackjack","blackjack","Blackjack","Blackjack"],
+["slots","slots","Slots","Slots"],
+["live","live","Live-Spiele","Live games"]
+];
+
+const TEXT={
+contact:["Kontaktiere uns","Contact us"],
+header:["Beef Casino · Spiele & Informationen","Beef Casino · Games & information"],
+heroLabel:["Hier geht es zu Beef Casino","Your route to Beef Casino"],
+heroTitle:["Dein Spiel.<br>Dein <em>Casino.</em>","Your game.<br>Your <em>casino.</em>"],
+heroText:["13.000 Spiele, Live-Tische rund um die Uhr und Sportwetten. Entdecke Beef Casino mit direktem Zugang zu Spielen, Angeboten und deinem Spielerkonto.","13,000 games, live tables around the clock and sports betting. Explore Beef Casino with direct access to games, offers and your player account."],
+casinoButton:["Zu Beef Casino","Visit Beef Casino"],
+heroFine:["18+ · Bedingungen des Betreibers beachten. Glücksspiel kann süchtig machen.","18+ · Operator terms apply. Gambling can be addictive."],
+ratingLabel:["Sicherheitsindex","Safety index"],
+ratingLevel:["Überdurchschnittlich","Above average"],
+gamesLabel:["Spiele im Casino","Casino games"],
+founded:["Gegründet","Founded"],
+liveAvailability:["Live-Tische verfügbar","Live table availability"],
+payments:["Zahlungsoptionen","Payment options"],
+typesHeading:["Spielarten","Game categories"],
+typesNote:["Den vollständigen Katalog und die aktuell verfügbaren Spiele findest du direkt im Casino.","Find the full catalogue and currently available games directly at the casino."],
+gamesHeading:["Spiele entdecken","Explore games"],
+allGames:["Alle Spiele","All games"],
+whyHeading:["Warum Beefcasino.me?","Why Beefcasino.me?"],
+factsButton:["Casino im Profil","Casino profile"],
+overview:["Eine große Spielauswahl, Live-Casino und Sportwetten – ergänzt durch VIP-Club und Bonus-Shop. Hier findest du den direkten Einstieg und die wichtigsten Informationen zum Angebot.","A broad game selection, live casino and sports betting, complemented by a VIP club and bonus shop. Find direct access and key information about the offer here."],
+strengths:["Das zeichnet das Angebot aus","Offer highlights"],
+consider:["Darauf solltest du achten","Things to consider"],
+pro1:["13.000 Spiele und Live-Tische rund um die Uhr","13,000 games and live tables around the clock"],
+pro2:["VIP-Club und Bonus-Shop","VIP club and bonus shop"],
+pro3:["Mobile Nutzung und mehrere Zahlungswege","Mobile access and multiple payment methods"],
+pro4:["100+ Spieleanbieter","100+ game providers"],
+pro5:["24/7-Support","24/7 support"],
+con1:["Bonusfristen und Umsatzbedingungen","Bonus deadlines and wagering terms"],
+con2:["Länderabhängige Zahlungsmethoden","Country-dependent payment methods"],
+con3:["Gewinn- und Auszahlungslimits","Winning and withdrawal limits"],
+vipTitle:["VIP-Club","VIP club"],
+vipText:["Vier Stufen mit unterschiedlichen Extras: persönliche Betreuung, Aktionen und angepasste Auszahlungslimits. Die Vorteile richten sich nach deinem Status.","Four tiers with different extras: personal support, promotions and adjusted withdrawal limits. Benefits depend on your status."],
+shopTitle:["Bonus-Shop","Bonus shop"],
+shopText:["Gesammelte Münzen gegen angebotene Freispiele oder Lootboxen eintauschen. Verfügbare Extras und Bedingungen stehen direkt im Shop.","Exchange collected coins for offered free spins or loot boxes. Find available extras and terms directly in the shop."],
+mobileTitle:["Auch unterwegs","On the go"],
+mobileText:["Die Casino-Website ist mobil nutzbar. Offizielle App- und Downloadangebote findest du direkt beim Betreiber.","Use the casino website on mobile. Find official app and download options directly with the operator."],
+more:["Mehr erfahren","Learn more"],
+selectionTitle:["Spielkatalog & Gaming-Auswahl","Game catalogue & selection"],
+selectionText:["13.000 Spiele – von klassischen Spielautomaten über moderne Video-Slots bis zum Live-Casino. Entdecke unterschiedliche Spielarten und neue Titel im Casino-Katalog.","13,000 games, from classic slots and modern video slots to live casino. Explore different game types and new releases in the casino catalogue."],
+slotsTitle:["Slots & Varianten","Slots & variations"],
+slotsText:["Klassische Drei-Walzen-Slots, Video-Slots mit Bonusrunden, progressive Jackpots und Megaways: Die Auswahl reicht von vertrauten Spielprinzipien bis zu abwechslungsreichen Walzenmechaniken. Einsatzgrenzen und Spielregeln findest du im jeweiligen Spiel.","Classic three-reel slots, video slots with bonus rounds, progressive jackpots and Megaways: explore familiar formats and varied reel mechanics. Check each game for stake limits and rules."],
+liveTitle:["Live-Casino & Tischspiele","Live casino & table games"],
+liveText:["Live-Tische sind rund um die Uhr verfügbar. Roulette, Blackjack, Baccarat und Poker verbinden klassische Tischspiele mit professionellen Dealern, Live-Streaming und interaktiven Chat-Funktionen.","Live tables are available around the clock. Roulette, blackjack, baccarat and poker combine classic table games with professional dealers, live streaming and interactive chat features."],
+providersTitle:["100+ Spieleanbieter","100+ game providers"],
+providersText:["Eine kompakte Auswahl bekannter Studios. Die Anbieterübersicht findest du im Casino-Profil.","A compact selection of well-known studios. Find the provider overview in the casino profile."],
+providersButton:["Anbieter ansehen","View providers"],
+providerLabel:["Bekannte Spieleanbieter","Well-known game providers"],
+providerNote:["Anbieterauswahl, keine Rangliste. Welche Studios aktuell verfügbar sind, zeigt der Casino-Katalog.","Provider selection, not a ranking. Check the casino catalogue for current studio availability."],
+catalogue:["Spielkatalog","Game catalogue"],
+reset:["Alle anzeigen","Show all"],
+empty:["Keine passenden Titel in dieser Auswahl. Den vollständigen Katalog findest du bei Beef Casino.","No matching titles in this selection. Find the full catalogue at Beef Casino."],
+rtpTitle:["RTP & Spielinformationen","RTP & game information"],
+rtpText:["RTP beschreibt eine theoretische Rückzahlung über sehr viele Spielrunden. Maßgeblich ist die jeweilige Spielversion. Prüfe den Wert in den Spielinformationen; einzelne Gewinne oder Auszahlungen sind nicht garantiert.","RTP describes theoretical returns over very many rounds. Check the value for the specific game version in its information; individual winnings or payouts are not guaranteed."],
+sportTitle:["Die besten Quoten<br>für Sportwetten.","The best odds<br>for sports betting."],
+sportText:["Fußball, Basketball, Tennis und weitere Sportarten entdecken. Im Sportbereich findest du Pre-Match-Angebote und Live-Wetten – mit Quoten direkt zum jeweiligen Ereignis.","Explore football, basketball, tennis and more. Find pre-match markets and live betting, with odds shown for each event."],
+sportButton:["Zum Sportbereich","Visit sports section"],
+sportFine:["Quoten ändern sich. Gewinne sind nicht garantiert.","Odds change. Winnings are not guaranteed."],
+factsTitle:["Beef Casino im Profil","Beef Casino profile"],
+operator:["Betreiber","Operator"],
+licence:["Lizenz","Licence"],
+dailyLimit:["Auszahlungslimit pro Tag","Daily withdrawal limit"],
+monthlyLimit:["Auszahlungslimit pro Monat","Monthly withdrawal limit"],
+languages:["Sprachen","Languages"],
+bonusTitle:["Bonus & Aktionen","Bonuses & promotions"],
+welcomeOffer:["Willkommensangebot","Welcome offer"],
+bonusHeading:["Dein Einstieg bei Beef Casino","Your start at Beef Casino"],
+bonusText:["Das aktuelle Willkommensangebot findest du auf der Casino-Website. Bonusumfang, Freispiele, Fristen und Teilnahmebedingungen stehen dort zusammen an einem Ort.","Find the current welcome offer on the casino website, including bonus details, free spins, deadlines and participation terms."],
+offerButton:["Willkommensangebot ansehen","View welcome offer"],
+eventsTitle:["Turniere & Aktionen","Tournaments & promotions"],
+eventsText:["Aktuelle Turniere, Preise und Aktionen findest du im Aktionsbereich des Casinos. Für die Teilnahme gelten die jeweiligen Bedingungen.","Find current tournaments, prizes and promotions in the casino’s promotions section. Individual participation terms apply."],
+socialTitle:["Weitere Optionen","More options"],
+socialText:["Aktionsankündigungen und weitere Neuigkeiten findest du auch auf unseren Social-Media-Kanälen.","Find promotion announcements and other updates on our social media channels."],
+bonusQuestion:["Was ist vor der Teilnahme wichtig?","What should I check before participating?"],
+bonusAnswer:["Prüfe Fristen, Umsatzanforderungen, zugelassene Spiele und Limits. Bonusangebote garantieren keine Gewinne.","Check deadlines, wagering requirements, eligible games and limits. Bonuses do not guarantee winnings."],
+supportTitle:["Kundenservice","Customer support"],
+chatTitle:["Live-Support","Live support"],
+chatText:["Öffne die Casino-Website und wähle den Live-Support. Dort findest du den direkten Kontakt und die Servicezeiten.","Open the casino website and select live support for direct contact and service hours."],
+emailTitle:["Kontakt per E-Mail","Email contact"],
+emailText:["Die offizielle E-Mail-Adresse findest du im Kontaktbereich der Casino-Website. Nutze diesen Weg für Konto- und Zahlungsfragen.","Find the official email address in the casino website’s contact section for account and payment questions."],
+supportButton:["Zur Casino-Website","Visit casino website"],
+safetyTitle:["Verantwortungsvolles Glücksspiel","Safer gambling"],
+safetyText:["Glücksspiel kann süchtig machen und finanzielle Verluste verursachen. Es ist keine Einkommensquelle. Spiele nicht mit Geld für deine Lebenshaltung und versuche nicht, Verluste zurückzugewinnen.","Gambling can be addictive and cause financial losses. It is not a source of income. Do not use money needed for living expenses or chase losses."],
+limitsTitle:["Grenzen setzen","Set limits"],
+limitsText:["Nutze verfügbare Einzahlungs-, Verlust- und Zeitlimits. Mache regelmäßig Pausen.","Use available deposit, loss and time limits. Take regular breaks."],
+helpTitle:["Unabhängige Hilfe","Independent support"],
+helpText:["Wenn das Spielen belastet, musst du damit nicht allein bleiben. Hier findest du Informationen und Beratungsangebote.","If gambling becomes stressful, you do not have to face it alone. Find information and support resources here."],
+helpRegion:["Check dein Spiel: deutschsprachige Hilfe. GambleAware: englischsprachige Informationen; persönliche Supportangebote für Großbritannien.","Check dein Spiel: German-language support. GambleAware: English-language information; personal support services for Great Britain."],
+licenceTitle:["Lizenz & Zielmarkt","Licence & target market"],
+licenceText:["Eine Curaçao-Lizenz ist nicht automatisch eine Erlaubnis für jedes Land. Prüfe die konkrete Domain und die Zulässigkeit der angebotenen Spielarten in deinem Wohnsitzland.","A Curaçao licence does not automatically authorise operation in every country. Check the specific domain and permitted game types in your country."],
+disclosure:["Werbung · Verlinkungen zum Casino können Provisionen erzeugen. 18+ · Glücksspiel kann süchtig machen.","Advertising · Casino links may generate commissions. 18+ · Gambling can be addictive."],
+providerCount:["100+ Spieleanbieter","100+ game providers"],
+supportAvailability:["24/7-Support","24/7 support"],
+trustTitle:["Externe Profile & Lizenznachweise","External profiles & licence evidence"],
+trustNote:["Die Logos verweisen auf externe Nachweise oder Profile. Sie stellen keine eigene Auszeichnung dieser Vergleichsseite dar.","These logos link to external evidence or profiles. They do not represent awards given to this comparison website."],
+preMatchTitle:["Pre-Match","Pre-match"],
+preMatchText:["Vor dem Ereignis: angebotene Märkte, Quoten und Wettbedingungen in Ruhe vergleichen.","Before the event: compare available markets, odds and betting terms."],
+liveBetTitle:["Live-Wetten","Live betting"],
+liveBetText:["Während des Ereignisses können sich Märkte und Quoten schnell ändern. Prüfe deine Auswahl vor der Bestätigung.","During an event, markets and odds may change quickly. Check your selection before confirming."],
+oddsTitle:["Quoten & Bedingungen","Odds & terms"],
+oddsText:["Vergleiche identische Ereignisse und Märkte. Auszahlungsregeln und mögliche Beschränkungen gehören ebenfalls zum Vergleich.","Compare the same events and markets. Settlement rules and possible restrictions also matter."],
+rakebackTitle:["Rakeback","Rakeback"],
+rakebackDefault:["Informationen zu Rakeback, Berechnung und Teilnahmebedingungen findest du direkt beim Betreiber. Ein konkreter Prozentsatz wird hier nicht ohne bestätigte Angaben genannt.","Find information about rakeback, calculations and participation terms directly with the operator. No specific percentage is stated here without confirmed details."],
+geos:["GEOs / Länder","GEOs / countries"],
+currencies:["Währungen","Currencies"],
+notProvided:["Noch nicht angegeben","Not specified yet"],
+regionTitle:["Länder, Sprachen & Währungen","Countries, languages & currencies"],
+regionText:["Länderverfügbarkeit und Währungen sind nicht automatisch mit einer lokalen Glücksspielerlaubnis gleichzusetzen. Prüfe die Angaben für die konkrete Domain und dein Wohnsitzland.","Country availability and currencies do not automatically imply local gambling authorisation. Check the specific domain and your country of residence."]
+};
+
+let lang="de",currentView="home",category="all",query="",toastTimer;
+try{lang=localStorage.getItem("beef-lang")||"de"}catch(e){}
+if(!["de","en"].includes(lang))lang="de";
+const t=key=>TEXT[key]?TEXT[key][lang==="de"?0:1]:key;
+
+function notify(message){
+  const toast=document.getElementById("toast");
+  toast.textContent=message;
+  toast.hidden=false;
+  clearTimeout(toastTimer);
+  toastTimer=setTimeout(()=>toast.hidden=true,5000);
+}
+function validExternalUrl(value){
+  try{
+    const url=new URL(value);
+    return ["https:","http:"].includes(url.protocol)?url.href:null;
+  }catch(e){return null}
+}
+function go(url){
+  if(!url){
+    notify(lang==="de"?"Bitte die passende Zieladresse unter BEEF_CONFIG eintragen.":"Please enter the destination URL in BEEF_CONFIG.");
+    return;
+  }
+  const target=validExternalUrl(url);
+  if(!target){
+    notify(lang==="de"?"Die Zieladresse ist ungültig.":"The destination URL is invalid.");
+    return;
+  }
+  try{window.location.assign(target)}
+  catch(e){notify(lang==="de"?"Dieser Link kann in der Vorschau nicht geöffnet werden.":"This link cannot be opened in the preview.")}
+}
+function destination(key){
+  if(key==="sport")return CONFIG.sportUrl||CONFIG.casinoUrl;
+  return CONFIG[key+"Url"];
+}
+function bindButtons(root=document){
+  root.querySelectorAll("[data-go]").forEach(button=>button.onclick=()=>go(destination(button.dataset.go)));
+  root.querySelectorAll("[data-view]").forEach(button=>button.onclick=()=>switchView(button.dataset.view));
+}
+function loadImage(id,path,fallbackId){
+  const image=document.getElementById(id),fallback=document.getElementById(fallbackId);
+  image.hidden=true;
+  fallback.hidden=false;
+  image.onload=()=>{image.hidden=false;fallback.hidden=true};
+  image.onerror=()=>{image.hidden=true;fallback.hidden=false};
+  if(path)image.src=path;
+}
+loadImage("brand-image",CONFIG.headerLogo,"brand-fallback");
+loadImage("hero-image",CONFIG.heroImage,"hero-warning");
+
+const sidebar=document.getElementById("sidebar");
+const toggle=document.getElementById("toggle");
+const backdrop=document.getElementById("backdrop");
+const mobile=()=>matchMedia("(max-width:800px)").matches;
+toggle.innerHTML=icon("chevron");
+function menuState(){
+  const open=mobile()?sidebar.classList.contains("open"):!document.body.classList.contains("collapsed");
+  toggle.setAttribute("aria-expanded",String(open));
+  toggle.setAttribute("aria-label",lang==="de"?(open?"Menü einklappen":"Menü ausklappen"):(open?"Collapse menu":"Expand menu"));
+  backdrop.classList.toggle("open",mobile()&&open);
+}
+function closeMenu(){sidebar.classList.remove("open");menuState()}
+toggle.onclick=()=>{
+  if(mobile())sidebar.classList.toggle("open");
+  else{
+    document.body.classList.toggle("collapsed");
+    try{localStorage.setItem("beef-menu",document.body.classList.contains("collapsed")?"closed":"open")}catch(e){}
+  }
+  menuState();
+};
+try{if(localStorage.getItem("beef-menu")==="closed")document.body.classList.add("collapsed")}catch(e){}
+backdrop.onclick=closeMenu;
+window.addEventListener("resize",menuState);
+document.addEventListener("keydown",event=>{
+  if(event.key==="Escape"){closeMenu();toggle.focus()}
+});
+
+function renderNav(){
+  const nav=document.getElementById("navigation");
+  nav.replaceChildren();
+  const groups=[
+    [lang==="de"?"Entdecken":"Discover",[
+      ["home","home","Lobby","Lobby"],
+      ["games","slots","Spiele","Games"],
+      ["bonus","gift","Bonus & Aktionen","Bonuses & promotions"],
+      ["sport","sport","Sportwetten","Sports betting"]
+    ]],
+    [lang==="de"?"Informationen":"Information",[
+      ["facts","facts","Casino-Daten","Casino facts"],
+      ["support","chat","Support","Support"],
+      ["safety","shield","Spielerschutz","Safer gambling"]
+    ]]
+  ];
+  groups.forEach(([label,items])=>{
+    const caption=document.createElement("div");
+    caption.className="nav-caption";caption.textContent=label;nav.append(caption);
+    items.forEach(([view,symbol,de,en])=>{
+      const button=document.createElement("button");
+      button.className="nav-button"+(currentView===view?" active":"");
+      button.title=lang==="de"?de:en;
+      button.setAttribute("aria-current",currentView===view?"page":"false");
+      button.innerHTML=icon(symbol)+'<span class="nav-label">'+(lang==="de"?de:en)+'</span>';
+      button.onclick=()=>switchView(view);
+      nav.append(button);
+    });
+  });
+}
+function switchView(view){
+  if(!document.getElementById("view-"+view))return;
+  currentView=view;
+  document.querySelectorAll(".view").forEach(element=>element.classList.toggle("active",element.id==="view-"+view));
+  renderNav();closeMenu();window.scrollTo(0,0);
+}
+function gameCard(game,index){
+  const article=document.createElement("article");article.className="game";
+  const cover=document.createElement("button");
+  cover.className="cover";cover.style.setProperty("--tone",game.tone);
+  cover.setAttribute("aria-label",(lang==="de"?"Jetzt spielen: ":"Play now: ")+game.name);
+  const fallback=document.createElement("div");
+  fallback.className="cover-fallback";
+  fallback.innerHTML=icon(game.category==="slots"?"slots":game.category);
+  const image=document.createElement("img");
+  image.alt=game.name;image.loading="lazy";image.decoding="async";
+  image.onload=()=>fallback.hidden=true;
+  image.onerror=()=>image.hidden=true;
+  const path=(CONFIG.gameImages||{})[game.id];
+  if(path)image.src=path;else image.hidden=true;
+  const number=document.createElement("span");
+  number.className="cover-number";number.textContent=String(index+1).padStart(2,"0");
+  const caption=document.createElement("div");caption.className="cover-caption";
+  const title=document.createElement("strong");title.textContent=game.name;
+  const provider=document.createElement("span");provider.textContent=game.provider;
+  caption.append(title,provider);cover.append(fallback,image,number,caption);
+  cover.onclick=()=>go((CONFIG.slotUrls||{})[game.id]||CONFIG.casinoUrl);
+  const play=document.createElement("button");play.className="play";
+  play.innerHTML='<span>'+(lang==="de"?"Jetzt spielen":"Play now")+'</span>'+icon("arrow");
+  play.onclick=cover.onclick;
+  article.append(cover,play);return article;
+}
+function renderGames(){
+  document.getElementById("home-games").replaceChildren(...GAMES.slice(0,5).map(gameCard));
+  const list=GAMES.filter(game=>
+    (category==="all"||game.category===category)&&
+    game.name.toLowerCase().includes(query.toLowerCase())
+  );
+  document.getElementById("catalogue-games").replaceChildren(...list.map(gameCard));
+  document.getElementById("empty").hidden=list.length>0;
+  const selected=CATEGORIES.find(item=>item[0]===category);
+  document.getElementById("active-category").textContent=selected?selected[lang==="de"?2:3]:"";
+}
+function renderTypes(){
+  ["home-types","catalogue-types"].forEach(id=>{
+    const container=document.getElementById(id);container.replaceChildren();
+    CATEGORIES.forEach(item=>{
+      const button=document.createElement("button");
+      button.className="type"+(category===item[0]?" selected":"");
+      button.setAttribute("aria-pressed",String(category===item[0]));
+      button.innerHTML=icon(item[1])+"<span>"+item[lang==="de"?2:3]+"</span>";
+      button.onclick=()=>{
+        if(["betting","esports"].includes(item[0])){switchView("sport");return}
+        category=item[0];query="";document.getElementById("search").value="";
+        renderGames();renderTypes();switchView("games");
+      };
+      container.append(button);
+    });
+  });
+}
+
+/* Bestehende Sportgrafik bleibt als Ersatz erhalten. */
+const SPORT_ART=`
+<svg viewBox="0 0 440 290" role="img" aria-label="Sportwetten und Spielfeld">
+  <g fill="none" stroke="#536782" stroke-width="1.4" opacity=".65">
+    <rect x="28" y="34" width="384" height="218" rx="3"/>
+    <path d="M220 34v218M28 89h58v108H28M412 89h-58v108h58"/>
+    <circle cx="220" cy="143" r="47"/><circle cx="220" cy="143" r="3"/>
+  </g>
+  <rect x="54" y="89" width="144" height="130" rx="7" fill="#26364c" stroke="#657b98"/>
+  <path d="m69 190 26-27 27 12 26-43 30-21" stroke="#9db5d3" stroke-width="3" fill="none"/>
+  <circle cx="178" cy="111" r="5" fill="#b4c8e0"/>
+  <path d="M69 201h112" stroke="#607795"/>
+  <text x="70" y="114" fill="#b8c8dc" font-size="9" font-family="Arial" letter-spacing="2">MATCH CENTRE</text>
+  <circle cx="298" cy="155" r="55" fill="#b9c7d9" stroke="#e0e7f0" stroke-width="2"/>
+  <path d="m298 127 27 20-10 32h-34l-10-32z" fill="#26374e"/>
+  <path d="M298 100v27m51 30-24-10m-10 32 16 22m-50-22-16 22m-22-44 28-10" stroke="#26374e" stroke-width="6"/>
+  <path d="M340 83h46M356 69h30" stroke="#9aafca" stroke-width="2"/>
+  <text x="282" y="235" fill="#7e95b3" font-family="Arial" font-size="9" letter-spacing="2">LIVE / PRE-MATCH</text>
+</svg>`;
+/* Neutrale, selbst enthaltene Ersatzillustration, kein Original-Logo. */
+const BONUS_ART=`
+<svg viewBox="0 0 440 300" role="img" aria-label="Geschenkbox als Bonusillustration">
+  <circle cx="230" cy="145" r="112" fill="#ffffff04"/>
+  <circle cx="230" cy="145" r="87" fill="none" stroke="#e7c57428"/>
+  <ellipse cx="228" cy="263" rx="117" ry="13" fill="#00000022"/>
+  <rect x="122" y="137" width="206" height="112" rx="10" fill="#ad5a40"/>
+  <rect x="110" y="108" width="230" height="43" rx="8" fill="#ff9454"/>
+  <path d="M207 109h37v140h-37z" fill="#f4d486"/>
+  <path d="M226 109c-56-2-78-22-69-42 12-25 58-4 69 42Z" fill="none" stroke="#f4d486" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M226 109c57-2 80-22 70-42-12-25-59-4-70 42Z" fill="none" stroke="#f4d486" stroke-width="12" stroke-linejoin="round"/>
+  <circle cx="82" cy="95" r="6" fill="#b8e4c6"/>
+  <circle cx="360" cy="202" r="5" fill="#e7c574"/>
+  <path d="M347 61v19m-9-10h18M80 207v19m-9-10h18" stroke="#e7c574" stroke-width="3" stroke-linecap="round"/>
+</svg>`;
+function attachFeatureImage(container,path,alt,fallbackMarkup){
+  const fallback=document.createElement("div");
+  fallback.style.width="100%";fallback.innerHTML=fallbackMarkup;
+  container.append(fallback);
+  if(!path)return;
+  const image=document.createElement("img");
+  image.className="feature-image";image.alt=alt;
+  image.loading="lazy";image.decoding="async";image.hidden=true;
+  image.onload=()=>{image.hidden=false;fallback.hidden=true};
+  image.onerror=()=>{image.hidden=true;fallback.hidden=false};
+  container.append(image);image.src=path;
+}
+function renderSport(){
+  ["home-sport","sport-content"].forEach(id=>{
+    const container=document.getElementById(id);
+    container.innerHTML='<div class="sport-panel"><div class="sport-copy"><div class="eyebrow">SPORTSBOOK</div><h2>'+t("sportTitle")+'</h2><p>'+t("sportText")+'</p><button class="primary" data-go="sport"><span>'+t("sportButton")+'</span>'+icon("arrow")+'</button><p class="fine">'+t("sportFine")+'</p></div><div class="sport-graphic"></div></div>';
+    attachFeatureImage(container.querySelector(".sport-graphic"),CONFIG.sportImage,lang==="de"?"Sportwetten bei Beef Casino":"Sports betting at Beef Casino",SPORT_ART);
+    bindButtons(container);
+  });
+}
+function renderBonus(){
+  ["home-bonus","bonus-content"].forEach(id=>{
+    const container=document.getElementById(id);
+    container.innerHTML='<div class="bonus-feature"><div class="bonus-copy"><div class="eyebrow">'+t("welcomeOffer")+'</div><h2>'+t("bonusHeading")+'</h2><p>'+t("bonusText")+'</p><button class="primary" data-go="casino"><span>'+t("offerButton")+'</span>'+icon("arrow")+'</button><p class="fine">'+t("bonusAnswer")+'</p></div><div class="bonus-art"></div></div>';
+    attachFeatureImage(container.querySelector(".bonus-art"),CONFIG.bonusImage,lang==="de"?"Bonus und Aktionen bei Beef Casino":"Bonuses and promotions at Beef Casino",BONUS_ART);
+    bindButtons(container);
+  });
+  const configured=(CONFIG.rakebackText||{})[lang];
+  document.getElementById("rakeback-copy").textContent=configured||t("rakebackDefault");
+}
+function logoChip(name,path){
+  const chip=document.createElement("div");chip.className="logo-chip logo-missing";
+  const label=document.createElement("span");
+  label.className="logo-label";label.textContent=name;
+  chip.append(label);
+  if(path){
+    const image=document.createElement("img");
+    image.alt=name;image.loading="lazy";image.decoding="async";image.hidden=true;
+    image.onload=()=>{image.hidden=false;label.hidden=true;chip.classList.remove("logo-missing")};
+    image.onerror=()=>{image.hidden=true;label.hidden=false;chip.classList.add("logo-missing")};
+    chip.append(image);image.src=path;
+  }
+  return chip;
+}
+function renderLogos(){
+  ["home-payments","all-payments"].forEach(id=>{
+    document.getElementById(id).replaceChildren(...(CONFIG.payments||[]).map(item=>logoChip(item.name,item.image)));
+  });
+  const featured=["Nolimit City","Novomatic","Pragmatic Play","NetEnt","Evolution","Hacksaw Gaming"];
+  [["home-providers",featured],["all-providers",PROVIDERS]].forEach(([id,names])=>{
+    document.getElementById(id).replaceChildren(...names.map(name=>logoChip(name,(CONFIG.providerLogos||{})[name])));
+  });
+}
+function renderTrust(){
+  const section=document.getElementById("trust-section");
+  const list=document.getElementById("trust-list");
+  const badges=(CONFIG.trustBadges||[]).filter(item=>item.confirmed===true&&validExternalUrl(item.evidenceUrl));
+  section.hidden=badges.length===0;
+  list.replaceChildren(...badges.map(item=>{
+    const link=document.createElement("a");
+    link.className="trust-card";
+    link.href=validExternalUrl(item.evidenceUrl);
+    link.target="_blank";link.rel="noopener noreferrer";
+    const label=document.createElement("span");label.textContent=item.name;
+    link.append(label);
+    if(item.image){
+      const image=document.createElement("img");
+      image.alt=item.name;image.loading="lazy";image.hidden=true;
+      image.onload=()=>{image.hidden=false;label.hidden=true};
+      image.onerror=()=>{image.hidden=true;label.hidden=false};
+      link.append(image);image.src=item.image;
+    }
+    return link;
+  }));
+}
+function renderData(){
+  const de=lang==="de";
+  const listText=items=>Array.isArray(items)&&items.length?items.join(" · "):t("notProvided");
+  const languageNames={Deutsch:"German",Englisch:"English",Russisch:"Russian"};
+  const languages=(CONFIG.languages||[]).map(value=>de?value:(languageNames[value]||value));
+  const data=[
+    [t("operator"),"GALAKTIKA N.V."],
+    [t("founded"),"2025"],
+    [t("gamesLabel"),"13.000"],
+    [t("licence"),"Curaçao"],
+    [t("dailyLimit"),"4.000 €"],
+    [t("monthlyLimit"),"120.000 €"],
+    [t("liveAvailability"),"24 / 7"],
+    [t("languages"),listText(languages)],
+    [de?"Zusätzliche Bereiche":"Additional sections","VIP / Bonus-Shop"],
+    [t("providerLabel"),"100+"],
+    [t("supportTitle"),"24 / 7"],
+    [t("geos"),listText(CONFIG.geoCountries)],
+    [t("currencies"),listText(CONFIG.currencies)]
+  ];
+  document.getElementById("data-grid").replaceChildren(...data.map(([label,value])=>{
+    const item=document.createElement("div");item.className="datum";
+    const small=document.createElement("small");small.textContent=label;
+    const strong=document.createElement("strong");strong.textContent=value;
+    item.append(small,strong);return item;
+  }));
+}
+function renderBullets(){
+  [
+    ["advantages","check",["pro1","pro2","pro3","pro4","pro5"]],
+    ["considerations","minus",["con1","con2","con3"]]
+  ].forEach(([id,symbol,keys])=>{
+    document.getElementById(id).innerHTML=keys.map(key=>'<div class="bullet-row">'+icon(symbol)+'<span>'+t(key)+'</span></div>').join("");
+  });
+}
+function translate(){
+  document.documentElement.lang=lang;
+  document.getElementById("language").value=lang;
+  document.querySelectorAll("[data-t]").forEach(element=>element.innerHTML=t(element.dataset.t));
+  document.querySelectorAll(".arrow").forEach(element=>element.innerHTML=icon("arrow"));
+  const search=document.getElementById("search");
+  search.placeholder=lang==="de"?"Spiel suchen …":"Search games …";
+  search.setAttribute("aria-label",lang==="de"?"Spiel suchen":"Search games");
+  document.getElementById("hero-warning").textContent=(lang==="de"?"Bild nicht gefunden. Prüfe den Pfad: ":"Image not found. Check the path: ")+(CONFIG.heroImage||"");
+  renderNav();renderGames();renderTypes();renderSport();renderBonus();
+  renderData();renderLogos();renderTrust();renderBullets();menuState();bindButtons();
+}
+document.getElementById("social-x").innerHTML=icon("x");
+document.getElementById("social-instagram").innerHTML=icon("instagram");
+document.getElementById("social-x").onclick=()=>go(CONFIG.xUrl);
+document.getElementById("social-instagram").onclick=()=>go(CONFIG.instagramUrl);
+document.getElementById("search-icon").innerHTML=icon("search");
+document.getElementById("search").oninput=event=>{query=event.target.value;renderGames()};
+document.getElementById("reset").onclick=()=>{
+  category="all";query="";document.getElementById("search").value="";
+  renderGames();renderTypes();
+};
+document.getElementById("language").onchange=event=>{
+  lang=event.target.value;
+  try{localStorage.setItem("beef-lang",lang)}catch(e){}
+  translate();
+};
+translate();
+</script>
+</body>
+</html>
