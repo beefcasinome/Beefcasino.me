@@ -93,9 +93,9 @@ window.BEEF_CONFIG = {
    * Dateipfade an deine tatsächlich vorhandenen Dateien anpassen.
    */
   trustLogos: [
-    { name: "CGA", image: "images/Trust/cga.svg" },
-    { name: "Mr. Gamble", image: "images/Trust/mr-gamble.svg" },
-    { name: "AskGamblers", image: "images/Trust/askgamblers.svg" }
+    { name: "CGA", image: "images/Trust/cga.png" },
+    { name: "Mr. Gamble", image: "images/Trust/mr-gamble.png" },
+    { name: "AskGamblers", image: "images/Trust/askgamblers.png" }
   ],
 
   
@@ -105,7 +105,7 @@ window.BEEF_CONFIG = {
   payments: [
     {
       name: "BLIK",
-      image: "images/payments/blik.svg"
+      image: "images/payments/blik.png"
     },
     {
       name: "Open Banking",
