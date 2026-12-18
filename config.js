@@ -32,7 +32,7 @@ window.BEEF_CONFIG = {
    * Deine bestehenden Anzeigewerte.
    */
   gameCount: "13.000",
-  providerCount: " Mehr als100+",
+  providerCount: " Mehr als 100+",
   supportHours: "24/7 Live Chat & E-Mail",
   rating: "8,6 / 10",
 
