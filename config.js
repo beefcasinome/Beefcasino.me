@@ -225,11 +225,11 @@ window.BEEF_CONFIG = {
     "duck-hunters": "images/duck-hunters.webp",
     "big-bass-bonanza": "images/big-bass-bonanza.webp",
     "book-of-ra-magic": "images/book-of-ra-magic.webp",
-    "mines": "images/M-I-N-E-S.png",
+    "chicken-road-2": "images/chicken-road-2.png",
     "roulette": "images/R-O-U-L-E-T-T-E.png",
     "blackjack": "images/B-L-A-C-K-J-A-C-K.png",
     "baccarat": "images/B-A-C-C-A-R-A-T.png",
-    "live-roulette": "images/L-I-V-E-R-O-U-L-E-T-T-E.png"
+    "sweet-bonanza": "images/sweet-bonanza.png"
   },
 
   /*
