@@ -394,7 +394,7 @@ h2{font-size:23px}
   </div>
 
   <section class="section">
-    <div class="section-head"><h2 data-t="categories"></h2><span class="eyebrow">EXPLORE</span></div>
+    <div class="section-head"><h2 data-t="categories"></h2><span class="eyebrow">EVERYTHING</span></div>
     <div class="categories" id="home-categories"></div>
   </section>
 
@@ -587,7 +587,7 @@ const CONFIG = {
   gameCount: supplied.gameCount || "13.000",
   providerCount: supplied.providerCount || "Mehr als 100+",
   supportHours: supplied.supportHours || "24/7 Live Chat & E-Mail",
-  rating: supplied.rating || "8,6 / 10",
+  rating: supplied.rating || "9,4 / 10",
   geoCountries: supplied.geoCountries || supplied.geos || [],
   languages: supplied.languages || [],
   currencies: supplied.currencies || [],
@@ -645,7 +645,7 @@ const TEXT = {
   header: ["Dein Überblick zu Casino & Sport", "Your casino & sports overview"],
   discover: ["Willkommen im Beef Casino", "Welcome to Beef Casino"],
   heroTitle: ["Dein Spiel.<br>Dein <em>Casino.</em>", "Your game.<br>Your <em>casino.</em>"],
-  casinoButton: ["Zu Beef Casino", "Visit Beef Casino"],
+  casinoButton: ["Spielen", "Play"],
   playNow: ["Jetzt spielen", "Play now"],
   warning: ["18+ · Bedingungen beachten. Glücksspiel kann süchtig machen.", "18+ · Terms apply. Gambling can be addictive."],
   games: ["Spiele", "Games"],
@@ -1293,8 +1293,8 @@ function render() {
   document.getElementById("support-hours").textContent = CONFIG.supportHours;
 
   document.getElementById("hero-description").textContent = lang === "de"
-    ? "Ein vielseitiges Casino  mit " + CONFIG.gameCount + " Spielen, Live-Tischen und Sportwetten. Alle Spieleprovider und Sportereignisse, nur auif Beefcasino."
-    : "A varied casino lobby with " + CONFIG.gameCount + " games, live tables, and sports betting. All game providers and sporting events—only at Beefcasino.";
+    ? "Ein vielseitiges Casino  mit " + CONFIG.gameCount + " Spielen, Live-Tischen und Sportwetten. Alle Spieleprovider und Sportereignisse, nur auf Beefcasino."
+    : "A varied casino lobby with " + CONFIG.gameCount + " games, live tables, and sports betting. All game providers and sporting events, only at Beefcasino.";
 
   document.querySelectorAll(".rakeback-copy").forEach(node => {
     node.textContent = rakebackText();
