@@ -1,197 +1,110 @@
 /* config.js
  *
  * Wird von der vorhandenen index.html automatisch geladen.
- * Bildpfade sind relativ zur index.html.
- * Dateinamen und Groß-/Kleinschreibung müssen exakt stimmen.
  */
 
 "use strict";
 
 window.BEEF_CONFIG = {
-  /*
-   * Ziel für sämtliche data-casino-Links,
-   * einschließlich Sportwetten und Sicherheitsindex.
+  /* ═══════════════════════════════════════════════════════════════
+   * CASINO-URLS – BITTE GENAU LESEN
+   * ═══════════════════════════════════════════════════════════════
    *
-   * Die bestehende index.html ergänzt bei "beef.casino"
-   * automatisch das HTTPS-Protokoll.
+   * casinoUrl    = HAUPT-URL. Wird verwendet für:
+   *                Hero-Button, "Spielen", Game-Cards, Payment-Logos,
+   *                Provider, Kategorien, Sport-Widget, "Jetzt spielen",
+   *                "Zum Casino-Support" – ALSO ALLES außer dem Easter Egg.
+   *
+   * altCasinoUrl = NUR für den Easter Egg (10× Klick auf die
+   *                Überschrift "Registrierung & Verifizierung").
+   *                Wird NIEMALS von anderen Buttons verwendet.
+   *                Muss eine ANDERE URL als casinoUrl sein, sonst
+   *                sieht der Easter Egg aus wie "nichts passiert".
    */
+
   casinoUrl: "https://beefway6tower.com/ce2521953",
 
-  /*
-   * Bilder
+  /* ⚠️ HIER deine alternative URL eintragen (muss sich von casinoUrl
+   * unterscheiden!). Beispiel: ein anderer Affiliate-Link oder
+   * eine andere Landingpage. */
+  altCasinoUrl: "https://beefcasino197.com/de",
+
+  /* Sport-Widget (Sofascore)
    *
-   * Die Halbierung des Kopfbereich-Logos übernimmt bereits
-   * das CSS der zuletzt ausgegebenen index.html.
+   * Aktuell sind beide URLs Premier League 26/27 (tournament/1).
+   * Der einzige Unterschied ist die Sprache (de-DE/ im Pfad).
+   *
+   * Wenn du für Deutsch Bundesliga willst: ersetze die DE-URL
+   * durch die Bundesliga-Embed-URL von Sofascore.
+   * Bundesliga bei Sofascore ist tournament/38 (nicht tournament/1).
+   * Die URL findest du auf sofascore.com → Bundesliga → Share/Embed.
    */
+  sportWidgetUrls: {
+    de: "https://widgets.sofascore.com/de-DE/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true",
+    en: "https://widgets.sofascore.com/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true"
+  },
+
+  /* Bilder */
   headerLogo: "images/Beefcasino.png",
   heroImage: "images/Platzhalter-Logo-1.png",
   sportImage: "images/Sportwetten.webp",
   bonusImage: "images/bonus.webp",
 
-  /*
-   * Deine bestehenden Anzeigewerte.
-   */
+  /* Anzeigewerte */
   gameCount: "13.000",
-  providerCount: " Mehr als 100+",
+  providerCount: "Mehr als 100+",
   supportHours: "24/7 Live Chat & E-Mail",
-  rating: "8,6 / 10",
+  rating: "9,4 / 10",
 
-  /*
-   * Deine Angaben.
-   *
-   * Anführungszeichen sind erforderlich, damit JavaScript
-   * die Einträge als Texte statt als Variablen behandelt.
-   *
-   * Länderangaben belegen keine lokale Glücksspielerlaubnis.
-   */
+  /* Trust-Score */
+  trustScore: 9.4,
+  trustBreakdown: [
+    { label: "Sicherheit & Lizenz", value: 90 },
+    { label: "Spieleauswahl", value: 97 },
+    { label: "Bonus & Aktionen", value: 88 },
+    { label: "Zahlungsmethoden", value: 95 },
+    { label: "Kundensupport", value: 96 }
+  ],
+
   operator: "",
   licence: "",
-  geoCountries: [
-    "de",
-    "at",
-    "ch",
-    "ca",
-    "lt",
-    "lv",
-    "ee",
-    "pl"
-  ],
-  languages: [
-    "Deutsch",
-    "Englisch"
-  ],
-  currencies: [
-    "EUR",
-    "USD",
-    "BTC",
-    "USDT",
-    "ETH",
-    "CAD"
-  ],
+  geoCountries: ["DE", "AT", "CH", "CA", "LT", "LV", "EE", "PL"],
+  languages: ["Deutsch", "Englisch"],
+  currencies: ["EUR", "USD", "BTC", "USDT", "ETH", "CAD"],
 
-  /*
-   * Deine Social-Media-Adressen.
-   */
   xUrl: "https://x.com/beefcasino_me",
   instagramUrl: "https://www.instagram.com/beefcasino.my.to/",
 
-  /*
-   * Alle 17 Zahlungsoptionen aus deinem Payment-Screenshot.
-   * Reihenfolge wie in der Vorlage.
-   *
-   * Einheitliche Dateinamen:
-   * - Kleinschreibung
-   * - Bindestriche statt Leerzeichen
-   * - SVG als vorgesehenes Logoformat
-   *
-   * Die tatsächlichen Bilddateien müssen vorhanden sein.
-   * PNG und WebP funktionieren ebenfalls, wenn du die
-   * entsprechende Dateiendung im jeweiligen Pfad anpasst.
-   */
-    /*
-   * Trust-Logos aus deiner Screenshot-Vorlage.
-   * Dateipfade an deine tatsächlich vorhandenen Dateien anpassen.
-   */
   trustLogos: [
     { name: "CGA", image: "images/Trust/cga.png" },
     { name: "Mr. Gamble", image: "images/Trust/mr-gamble.png" },
     { name: "AskGamblers", image: "images/Trust/askgamblers.png" }
   ],
 
-  
-  
-  
-  
   payments: [
-    {
-      name: "BLIK",
-      image: "images/payments/blik.png"
-    },
-    {
-      name: "Open Banking",
-      image: "images/payments/open-banking.svg"
-    },
-    {
-      name: "Visa",
-      image: "images/payments/visa.svg"
-    },
-    {
-      name: "Mastercard",
-      image: "images/payments/mastercard.svg"
-    },
-    {
-      name: "Apple Pay",
-      image: "images/payments/apple-pay.svg"
-    },
-    {
-      name: "Google Pay",
-      image: "images/payments/google-pay.svg"
-    },
-    {
-      name: "Paysafecard",
-      image: "images/payments/paysafecard.svg"
-    },
-    {
-      name: "Skrill",
-      image: "images/payments/skrill.svg"
-    },
-    {
-      name: "Neteller",
-      image: "images/payments/neteller.svg"
-    },
-    {
-      name: "Rapid Transfer",
-      image: "images/payments/rapid-transfer.svg"
-    },
-    {
-      name: "Flexepin",
-      image: "images/payments/flexepin.svg"
-    },
-    {
-      name: "MiFinity",
-      image: "images/payments/mifinity.svg"
-    },
-    {
-      name: "Jeton Wallet",
-      image: "images/payments/jeton-wallet.svg"
-    },
-    {
-      name: "Trustly",
-      image: "images/payments/trustly.svg"
-    },
-    {
-      name: "eps",
-      image: "images/payments/eps.svg"
-    },
-    {
-      name: "Crypto",
-      image: "images/payments/crypto.svg"
-    },
-    {
-      name: "Binance Pay",
-      image: "images/payments/binance-pay.svg"
-    }
+    { name: "BLIK", image: "images/payments/blik.png" },
+    { name: "Open Banking", image: "images/payments/open-banking.svg" },
+    { name: "Visa", image: "images/payments/visa.svg" },
+    { name: "Mastercard", image: "images/payments/mastercard.svg" },
+    { name: "Apple Pay", image: "images/payments/apple-pay.svg" },
+    { name: "Google Pay", image: "images/payments/google-pay.svg" },
+    { name: "Paysafecard", image: "images/payments/paysafecard.svg" },
+    { name: "Skrill", image: "images/payments/skrill.svg" },
+    { name: "Neteller", image: "images/payments/neteller.svg" },
+    { name: "Rapid Transfer", image: "images/payments/rapid-transfer.svg" },
+    { name: "Flexepin", image: "images/payments/flexepin.svg" },
+    { name: "MiFinity", image: "images/payments/mifinity.svg" },
+    { name: "Jeton Wallet", image: "images/payments/jeton-wallet.svg" },
+    { name: "Trustly", image: "images/payments/trustly.svg" },
+    { name: "eps", image: "images/payments/eps.svg" },
+    { name: "Crypto", image: "images/payments/crypto.svg" },
+    { name: "Binance Pay", image: "images/payments/binance-pay.svg" }
   ],
 
-  /*
-   * Zusätzliche Zuordnung bleibt wie bei dir leer.
-   * Alle Zahlungslogos sind bereits direkt in payments
-   * hinterlegt. Eine doppelte Zuordnung ist nicht nötig.
-   */
   paymentLogos: {},
-
-  /*
-   * Optionale Ersatzlogos.
-   *
-   * Leer bedeutet: Bei einem fehlenden Logo erscheint
-   * stattdessen der Name der Zahlungsoption/des Anbieters.
-   */
   paymentFallbackLogo: "",
   providerFallbackLogo: "",
 
-  /*
-   * Deine Anbieterlogos unverändert.
-   */
   providerLogos: {
     "Nolimit City": "images/providers/nolimit-city.svg",
     "Novomatic": "images/providers/novomatic.svg",
@@ -216,9 +129,6 @@ window.BEEF_CONFIG = {
     "AvatarUX": "images/providers/avatarux.svg"
   },
 
-  /*
-   * Deine Spielbilder unverändert.
-   */
   gameImages: {
     "le-bandit": "images/L-E-B-A-N-D-I-T.png",
     "gates-of-olympus": "images/G-A-T-E-S-O-F-O-L-Y-M-P-U-S.png",
@@ -232,9 +142,6 @@ window.BEEF_CONFIG = {
     "sweet-bonanza": "images/sweet-bonanza.png"
   },
 
-  /*
-   * Deine Texte unverändert.
-   */
   rakebackText: {
     de: "Rakeback kann einen Anteil qualifizierender Einsätze zurückgeben. Ob und wie das Angebot verfügbar ist, bestimmen die aktuellen Betreiberbedingungen.",
     en: "Rakeback may return a share of eligible bets. Availability and calculation depend on the current operator terms."
@@ -245,11 +152,5 @@ window.BEEF_CONFIG = {
     en: "Check the operator, licence information and legality of the specific website in your country. A logo or stated safety index alone does not establish gambling authorisation."
   },
 
-  /*
-   * Optionale Konfigurationsprüfung durch extras.js.
-   *
-   * Aufruf in der Browser-Konsole:
-   * await BEEF_EXTRAS.check()
-   */
   debugExtras: false
 };
