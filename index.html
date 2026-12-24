@@ -43,7 +43,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "url": "https://beefcasino.me/",
       "name": "Beefcasino.me",
       "description": "Unabhängige Übersicht zu Beef Casino: Spiele, Bonus, Zahlungsmethoden und Spielerschutz.",
-      "inLanguage": "de-DE"
+      "inLanguage": "de-DE",
+      "publisher": { "@id": "https://beefcasino.me/#organization" }
     },
     {
       "@type": "Organization",
@@ -55,6 +56,57 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "https://x.com/beefcasino_me",
         "https://www.instagram.com/beefcasino.my.to/"
       ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://beefcasino.me/#webpage",
+      "url": "https://beefcasino.me/",
+      "name": "Beef Casino 2026: 13.000 Spiele, Bonus & Zahlungsmethoden im Überblick",
+      "description": "Beef Casino im Überblick 2026: 13.000+ Spiele, über 100 Provider, Willkommensbonus, Rakeback und Zahlungsmethoden wie BLIK, Krypto & Visa. Trust-Score 9,4/10.",
+      "isPartOf": { "@id": "https://beefcasino.me/#website" },
+      "about": { "@id": "https://beefcasino.me/#organization" },
+      "inLanguage": "de-DE",
+      "datePublished": "2026-01-01",
+      "dateModified": "2026-12-24",
+      "breadcrumb": { "@id": "https://beefcasino.me/#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://beefcasino.me/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Startseite",
+          "item": "https://beefcasino.me/"
+        }
+      ]
+    },
+    {
+      "@type": "Review",
+      "@id": "https://beefcasino.me/#review",
+      "itemReviewed": {
+        "@type": "Product",
+        "name": "Beef Casino",
+        "image": "https://beefcasino.me/images/Beefcasino.png",
+        "brand": {
+          "@type": "Brand",
+          "name": "Beef Casino"
+        }
+      },
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "9.4",
+        "bestRating": "10",
+        "worstRating": "0"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "Beefcasino.me",
+        "url": "https://beefcasino.me/"
+      },
+      "publisher": { "@id": "https://beefcasino.me/#organization" },
+      "datePublished": "2026-01-01"
     },
     {
       "@type": "FAQPage",
@@ -106,7 +158,7 @@ img{max-width:100%;height:auto;display:block}
 .mobile-menu-btn{
   display:none;
   position:fixed;
-  top:12px;
+  top:10px;
   right:12px;
   z-index:101;
   width:44px;
@@ -170,7 +222,6 @@ p{color:var(--muted);margin:10px 0}
 .hero-copy p{max-width:520px}
 .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 12px}
 
-/* Hero-CTA: groß, aber nur "Jetzt spielen" */
 .hero-copy .primary{
   padding:20px 36px;
   font-size:20px;
@@ -242,6 +293,16 @@ p{color:var(--muted);margin:10px 0}
   font-weight:700;
   line-height:1.25;
   font-variant-numeric:normal;
+}
+.stat .stat-sub{
+  display:block;
+  margin-top:4px;
+  font-size:10px;
+  color:var(--emerald-2);
+  font-weight:600;
+  letter-spacing:.2px;
+  text-transform:none;
+  line-height:1.35;
 }
 .stat a{color:var(--emerald-2);text-decoration:underline;font-size:11px}
 
@@ -416,6 +477,13 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding-top:22px;font-si
 .footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer button{background:none;padding:0;font-size:11px;color:var(--muted);cursor:pointer}
 footer button:hover{color:var(--text)}
+.footer-updated{
+  margin:12px 0 8px;
+  font-size:11px;
+  color:var(--dim);
+  letter-spacing:.2px;
+}
+.footer-updated time{color:var(--muted)}
 
 /* ---------- TOAST ---------- */
 .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:50;background:var(--surface-2);border:1px solid var(--emerald-2);border-radius:8px;padding:13px 20px;max-width:calc(100% - 30px);font-size:13px}
@@ -463,11 +531,18 @@ body.collapsed{--side:68px}
     padding:16px;
   }
   .toggle{display:none}
-  .mobile-menu-btn{display:grid}
-  main{margin-left:0;padding:0 16px 28px 16px;padding-top:70px}
-  header{min-height:70px;margin-bottom:10px}
+  .mobile-menu-btn{display:grid;top:10px;right:12px;width:40px;height:40px;font-size:18px}
+
+  /* Header: Logo links, kompakt, auf gleicher Höhe wie Hamburger */
+  main{margin-left:0;padding:0 16px 28px 16px}
+  header{min-height:60px;margin-bottom:10px}
   .header-label{display:none}
-  .brand{margin-left:auto;width:min(100%,360px);height:64px}
+  .brand{margin-left:0;margin-right:auto;width:auto;height:44px;justify-content:flex-start}
+  .brand img{max-width:140px;max-height:40px;width:auto;height:auto}
+  .brand-text{font-size:22px}
+
+  h1{font-size:28px}
+
   .hero,.feature{grid-template-columns:1fr}
   .hero{padding:24px}
   .games{grid-template-columns:repeat(3,1fr)}
@@ -491,11 +566,13 @@ body.collapsed{--side:68px}
   .safety-tools{grid-template-columns:1fr}
 }
 @media(max-width:480px){
-  main{padding:0 12px 24px 12px;padding-top:64px}
-  header{min-height:60px;margin-bottom:8px}
-  .brand{height:56px}
+  main{padding:0 12px 24px 12px}
+  header{min-height:56px;margin-bottom:8px}
+  .brand{height:40px}
+  .brand img{max-height:36px}
+  .brand-text{font-size:20px}
   .hero{padding:20px}
-  h1{font-size:22px}
+  h1{font-size:26px}
   h2{font-size:19px}
   .feature-copy{padding:20px}
   .feature-copy h2{font-size:21px}
@@ -505,6 +582,7 @@ body.collapsed{--side:68px}
   .grid-three,.grid-two,.fact-grid{grid-template-columns:1fr}
   .stat{padding:14px}
   .stat strong{font-size:18px}
+  .stat .stat-sub{font-size:9px}
   .panel,.content-card{padding:18px}
   .trust-widget{padding:18px}
   .trust-widget .score strong{font-size:36px}
@@ -593,8 +671,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="stat"><small data-t="providers">Spieleanbieter</small><strong id="stat-providers">Mehr als 100+</strong></div>
     <div class="stat"><small data-t="support">Support</small><strong id="stat-support">24/7 Live Chat & E-Mail</strong></div>
     <div class="stat">
-      <small>Schnellste Auszahlung</small>
-      <a data-casino aria-label="Zur Website"><strong>10 Min. (Krypto)</strong> ↗</a>
+      <small data-t="minDeposit">Mindesteinzahlung</small>
+      <strong data-t="minDepositValue">ab 10 €</strong>
+      <small class="stat-sub" data-t="payoutCrypto">Krypto-Auszahlung &lt; 1 Min. (Solana)</small>
     </div>
   </div>
 
@@ -881,6 +960,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <button data-view="safety" data-t="safety">Verantwortungsvolles Glücksspiel</button>
     <span>18+</span>
   </div>
+  <p class="footer-updated" id="footer-updated"></p>
   <p data-t="disclosure">Werbung · Casino-Verlinkungen können Provisionen erzeugen. Diese Seite informiert und leitet weiter; sie betreibt keine Casinospiele.</p>
 </footer>
 </div>
@@ -936,7 +1016,6 @@ const CONFIG = {
   providerLogos: supplied.providerLogos || {}
 };
 
-/* Sofascore-Embed-URLs pro Sprache – VOR renderSportEmbed definiert */
 const SOFASCORE_EMBED = {
   de: (CONFIG.sportWidgetUrls && CONFIG.sportWidgetUrls.de)
     || "https://widgets.sofascore.com/de-DE/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true",
@@ -977,6 +1056,9 @@ const TEXT = {
   providers: ["Spieleanbieter", "Game providers"],
   support: ["Support", "Support"],
   rating: ["Schnellste Auszahlung", "Fastest payout"],
+  minDeposit: ["Mindesteinzahlung", "Minimum deposit"],
+  minDepositValue: ["ab 10 €", "from €10"],
+  payoutCrypto: ["Krypto-Auszahlung &lt; 1 Min. (Solana)", "Crypto payout &lt; 1 min (Solana)"],
   categories: ["Slots entdecken", "Explore slots"],
   gameHeading: ["Spiele entdecken", "Explore games"],
   allGames: ["Alle Spiele ↗", "All games ↗"],
@@ -1459,6 +1541,23 @@ function renderSocialProof() {
   el.innerHTML = 'In den letzten 24 Stunden: <strong>' + value + ' Spieler</strong> haben über diese Seite zu Beef Casino gefunden.';
 }
 
+/* Footer "Letzte Aktualisierung" mit <time datetime="..."> für Google */
+function renderFooterUpdated() {
+  const el = document.getElementById("footer-updated");
+  if (!el) return;
+
+  const now = new Date();
+  const iso = now.toISOString().slice(0, 10);
+  const locale = lang === "de" ? "de-DE" : "en-US";
+  const monthYear = new Intl.DateTimeFormat(locale, {
+    year: "numeric",
+    month: "long"
+  }).format(now);
+
+  const label = lang === "de" ? "Letzte Aktualisierung: " : "Last updated: ";
+  el.innerHTML = label + '<time datetime="' + iso + '">' + monthYear + '</time>';
+}
+
 function logoChip(name, path, fallbackPath = "", casinoLink = true) {
   const chip = document.createElement(casinoLink ? "a" : "div");
   chip.className = "logo-chip";
@@ -1764,6 +1863,7 @@ function render() {
   renderSportEmbed();
   facts();
   renderSafetyTools();
+  renderFooterUpdated();
 
   bindCasinoLinks();
   bindViews();

@@ -18,30 +18,27 @@ window.BEEF_CONFIG = {
    * altCasinoUrl = NUR für den Easter Egg (10× Klick auf die
    *                Überschrift "Registrierung & Verifizierung").
    *                Wird NIEMALS von anderen Buttons verwendet.
-   *                Muss eine ANDERE URL als casinoUrl sein, sonst
-   *                sieht der Easter Egg aus wie "nichts passiert".
    */
 
   casinoUrl: "https://beefway6tower.com/ce2521953",
 
-  /* ⚠️ HIER deine alternative URL eintragen (muss sich von casinoUrl
-   * unterscheiden!). Beispiel: ein anderer Affiliate-Link oder
-   * eine andere Landingpage. */
   altCasinoUrl: "https://beefcasino197.com/de",
 
   /* Sport-Widget (Sofascore)
    *
-   * Aktuell sind beide URLs Premier League 26/27 (tournament/1).
-   * Der einzige Unterschied ist die Sprache (de-DE/ im Pfad).
-   *
-   * Wenn du für Deutsch Bundesliga willst: ersetze die DE-URL
-   * durch die Bundesliga-Embed-URL von Sofascore.
-   * Bundesliga bei Sofascore ist tournament/38 (nicht tournament/1).
-   * Die URL findest du auf sofascore.com → Bundesliga → Share/Embed.
+   * Bei Deutsch ist Bundesliga der Default,
+   * bei Englisch Premier League.
+   * Der User kann im Widget-Header umschalten.
    */
-  sportWidgetUrls: {
-    de: "https://widgets.sofascore.com/de-DE/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true",
-    en: "https://widgets.sofascore.com/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true"
+  sportWidgets: {
+    bundesliga: {
+      de: "https://widgets.sofascore.com/de-DE/embed/tournament/42/season/97464/standings/Bundesliga%2026%2F27?widgetTitle=Bundesliga%2026%2F27&showCompetitionLogo=true",
+      en: "https://widgets.sofascore.com/embed/tournament/42/season/97464/standings/Bundesliga%2026%2F27?widgetTitle=Bundesliga%2026%2F27&showCompetitionLogo=true"
+    },
+    premierLeague: {
+      de: "https://widgets.sofascore.com/de-DE/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true",
+      en: "https://widgets.sofascore.com/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true"
+    }
   },
 
   /* Bilder */
@@ -53,17 +50,19 @@ window.BEEF_CONFIG = {
   /* Anzeigewerte */
   gameCount: "13.000",
   providerCount: "Mehr als 100+",
+  providerCountEn: "100+",
   supportHours: "24/7 Live Chat & E-Mail",
+  supportHoursEn: "24/7 Live Chat & Email",
   rating: "9,4 / 10",
 
   /* Trust-Score */
   trustScore: 9.4,
   trustBreakdown: [
-    { label: "Sicherheit & Lizenz", value: 90 },
-    { label: "Spieleauswahl", value: 97 },
-    { label: "Bonus & Aktionen", value: 88 },
-    { label: "Zahlungsmethoden", value: 95 },
-    { label: "Kundensupport", value: 96 }
+    { label: "Sicherheit & Lizenz", labelEn: "Safety & License", value: 90 },
+    { label: "Spieleauswahl", labelEn: "Game Selection", value: 97 },
+    { label: "Bonus & Aktionen", labelEn: "Bonus & Promotions", value: 88 },
+    { label: "Zahlungsmethoden", labelEn: "Payment Methods", value: 95 },
+    { label: "Kundensupport", labelEn: "Customer Support", value: 96 }
   ],
 
   operator: "",

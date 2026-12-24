@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Affiliate-Weiterleitung nicht indexieren
+Disallow: /go/
+Disallow: /*?utm_
+
+Sitemap: https://beefcasino.me/sitemap.xml
