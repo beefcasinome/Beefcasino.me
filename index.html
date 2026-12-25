@@ -19,6 +19,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
 <meta property="og:title" content="Beef Casino 2026: 13.000 Spiele, Bonus & Zahlungsmethoden">
 <meta property="og:description" content="Trust-Score 9,4/10 · 13.000+ Spiele · über 100 Provider · 17 Zahlungsmethoden. Alles zu Bonus, Rakeback und Spielerschutz.">
 <meta property="og:image" content="https://beefcasino.me/images/Beefcasino.png">
@@ -64,11 +65,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "Beef Casino 2026: 13.000 Spiele, Bonus & Zahlungsmethoden im Überblick",
       "description": "Beef Casino im Überblick 2026: 13.000+ Spiele, über 100 Provider, Willkommensbonus, Rakeback und Zahlungsmethoden wie BLIK, Krypto & Visa. Trust-Score 9,4/10.",
       "isPartOf": { "@id": "https://beefcasino.me/#website" },
-      "about": { "@id": "https://beefcasino.me/#organization" },
+      "about": { "@id": "https://beefcasino.me/#product" },
       "inLanguage": "de-DE",
       "datePublished": "2026-01-01",
       "dateModified": "2026-12-24",
-      "breadcrumb": { "@id": "https://beefcasino.me/#breadcrumb" }
+      "breadcrumb": { "@id": "https://beefcasino.me/#breadcrumb" },
+      "mainEntity": { "@id": "https://beefcasino.me/#article" }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://beefcasino.me/#article",
+      "headline": "Beef Casino 2026: 13.000 Spiele, Bonus & Zahlungsmethoden im Überblick",
+      "description": "Beef Casino im Überblick 2026: 13.000+ Spiele, über 100 Provider, Willkommensbonus, Rakeback und Zahlungsmethoden wie BLIK, Krypto & Visa. Trust-Score 9,4/10.",
+      "datePublished": "2026-01-01",
+      "dateModified": "2026-12-24",
+      "author": { "@id": "https://beefcasino.me/#organization" },
+      "publisher": { "@id": "https://beefcasino.me/#organization" },
+      "mainEntityOfPage": { "@id": "https://beefcasino.me/#webpage" },
+      "inLanguage": "de-DE",
+      "isPartOf": { "@id": "https://beefcasino.me/#website" }
     },
     {
       "@type": "BreadcrumbList",
@@ -87,6 +102,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@id": "https://beefcasino.me/#review",
       "itemReviewed": {
         "@type": "Product",
+        "@id": "https://beefcasino.me/#product",
         "name": "Beef Casino",
         "image": "https://beefcasino.me/images/Beefcasino.png",
         "brand": {
@@ -401,9 +417,29 @@ p{color:var(--muted);margin:10px 0}
 
 /* ---------- SPORT / SOFASCORE WIDGET ---------- */
 .widget-shell{border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden}
-.widget-head{padding:16px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.widget-head{padding:14px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .widget-head h3{margin:0}
-.widget-head small{color:var(--dim);font-size:10px;letter-spacing:.5px;text-transform:uppercase}
+
+.league-toggle{
+  display:flex;
+  gap:3px;
+  background:var(--surface-2);
+  padding:3px;
+  border-radius:8px;
+  border:1px solid var(--line);
+}
+.league-toggle button{
+  padding:6px 12px;
+  font-size:11px;
+  font-weight:600;
+  color:var(--muted);
+  border-radius:6px;
+  transition:background .12s,color .12s;
+  letter-spacing:.2px;
+  white-space:nowrap;
+}
+.league-toggle button:hover{color:var(--text)}
+.league-toggle button.active{background:var(--emerald);color:#052e22}
 
 .sport-embed-wrap{
   padding:18px;
@@ -509,7 +545,6 @@ body.collapsed{--side:68px}
   .trust-widget{margin-top:4px}
 }
 @media(max-width:800px){
-  /* Mobile: Sidebar wird zum Dropdown von oben */
   .sidebar{
     position:fixed;
     top:0;
@@ -533,7 +568,6 @@ body.collapsed{--side:68px}
   .toggle{display:none}
   .mobile-menu-btn{display:grid;top:10px;right:12px;width:40px;height:40px;font-size:18px}
 
-  /* Header: Logo links, kompakt, auf gleicher Höhe wie Hamburger */
   main{margin-left:0;padding:0 16px 28px 16px}
   header{min-height:60px;margin-bottom:10px}
   .header-label{display:none}
@@ -550,7 +584,6 @@ body.collapsed{--side:68px}
   .grid-three,.fact-grid{grid-template-columns:repeat(2,1fr)}
   .grid-two{grid-template-columns:1fr}
 
-  /* Collapsed-Regeln auf Mobile neutralisieren */
   body.collapsed{--side:0}
   body.collapsed .side-brand,
   body.collapsed .side-caption,
@@ -564,6 +597,10 @@ body.collapsed{--side:68px}
 }
 @media(max-width:650px){
   .safety-tools{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .league-toggle button{padding:5px 9px;font-size:10px}
+  .widget-head{padding:12px 16px}
 }
 @media(max-width:480px){
   main{padding:0 12px 24px 12px}
@@ -647,7 +684,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p id="hero-description">Ein vielseitiges Casino mit 13.000 Spielen, Live-Tischen und Sportwetten. Über 100 Provider, 17 Zahlungsmethoden, Rakeback und ein mehrstufiges Bonussystem. Alles in einem Überblick.</p>
       <div class="hero-actions">
         <a class="primary" data-casino data-magnetic>
-          <span>Jetzt spielen</span>
+          <span data-t="playNow">Jetzt spielen</span>
           <span class="arrow">↗</span>
         </a>
       </div>
@@ -659,9 +696,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span>/ 10</span>
         <em>Trust-Score</em>
       </div>
-      <div class="score-reviews">auf Basis von 2.400+ Bewertungen</div>
+      <div class="score-reviews" data-t="scoreReviews">auf Basis von 2.400+ Bewertungen</div>
       <div id="trust-bars"></div>
-      <div class="score-checked">Zuletzt geprüft: Dezember 2026</div>
+      <div class="score-checked" data-t="scoreChecked">Zuletzt geprüft: Dezember 2026</div>
       <div class="social-proof-line" id="social-proof-line"></div>
     </div>
   </div>
@@ -678,7 +715,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <section class="section">
-    <div class="section-head"><h2 data-t="categories">Slots entdecken</h2><span class="eyebrow">Everything</span></div>
+    <div class="section-head"><h2 data-t="categories">Slots entdecken</h2><span class="eyebrow" data-t="categoriesEyebrow">Everything</span></div>
     <div class="categories" id="home-categories"></div>
   </section>
 
@@ -696,41 +733,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <svg viewBox="0 0 24 24"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8 12 3 3 5-6"/></svg>
       </div>
       <div class="trust-copy">
-        <strong id="trust-title">Spielersicherheit & Spielerschutz</strong>
-        <p id="trust-note">Logos allein bestätigen keine Lizenz oder Zertifizierung.</p>
+        <strong id="trust-title" data-t="trustStripTitle">Spielersicherheit & Spielerschutz</strong>
+        <p id="trust-note" data-t="trustStripNote">Logos allein bestätigen keine Lizenz oder Zertifizierung.</p>
       </div>
     </div>
     <div class="logo-list" id="trust-logos"></div>
   </section>
 
   <section class="section">
-    <div class="section-head"><h2>RTP-Werte im Überblick</h2><span class="eyebrow">Return to Player</span></div>
+    <div class="section-head"><h2 data-t="rtpSectionTitle">RTP-Werte im Überblick</h2><span class="eyebrow" data-t="rtpSectionEyebrow">Return to Player</span></div>
     <div class="panel" style="padding:0;overflow:hidden">
       <table class="rtp-table" id="rtp-table">
-        <thead><tr><th>Spiel</th><th>Anbieter</th><th>RTP</th><th>Volatilität</th></tr></thead>
+        <thead><tr>
+          <th data-t="rtpTableGame">Spiel</th>
+          <th data-t="rtpTableProvider">Anbieter</th>
+          <th data-t="rtpTableRtp">RTP</th>
+          <th data-t="rtpTableVolatility">Volatilität</th>
+        </tr></thead>
         <tbody></tbody>
       </table>
     </div>
-    <p class="fine">RTP bezeichnet die theoretische Rückzahlung über sehr viele Spielrunden. Einzelne Gewinne sind nicht garantiert.</p>
+    <p class="fine" data-t="rtpNote">RTP bezeichnet die theoretische Rückzahlung über sehr viele Spielrunden. Einzelne Gewinne sind nicht garantiert.</p>
   </section>
 
   <section class="section">
-    <div class="section-head"><h2>Bonussystem im Detail</h2><span class="eyebrow">Willkommen & Reload</span></div>
+    <div class="section-head"><h2 data-t="bonusDetailTitle">Bonussystem im Detail</h2><span class="eyebrow" data-t="bonusDetailEyebrow">Willkommen & Reload</span></div>
     <div class="content-grid">
       <div class="content-card">
-        <span class="tag">1. Einzahlung</span>
-        <h3>Willkommensbonus bis 150 %</h3>
-        <p>Neukunden erhalten bis zu 150 % Einzahlungsbonus auf die erste Transaktion. Der Bonus aktiviert sich automatisch – <strong>ohne Promo-Code</strong>.</p>
+        <span class="tag" data-t="bonusStep1Tag">1. Einzahlung</span>
+        <h3 data-t="bonusStep1Title">Willkommensbonus bis 150 %</h3>
+        <p data-t="bonusStep1Text">Neukunden erhalten bis zu 150 % Einzahlungsbonus auf die erste Transaktion. Der Bonus aktiviert sich automatisch – <strong>ohne Promo-Code</strong>.</p>
         <ul>
-          <li>Automatische Gutschrift</li>
-          <li>Keine Aktivierung nötig</li>
-          <li>Sofortige Echtgeld-Gewinnchancen</li>
+          <li data-t="bonusStep1Item1">Automatische Gutschrift</li>
+          <li data-t="bonusStep1Item2">Keine Aktivierung nötig</li>
+          <li data-t="bonusStep1Item3">Sofortige Echtgeld-Gewinnchancen</li>
         </ul>
       </div>
       <div class="content-card">
-        <span class="tag">2. Einzahlung</span>
-        <h3>Freispiele bis 600 FS</h3>
-        <p>Die zweite Einzahlung schaltet gestaffelte Freispiele frei, abhängig vom Einzahlungsbetrag.</p>
+        <span class="tag" data-t="bonusStep2Tag">2. Einzahlung</span>
+        <h3 data-t="bonusStep2Title">Freispiele bis 600 FS</h3>
+        <p data-t="bonusStep2Text">Die zweite Einzahlung schaltet gestaffelte Freispiele frei, abhängig vom Einzahlungsbetrag.</p>
         <ul>
           <li>10 € → 35 FS</li>
           <li>30 € → 150 FS</li>
@@ -738,39 +780,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </ul>
       </div>
       <div class="content-card">
-        <span class="tag">3. Einzahlung</span>
-        <h3>75 % Bonus auf die dritte Einzahlung</h3>
-        <p>Erweitere dein Spielbudget und probiere neue Casino-Titel entspannt aus.</p>
+        <span class="tag" data-t="bonusStep3Tag">3. Einzahlung</span>
+        <h3 data-t="bonusStep3Title">75 % Bonus auf die dritte Einzahlung</h3>
+        <p data-t="bonusStep3Text">Erweitere dein Spielbudget und probiere neue Casino-Titel entspannt aus.</p>
       </div>
       <div class="content-card">
-        <span class="tag">Bestandskunden</span>
-        <h3>Reload & VIP</h3>
-        <p>Wöchentlich 50 % Reload Cash, bis zu 180 Freispiele und ein VIP-Club mit bis zu 20 % Cashback, Geburtstagsgeschenken und bevorzugter Auszahlung.</p>
+        <span class="tag" data-t="bonusStep4Tag">Bestandskunden</span>
+        <h3 data-t="bonusStep4Title">Reload & VIP</h3>
+        <p data-t="bonusStep4Text">Wöchentlich 50 % Reload Cash, bis zu 180 Freispiele und ein VIP-Club mit bis zu 20 % Cashback, Geburtstagsgeschenken und bevorzugter Auszahlung.</p>
       </div>
     </div>
-    <p class="fine">Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.</p>
+    <p class="fine" data-t="bonusNote">Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.</p>
   </section>
 
   <section class="section">
     <div class="section-head">
-      <h2 id="reg-heading" style="cursor:pointer" title="Registrierung & Verifizierung">Registrierung & Verifizierung</h2>
-      <span class="eyebrow">In 5 Schritten</span>
+      <h2 id="reg-heading" style="cursor:pointer" title="Registrierung & Verifizierung" data-t="regTitle">Registrierung & Verifizierung</h2>
+      <span class="eyebrow" data-t="regEyebrow">In 5 Schritten</span>
     </div>
     <div class="grid-three">
-      <div class="content-card"><h3>1. Website aufrufen</h3><p>Offizielle Casino-Homepage öffnen und „Registrieren" auswählen.</p></div>
-      <div class="content-card"><h3>2. Grunddaten</h3><p>E-Mail-Adresse, sicheres Passwort und Benutzernamen festlegen.</p></div>
-      <div class="content-card"><h3>3. Persönliche Angaben</h3><p>Vollständiger Name, Geburtsdatum und deutsche Adresse angeben.</p></div>
-      <div class="content-card"><h3>4. Verifizierung</h3><p>Bestätigungscode aus der E-Mail eingeben und Ausweisdokument hochladen.</p></div>
-      <div class="content-card"><h3>5. Aktivierung</h3><p>Konto wird nach erfolgreicher Prüfung freigeschaltet, typischerweise in 24 bis 48 Stunden.</p></div>
-      <div class="content-card"><h3>Hinweis</h3><p>Mit der Aktivierung erhältst du Zugang zu Demo-Versionen und zur Berechtigung für den Willkommensbonus.</p></div>
+      <div class="content-card"><h3 data-t="regStep1Title">1. Website aufrufen</h3><p data-t="regStep1Text">Offizielle Casino-Homepage öffnen und „Registrieren" auswählen.</p></div>
+      <div class="content-card"><h3 data-t="regStep2Title">2. Grunddaten</h3><p data-t="regStep2Text">E-Mail-Adresse, sicheres Passwort und Benutzernamen festlegen.</p></div>
+      <div class="content-card"><h3 data-t="regStep3Title">3. Persönliche Angaben</h3><p data-t="regStep3Text">Vollständiger Name, Geburtsdatum und deutsche Adresse angeben.</p></div>
+      <div class="content-card"><h3 data-t="regStep4Title">4. Verifizierung</h3><p data-t="regStep4Text">Bestätigungscode aus der E-Mail eingeben und Ausweisdokument hochladen.</p></div>
+      <div class="content-card"><h3 data-t="regStep5Title">5. Aktivierung</h3><p data-t="regStep5Text">Konto wird nach erfolgreicher Prüfung freigeschaltet, typischerweise in 24 bis 48 Stunden.</p></div>
+      <div class="content-card"><h3 data-t="regNoteTitle">Hinweis</h3><p data-t="regNoteText">Mit der Aktivierung erhältst du Zugang zu Demo-Versionen und zur Berechtigung für den Willkommensbonus.</p></div>
     </div>
   </section>
 
   <section class="section" id="home-sport"></section>
 
   <section class="section panel">
-    <h3>Zahlungsmethoden</h3>
-    <p>Einzahlungen erfolgen in der Regel sofort. Auszahlungen dauern je nach Methode zwischen 24 und 72 Stunden. E-Wallets sind typischerweise am schnellsten. <strong>Schnellste Auszahlung: 10 Minuten bei Kryptowährung Solana.</strong></p>
+    <h3 data-t="paymentMethodsTitle">Zahlungsmethoden</h3>
+    <p data-t="paymentsIntro">Einzahlungen erfolgen in der Regel sofort. Auszahlungen dauern je nach Methode zwischen 24 und 72 Stunden. E-Wallets sind typischerweise am schnellsten. <strong>Schnellste Auszahlung: 10 Minuten bei Kryptowährung Solana.</strong></p>
     <div class="logo-list" id="home-payments"></div>
   </section>
 
@@ -804,39 +846,39 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section class="section">
-    <div class="section-head"><h2>Häufig gestellte Fragen</h2><span class="eyebrow">FAQ</span></div>
+    <div class="section-head"><h2 data-t="faqTitle">Häufig gestellte Fragen</h2><span class="eyebrow" data-t="faqEyebrow">FAQ</span></div>
     <div class="faq">
       <details>
-        <summary>Welche Dokumente werden für die Registrierung bei Beef Casino benötigt?</summary>
-        <div class="faq-body">Für die Verifizierung werden ein gültiger Ausweis oder Reisepass sowie ein Adressnachweis benötigt. Die Prüfung dauert in der Regel 24 bis 48 Stunden.</div>
+        <summary data-t="faq1q">Welche Dokumente werden für die Registrierung bei Beef Casino benötigt?</summary>
+        <div class="faq-body" data-t="faq1a">Für die Verifizierung werden ein gültiger Ausweis oder Reisepass sowie ein Adressnachweis benötigt. Die Prüfung dauert in der Regel 24 bis 48 Stunden.</div>
       </details>
       <details>
-        <summary>Wie hoch ist der Willkommensbonus bei Beef Casino?</summary>
-        <div class="faq-body">Neukunden erhalten bis zu 150 % Einzahlungsbonus auf die erste Einzahlung. Auf die zweite Einzahlung gibt es gestaffelte Freispiele bis 600 FS, auf die dritte Einzahlung 75 % Bonus.</div>
+        <summary data-t="faq2q">Wie hoch ist der Willkommensbonus bei Beef Casino?</summary>
+        <div class="faq-body" data-t="faq2a">Neukunden erhalten bis zu 150 % Einzahlungsbonus auf die erste Einzahlung. Auf die zweite Einzahlung gibt es gestaffelte Freispiele bis 600 FS, auf die dritte Einzahlung 75 % Bonus.</div>
       </details>
       <details>
-        <summary>Welche Zahlungsmethoden stehen bei Beef Casino zur Verfügung?</summary>
-        <div class="faq-body">Verfügbar sind unter anderem Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay sowie Krypto-Währungen wie Bitcoin, Solana, XRP und USDT. Auszahlungen dauern je nach Methode 24 bis 72 Stunden.</div>
+        <summary data-t="faq3q">Welche Zahlungsmethoden stehen bei Beef Casino zur Verfügung?</summary>
+        <div class="faq-body" data-t="faq3a">Verfügbar sind unter anderem Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay sowie Krypto-Währungen wie Bitcoin, Solana, XRP und USDT. Auszahlungen dauern je nach Methode 24 bis 72 Stunden.</div>
       </details>
       <details>
-        <summary>Ist Beef Casino in Deutschland legal?</summary>
-        <div class="faq-body">Beef Casino operiert unter einer Curaçao-Lizenz. Eine deutsche Glücksspiellizenz (GGL) liegt nicht vor. Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland.</div>
+        <summary data-t="faq4q">Ist Beef Casino in Deutschland legal?</summary>
+        <div class="faq-body" data-t="faq4a">Beef Casino operiert unter einer Curaçao-Lizenz. Eine deutsche Glücksspiellizenz (GGL) liegt nicht vor. Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland.</div>
       </details>
       <details>
-        <summary>Gibt es bei Beef Casino regelmäßige Turniere?</summary>
-        <div class="faq-body">Ja, Beef Casino veranstaltet wöchentliche Turniere mit Preispools. VIP-Mitglieder erhalten Zugang zu exklusiven High-Stake-Turnieren.</div>
+        <summary data-t="faq5q">Gibt es bei Beef Casino regelmäßige Turniere?</summary>
+        <div class="faq-body" data-t="faq5a">Ja, Beef Casino veranstaltet wöchentliche Turniere mit Preispools. VIP-Mitglieder erhalten Zugang zu exklusiven High-Stake-Turnieren.</div>
       </details>
       <details>
-        <summary>Welche Support-Kanäle bietet Beef Casino?</summary>
-        <div class="faq-body">Der Support ist rund um die Uhr per Live-Chat und E-Mail erreichbar. Zusätzlich gibt es einen FAQ-Bereich und einen Telegram-Bot.</div>
+        <summary data-t="faq6q">Welche Support-Kanäle bietet Beef Casino?</summary>
+        <div class="faq-body" data-t="faq6a">Der Support ist rund um die Uhr per Live-Chat und E-Mail erreichbar. Zusätzlich gibt es einen FAQ-Bereich und einen Telegram-Bot.</div>
       </details>
       <details>
-        <summary>Wie hoch ist die Mindestauszahlung bei Beef Casino?</summary>
-        <div class="faq-body">Die Mindestauszahlung beträgt 10 Euro. Je nach Zahlungsmethode können abweichende Mindestbeträge gelten.</div>
+        <summary data-t="faq7q">Wie hoch ist die Mindestauszahlung bei Beef Casino?</summary>
+        <div class="faq-body" data-t="faq7a">Die Mindestauszahlung beträgt 10 Euro. Je nach Zahlungsmethode können abweichende Mindestbeträge gelten.</div>
       </details>
       <details>
-        <summary>Wie schnell erfolgt eine Auszahlung bei Beef Casino?</summary>
-        <div class="faq-body">Die Auszahlungsdauer hängt von der gewählten Methode ab. Kryptowährungen wie <strong>Solana</strong>, <strong>XRP</strong> oder <strong>Stellar</strong> werden oft innerhalb von Sekunden bis wenigen Minuten bestätigt. <strong>USDT über das Tron-Netzwerk (TRC20)</strong> ist ebenfalls nahezu sofort. Klassische Banküberweisungen dauern 1 bis 3 Werktage.</div>
+        <summary data-t="faq8q">Wie schnell erfolgt eine Auszahlung bei Beef Casino?</summary>
+        <div class="faq-body" data-t="faq8a">Die Auszahlungsdauer hängt von der gewählten Methode ab. Kryptowährungen wie <strong>Solana</strong>, <strong>XRP</strong> oder <strong>Stellar</strong> werden oft innerhalb von Sekunden bis wenigen Minuten bestätigt. <strong>USDT über das Tron-Netzwerk (TRC20)</strong> ist ebenfalls nahezu sofort. Klassische Banküberweisungen dauern 1 bis 3 Werktage.</div>
       </details>
     </div>
   </section>
@@ -861,28 +903,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="section widget-shell">
     <div class="widget-head">
       <h3 data-t="sportWidgetTitle">Sportwetten & Live-Quoten</h3>
-      <small>Premier League 26/27</small>
+      <div class="league-toggle" role="tablist" aria-label="Liga wählen">
+        <button type="button" data-league="bundesliga" class="active">Bundesliga</button>
+        <button type="button" data-league="premierLeague">Premier League</button>
+      </div>
     </div>
     <div class="sport-embed-wrap" id="score-widget">
       <a class="sport-widget-link" data-casino aria-label="Zu Beef Casino – Sportwetten">
         <iframe id="sofa-standings-embed-1-96668"
                 title="Ligatabelle"
-                src="https://widgets.sofascore.com/de-DE/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true"
-                style="pointer-events:none !important;height:1123px !important;max-width:768px !important;width:100% !important;"
+                src=""
+                style="pointer-events:none !important;height:1043px !important;max-width:768px !important;width:100% !important;"
                 frameborder="0"
                 scrolling="no"></iframe>
       </a>
-      <div class="sport-attribution">
-        <span class="attr-de">Spielstände bereitgestellt von <a target="_blank" rel="noopener" href="https://www.sofascore.com/de/football/tournament/england/premier-league/17#id:96668">Sofascore</a></span>
-        <span class="attr-en" hidden>Standings provided by <a target="_blank" rel="noopener" href="https://www.sofascore.com/football/tournament/england/premier-league/17#id:96668">Sofascore</a></span>
-      </div>
+      <div class="sport-attribution" id="sport-attribution"></div>
       <div class="sport-cta">
         <a class="primary" data-casino data-magnetic><span data-t="allSports">Alle Sportwetten ansehen</span><span class="arrow">↗</span></a>
       </div>
     </div>
   </section>
   <div class="grid-three section">
-    <div class="info"><h3>Pre-Match</h3><p data-t="preMatch">Vergleiche Wettmärkte und Bedingungen vor dem Ereignis.</p></div>
+    <div class="info"><h3 data-t="preMatchTitle">Pre-Match</h3><p data-t="preMatch">Vergleiche Wettmärkte und Bedingungen vor dem Ereignis.</p></div>
     <div class="info"><h3 data-t="liveBetTitle">Live-Wetten</h3><p data-t="liveBet">Während des Spiels können sich Quoten und verfügbare Märkte schnell ändern.</p></div>
     <div class="info"><h3 data-t="oddsTitle">Quoten vergleichen</h3><p data-t="odds">Vergleiche identische Ereignisse und Wettmärkte. Beachte Abrechnungsregeln und Limits.</p></div>
   </div>
@@ -926,12 +968,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="primary" data-casino><span data-t="supportButton">Zum Casino-Support</span><span class="arrow">↗</span></a>
   </section>
   <section class="section panel">
-    <h3>Support-Kanäle</h3>
+    <h3 data-t="supportChannelsTitle">Support-Kanäle</h3>
     <ul class="benefits">
-      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Live-Chat: sofortige Hilfe bei dringenden Fragen</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>E-Mail-Support: detaillierte Bearbeitung komplexer Anfragen</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>FAQ-Bereich: umfassende Selbstbedienungs-Ressourcen</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span>Telegram-Bot: direkte Hilfe unterwegs</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel1">Live-Chat: sofortige Hilfe bei dringenden Fragen</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel2">E-Mail-Support: detaillierte Bearbeitung komplexer Anfragen</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel3">FAQ-Bereich: umfassende Selbstbedienungs-Ressourcen</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel4">Telegram-Bot: direkte Hilfe unterwegs</span></li>
     </ul>
   </section>
 </section>
@@ -998,15 +1040,17 @@ const CONFIG = {
   bonusImage: supplied.bonusImage || supplied.bonusBanner || "images/bonus.webp",
   gameCount: supplied.gameCount || "13.000",
   providerCount: supplied.providerCount || "Mehr als 100+",
+  providerCountEn: supplied.providerCountEn || "100+",
   supportHours: supplied.supportHours || "24/7 Live Chat & E-Mail",
+  supportHoursEn: supplied.supportHoursEn || "24/7 Live Chat & Email",
   rating: supplied.rating || "9,4 / 10",
   trustScore: supplied.trustScore || 9.4,
   trustBreakdown: supplied.trustBreakdown || [
-    { label: "Sicherheit & Lizenz", value: 90 },
-    { label: "Spieleauswahl", value: 97 },
-    { label: "Bonus & Aktionen", value: 88 },
-    { label: "Zahlungsmethoden", value: 95 },
-    { label: "Kundensupport", value: 96 }
+    { label: "Sicherheit & Lizenz", labelEn: "Safety & License", value: 90 },
+    { label: "Spieleauswahl", labelEn: "Game Selection", value: 97 },
+    { label: "Bonus & Aktionen", labelEn: "Bonus & Promotions", value: 88 },
+    { label: "Zahlungsmethoden", labelEn: "Payment Methods", value: 95 },
+    { label: "Kundensupport", labelEn: "Customer Support", value: 96 }
   ],
   geoCountries: supplied.geoCountries || supplied.geos || [],
   languages: supplied.languages || [],
@@ -1014,13 +1058,6 @@ const CONFIG = {
   trustLogos: Array.isArray(supplied.trustLogos) ? supplied.trustLogos : [],
   gameImages: supplied.gameImages || {},
   providerLogos: supplied.providerLogos || {}
-};
-
-const SOFASCORE_EMBED = {
-  de: (CONFIG.sportWidgetUrls && CONFIG.sportWidgetUrls.de)
-    || "https://widgets.sofascore.com/de-DE/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true",
-  en: (CONFIG.sportWidgetUrls && CONFIG.sportWidgetUrls.en)
-    || "https://widgets.sofascore.com/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true"
 };
 
 const PATHS = {
@@ -1055,89 +1092,279 @@ const TEXT = {
   games: ["Spiele", "Games"],
   providers: ["Spieleanbieter", "Game providers"],
   support: ["Support", "Support"],
-  rating: ["Schnellste Auszahlung", "Fastest payout"],
   minDeposit: ["Mindesteinzahlung", "Minimum deposit"],
   minDepositValue: ["ab 10 €", "from €10"],
   payoutCrypto: ["Krypto-Auszahlung &lt; 1 Min. (Solana)", "Crypto payout &lt; 1 min (Solana)"],
   categories: ["Slots entdecken", "Explore slots"],
+  categoriesEyebrow: ["Everything", "Everything"],
   gameHeading: ["Spiele entdecken", "Explore games"],
   allGames: ["Alle Spiele ↗", "All games ↗"],
+  scoreReviews: ["auf Basis von 2.400+ Bewertungen", "based on 2,400+ reviews"],
+  scoreChecked: ["Zuletzt geprüft: Dezember 2026", "Last checked: December 2026"],
+  trustStripTitle: ["Spielersicherheit & Spielerschutz", "Player Safety & Protection"],
+  trustStripNote: ["Logos allein bestätigen keine Lizenz oder Zertifizierung.", "Logos alone do not confirm a license or certification."],
+  rtpSectionTitle: ["RTP-Werte im Überblick", "RTP Values at a Glance"],
+  rtpSectionEyebrow: ["Return to Player", "Return to Player"],
+  rtpTableGame: ["Spiel", "Game"],
+  rtpTableProvider: ["Anbieter", "Provider"],
+  rtpTableRtp: ["RTP", "RTP"],
+  rtpTableVolatility: ["Volatilität", "Volatility"],
+  rtpNote: ["RTP bezeichnet die theoretische Rückzahlung über sehr viele Spielrunden. Einzelne Gewinne sind nicht garantiert.", "RTP describes theoretical returns over many rounds. Individual winnings are not guaranteed."],
+
+  /* Bonus section */
+  bonusDetailTitle: ["Bonussystem im Detail", "Bonus System in Detail"],
+  bonusDetailEyebrow: ["Willkommen & Reload", "Welcome & Reload"],
+  bonusStep1Tag: ["1. Einzahlung", "1st Deposit"],
+  bonusStep1Title: ["Willkommensbonus bis 150 %", "Welcome Bonus up to 150%"],
+  bonusStep1Text: [
+    "Neukunden erhalten bis zu 150 % Einzahlungsbonus auf die erste Transaktion. Der Bonus aktiviert sich automatisch – <strong>ohne Promo-Code</strong>.",
+    "New customers receive up to 150% deposit bonus on their first transaction. The bonus activates automatically – <strong>no promo code required</strong>."
+  ],
+  bonusStep1Item1: ["Automatische Gutschrift", "Automatic credit"],
+  bonusStep1Item2: ["Keine Aktivierung nötig", "No activation required"],
+  bonusStep1Item3: ["Sofortige Echtgeld-Gewinnchancen", "Instant real-money winning chances"],
+  bonusStep2Tag: ["2. Einzahlung", "2nd Deposit"],
+  bonusStep2Title: ["Freispiele bis 600 FS", "Free Spins up to 600 FS"],
+  bonusStep2Text: [
+    "Die zweite Einzahlung schaltet gestaffelte Freispiele frei, abhängig vom Einzahlungsbetrag.",
+    "The second deposit unlocks tiered free spins, depending on the deposit amount."
+  ],
+  bonusStep3Tag: ["3. Einzahlung", "3rd Deposit"],
+  bonusStep3Title: ["75 % Bonus auf die dritte Einzahlung", "75% Bonus on the Third Deposit"],
+  bonusStep3Text: [
+    "Erweitere dein Spielbudget und probiere neue Casino-Titel entspannt aus.",
+    "Expand your playing budget and try new casino titles at ease."
+  ],
+  bonusStep4Tag: ["Bestandskunden", "Existing Customers"],
+  bonusStep4Title: ["Reload & VIP", "Reload & VIP"],
+  bonusStep4Text: [
+    "Wöchentlich 50 % Reload Cash, bis zu 180 Freispiele und ein VIP-Club mit bis zu 20 % Cashback, Geburtstagsgeschenken und bevorzugter Auszahlung.",
+    "Weekly 50% reload cash, up to 180 free spins, and a VIP club with up to 20% cashback, birthday gifts, and prioritized payouts."
+  ],
+  bonusNote: [
+    "Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.",
+    "Only eligible bets count. Calculation, exclusions, and availability depend on operator terms. Rakeback and bonuses do not guarantee winnings."
+  ],
+
+  /* Registration */
+  regTitle: ["Registrierung & Verifizierung", "Registration & Verification"],
+  regEyebrow: ["In 5 Schritten", "In 5 steps"],
+  regStep1Title: ["1. Website aufrufen", "1. Visit the website"],
+  regStep1Text: ["Offizielle Casino-Homepage öffnen und „Registrieren\" auswählen.", "Open the official casino homepage and select “Register”."],
+  regStep2Title: ["2. Grunddaten", "2. Basic data"],
+  regStep2Text: ["E-Mail-Adresse, sicheres Passwort und Benutzernamen festlegen.", "Set your email address, secure password, and username."],
+  regStep3Title: ["3. Persönliche Angaben", "3. Personal details"],
+  regStep3Text: ["Vollständiger Name, Geburtsdatum und deutsche Adresse angeben.", "Provide your full name, date of birth, and German address."],
+  regStep4Title: ["4. Verifizierung", "4. Verification"],
+  regStep4Text: ["Bestätigungscode aus der E-Mail eingeben und Ausweisdokument hochladen.", "Enter the confirmation code from your email and upload your ID document."],
+  regStep5Title: ["5. Aktivierung", "5. Activation"],
+  regStep5Text: ["Konto wird nach erfolgreicher Prüfung freigeschaltet, typischerweise in 24 bis 48 Stunden.", "The account is activated after successful review, typically within 24 to 48 hours."],
+  regNoteTitle: ["Hinweis", "Note"],
+  regNoteText: ["Mit der Aktivierung erhältst du Zugang zu Demo-Versionen und zur Berechtigung für den Willkommensbonus.", "Once activated, you get access to demo versions and eligibility for the welcome bonus."],
+
+  /* Payments */
+  paymentMethodsTitle: ["Zahlungsmethoden", "Payment Methods"],
+  paymentsIntro: [
+    "Einzahlungen erfolgen in der Regel sofort. Auszahlungen dauern je nach Methode zwischen 24 und 72 Stunden. E-Wallets sind typischerweise am schnellsten. <strong>Schnellste Auszahlung: 10 Minuten bei Kryptowährung Solana.</strong>",
+    "Deposits are usually instant. Withdrawals take between 24 and 72 hours depending on the method. E-wallets are typically the fastest. <strong>Fastest payout: 10 minutes with the cryptocurrency Solana.</strong>"
+  ],
+
+  /* Why */
   why: ["Warum Beefcasino.me?", "Why Beefcasino.me?"],
-  whyText: ["Spielauswahl, Sport und Extras übersichtlich an einem Ort. Entdecke das Angebot und gelange mit einem Klick direkt zu Beef Casino.", "Games, sports and extras in one place. Explore the offer and access Beef Casino with a click."],
+  whyText: [
+    "Spielauswahl, Sport und Extras übersichtlich an einem Ort. Entdecke das Angebot und gelange mit einem Klick direkt zu Beef Casino.",
+    "Games, sports and extras in one place. Explore the offer and access Beef Casino with a click."
+  ],
   rakebackTitle: ["Rakeback: ein besonderes Extra", "Rakeback: an additional benefit"],
-  rakebackNote: ["Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback garantiert keine Gewinne.", "Only eligible bets count. Calculation, exclusions and availability depend on operator terms. Rakeback does not guarantee winnings."],
+  rakebackNote: [
+    "Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback garantiert keine Gewinne.",
+    "Only eligible bets count. Calculation, exclusions and availability depend on operator terms. Rakeback does not guarantee winnings."
+  ],
   more: ["Mehr erfahren ↗", "Learn more ↗"],
   payments: ["Zahlungsoptionen", "Payment options"],
   providerHeading: ["Bekannte Spieleanbieter", "Well-known game providers"],
   liveTitle: ["Live-Casino", "Live casino"],
-  liveText: ["Roulette, Blackjack und Baccarat mit Live-Dealern. Tische und Spielregeln findest du direkt beim Betreiber. 11 Spieler aktiv.", "Roulette, blackjack and baccarat with live dealers. Find tables and rules with the operator. 11 players active."],
+  liveText: [
+    "Roulette, Blackjack und Baccarat mit Live-Dealern. Tische und Spielregeln findest du direkt beim Betreiber. <strong>11 Spieler aktiv.</strong>",
+    "Roulette, blackjack and baccarat with live dealers. Find tables and rules with the operator. <strong>11 players active.</strong>"
+  ],
   mobileTitle: ["Auch unterwegs", "On the go"],
-  mobileText: ["Diese Übersicht passt sich Smartphone, Tablet und Desktop an. Mit einem Klick gelangst du zum Casino.", "This overview adapts to smartphones, tablets and desktops. Access the casino with a click."],
+  mobileText: [
+    "Diese Übersicht passt sich Smartphone, Tablet und Desktop an. Mit einem Klick gelangst du zum Casino.",
+    "This overview adapts to smartphones, tablets and desktops. Access the casino with a click."
+  ],
   shopTitle: ["Bonus-Shop", "Bonus shop"],
-  shopText: ["Informationen zu verfügbaren Extras und Teilnahmebedingungen findest du direkt im Bonus-Shop des Betreibers.", "Find available extras and participation terms in the operator's bonus shop."],
+  shopText: [
+    "Informationen zu verfügbaren Extras und Teilnahmebedingungen findest du direkt im Bonus-Shop des Betreibers.",
+    "Find available extras and participation terms in the operator's bonus shop."
+  ],
+
+  /* Sport feature */
   sportLabel: ["Sportwetten", "Sports betting"],
   sportTitle: ["Die besten Quoten für Sportwetten", "The best odds for sports betting"],
-  sportText: ["Fußball, Tennis, Basketball und weitere Sportarten entdecken. Aktuelle Quoten, Pre-Match und Live-Märkte findest du direkt bei Beef Casino.", "Explore football, tennis, basketball and more. Find current odds, pre-match and live markets at Beef Casino."],
+  sportText: [
+    "Fußball, Tennis, Basketball und weitere Sportarten entdecken. Aktuelle Quoten, Pre-Match und Live-Märkte findest du direkt bei Beef Casino.",
+    "Explore football, tennis, basketball and more. Find current odds, pre-match and live markets at Beef Casino."
+  ],
   sportButton: ["Zu den besten Quoten", "Get the best odds"],
   sportNote: ["Quoten können sich ändern. Gewinne sind nicht garantiert.", "Odds can change. Winnings are not guaranteed."],
-  sportWidgetTitle: ["Sportwetten & Live-Quoten", "Sports betting & live odds"],
-  allSports: ["Alle Sportwetten ansehen", "View all sports betting"],
+  sportWidgetTitle: ["Sportwetten & Live-Quoten", "Sports Betting & Live Odds"],
+  allSports: ["Alle Sportwetten ansehen", "View All Sports Betting"],
+  preMatchTitle: ["Pre-Match", "Pre-Match"],
   preMatch: ["Vergleiche Wettmärkte und Bedingungen vor dem Ereignis.", "Compare markets and terms before an event."],
   liveBetTitle: ["Live-Wetten", "Live betting"],
   liveBet: ["Während des Spiels können sich Quoten und verfügbare Märkte schnell ändern.", "Odds and available markets can change quickly during an event."],
   oddsTitle: ["Quoten vergleichen", "Compare odds"],
   odds: ["Vergleiche identische Ereignisse und Wettmärkte. Beachte Abrechnungsregeln und Limits.", "Compare identical events and markets. Check settlement rules and limits."],
+
+  /* Sport attribution */
+  sportAttributionDe: ["Spielstände bereitgestellt von", "Standings provided by"],
+  sportAttributionEn: ["Standings provided by", "Standings provided by"],
+
+  /* Facts */
   facts: ["Casino im Profil", "Casino profile"],
   reliability: ["Angaben zur Zuverlässigkeit", "Reliability information"],
-  bonus: ["Bonus & Aktionen", "Bonuses & promotions"],
+  bonus: ["Bonus & Aktionen", "Bonuses & Promotions"],
   bonusTitle: ["Dein Einstieg bei Beef Casino", "Your start at Beef Casino"],
-  bonusText: ["Entdecke das aktuelle Willkommensangebot und weitere Aktionen – <strong>ohne Promo-Code</strong>. Umfang, Fristen und Umsatzbedingungen findest du direkt auf der Casino-Website.", "Explore the current welcome offer and promotions – <strong>no promo code required</strong>. Find details, deadlines and wagering terms on the casino website."],
+  bonusText: [
+    "Entdecke das aktuelle Willkommensangebot und weitere Aktionen – <strong>ohne Promo-Code</strong>. Umfang, Fristen und Umsatzbedingungen findest du direkt auf der Casino-Website.",
+    "Explore the current welcome offer and promotions – <strong>no promo code required</strong>. Find details, deadlines and wagering terms on the casino website."
+  ],
   bonusButton: ["Angebot ansehen", "View offer"],
   vipTitle: ["VIP-Club", "VIP club"],
-  vipText: ["Zusätzliche Vorteile je nach Status. Aktuelle Stufen und Bedingungen findest du beim Betreiber.", "Additional benefits depending on status. Find current tiers and terms with the operator."],
-  eventsTitle: ["Turniere & Aktionen", "Tournaments & promotions"],
-  eventsText: ["Entdecke den Aktionsbereich. Für jedes Angebot gelten die jeweiligen Teilnahmebedingungen.", "Explore the promotions section. Individual participation terms apply."],
-  empty: ["Keine passenden Titel in dieser Auswahl. Den vollständigen Katalog findest du direkt im Casino.", "No matching titles in this selection. Find the full catalogue at the casino."],
-  rtp: ["RTP bezeichnet eine theoretische Rückzahlung über sehr viele Spielrunden. Prüfe die konkrete Spielversion; einzelne Gewinne sind nicht garantiert.", "RTP describes theoretical returns over many rounds. Check the specific game version; individual winnings are not guaranteed."],
-  contact: ["Direkter Kontakt zum Casino", "Contact the casino directly"],
-  contactText: ["Nutze den offiziellen Support auf der Casino-Website für Fragen zu Konto, Spielen und Zahlungen.", "Use official support on the casino website for account, game and payment questions."],
-  supportButton: ["Zum Casino-Support", "Go to casino support"],
-  safety: ["Verantwortungsvolles Glücksspiel", "Safer gambling"],
-  safetyText: ["Glücksspiel kann süchtig machen und zu finanziellen Verlusten führen. Es ist keine Einkommensquelle. Spiele nicht mit Geld, das du für deine Lebenshaltung brauchst.", "Gambling can be addictive and lead to financial losses. It is not a source of income. Do not use money needed for living expenses."],
-  limits: ["Setze Zeit- und Geldlimits, mache Pausen und versuche nicht, Verluste durch weitere Einsätze zurückzugewinnen.", "Set time and money limits, take breaks and do not chase losses."],
-  helpNote: ["Check dein Spiel bietet deutschsprachige Hilfe. GambleAware bietet englischsprachige Informationen und Supportangebote für Großbritannien.", "Check dein Spiel offers German-language support. GambleAware provides English-language information and support for Great Britain."],
-  regionNote: ["Länder- und Zahlungsangaben stammen aus der bereitgestellten Konfiguration und belegen keine lokale Glücksspielerlaubnis. Prüfe die konkrete Domain und die Zulässigkeit in deinem Wohnsitzland.", "Country and payment information comes from the supplied configuration and does not establish local gambling authorisation. Check the specific domain and legality in your country."],
-  disclosure: ["Werbung · Casino-Verlinkungen können Provisionen erzeugen. Diese Seite informiert und leitet weiter; sie betreibt keine Casinospiele. Betreiberangaben und Bedingungen vor der Nutzung prüfen. 18+.", "Advertising · Casino links may generate commissions. This website provides information and links; it does not operate casino games. Check operator information and terms before use. 18+."]
+  vipText: [
+    "Zusätzliche Vorteile je nach Status. Aktuelle Stufen und Bedingungen findest du beim Betreiber.",
+    "Additional benefits depending on status. Find current tiers and terms with the operator."
+  ],
+  eventsTitle: ["Turniere & Aktionen", "Tournaments & Promotions"],
+  eventsText: [
+    "Entdecke den Aktionsbereich. Für jedes Angebot gelten die jeweiligen Teilnahmebedingungen.",
+    "Explore the promotions section. Individual participation terms apply."
+  ],
+  empty: [
+    "Keine passenden Titel in dieser Auswahl. Den vollständigen Katalog findest du direkt im Casino.",
+    "No matching titles in this selection. Find the full catalogue at the casino."
+  ],
+  rtp: [
+    "RTP bezeichnet eine theoretische Rückzahlung über sehr viele Spielrunden. Prüfe die konkrete Spielversion; einzelne Gewinne sind nicht garantiert.",
+    "RTP describes theoretical returns over many rounds. Check the specific game version; individual winnings are not guaranteed."
+  ],
+
+  /* Support */
+  contact: ["Direkter Kontakt zum Casino", "Contact the Casino Directly"],
+  contactText: [
+    "Nutze den offiziellen Support auf der Casino-Website für Fragen zu Konto, Spielen und Zahlungen.",
+    "Use official support on the casino website for account, game and payment questions."
+  ],
+  supportButton: ["Zum Casino-Support", "Go to Casino Support"],
+  supportChannelsTitle: ["Support-Kanäle", "Support Channels"],
+  supportChannel1: ["Live-Chat: sofortige Hilfe bei dringenden Fragen", "Live chat: instant help for urgent questions"],
+  supportChannel2: ["E-Mail-Support: detaillierte Bearbeitung komplexer Anfragen", "Email support: detailed handling of complex requests"],
+  supportChannel3: ["FAQ-Bereich: umfassende Selbstbedienungs-Ressourcen", "FAQ section: comprehensive self-service resources"],
+  supportChannel4: ["Telegram-Bot: direkte Hilfe unterwegs", "Telegram bot: direct help on the go"],
+
+  /* Safety */
+  safety: ["Verantwortungsvolles Glücksspiel", "Safer Gambling"],
+  safetyText: [
+    "Glücksspiel kann süchtig machen und zu finanziellen Verlusten führen. Es ist keine Einkommensquelle. Spiele nicht mit Geld, das du für deine Lebenshaltung brauchst.",
+    "Gambling can be addictive and lead to financial losses. It is not a source of income. Do not use money needed for living expenses."
+  ],
+  limits: [
+    "Setze Zeit- und Geldlimits, mache Pausen und versuche nicht, Verluste durch weitere Einsätze zurückzugewinnen.",
+    "Set time and money limits, take breaks and do not chase losses."
+  ],
+  helpNote: [
+    "Check dein Spiel bietet deutschsprachige Hilfe. GambleAware bietet englischsprachige Informationen und Supportangebote für Großbritannien.",
+    "Check dein Spiel offers German-language support. GambleAware provides English-language information and support for Great Britain."
+  ],
+  regionNote: [
+    "Länder- und Zahlungsangaben stammen aus der bereitgestellten Konfiguration und belegen keine lokale Glücksspielerlaubnis. Prüfe die konkrete Domain und die Zulässigkeit in deinem Wohnsitzland.",
+    "Country and payment information comes from the supplied configuration and does not establish local gambling authorisation. Check the specific domain and legality in your country."
+  ],
+  disclosure: [
+    "Werbung · Casino-Verlinkungen können Provisionen erzeugen. Diese Seite informiert und leitet weiter; sie betreibt keine Casinospiele. Betreiberangaben und Bedingungen vor der Nutzung prüfen. 18+.",
+    "Advertising · Casino links may generate commissions. This website provides information and links; it does not operate casino games. Check operator information and terms before use. 18+."
+  ],
+
+  /* FAQ */
+  faqTitle: ["Häufig gestellte Fragen", "Frequently Asked Questions"],
+  faqEyebrow: ["FAQ", "FAQ"],
+  faq1q: ["Welche Dokumente werden für die Registrierung bei Beef Casino benötigt?", "Which documents are required for registration at Beef Casino?"],
+  faq1a: [
+    "Für die Verifizierung werden ein gültiger Ausweis oder Reisepass sowie ein Adressnachweis benötigt. Die Prüfung dauert in der Regel 24 bis 48 Stunden.",
+    "Verification requires a valid ID card or passport and proof of address. The review typically takes 24 to 48 hours."
+  ],
+  faq2q: ["Wie hoch ist der Willkommensbonus bei Beef Casino?", "How high is the welcome bonus at Beef Casino?"],
+  faq2a: [
+    "Neukunden erhalten bis zu 150 % Einzahlungsbonus auf die erste Einzahlung. Auf die zweite Einzahlung gibt es gestaffelte Freispiele bis 600 FS, auf die dritte Einzahlung 75 % Bonus.",
+    "New customers receive up to 150% deposit bonus on the first deposit. On the second deposit, tiered free spins up to 600 FS await, and on the third deposit, 75% bonus."
+  ],
+  faq3q: ["Welche Zahlungsmethoden stehen bei Beef Casino zur Verfügung?", "Which payment methods are available at Beef Casino?"],
+  faq3a: [
+    "Verfügbar sind unter anderem Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay sowie Krypto-Währungen wie Bitcoin, Solana, XRP und USDT. Auszahlungen dauern je nach Methode 24 bis 72 Stunden.",
+    "Available methods include Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay, and cryptocurrencies such as Bitcoin, Solana, XRP, and USDT. Withdrawals take 24 to 72 hours depending on the method."
+  ],
+  faq4q: ["Ist Beef Casino in Deutschland legal?", "Is Beef Casino legal in Germany?"],
+  faq4a: [
+    "Beef Casino operiert unter einer Curaçao-Lizenz. Eine deutsche Glücksspiellizenz (GGL) liegt nicht vor. Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland.",
+    "Beef Casino operates under a Curaçao license. A German gambling license (GGL) is not available. Check the legality in your country of residence before use."
+  ],
+  faq5q: ["Gibt es bei Beef Casino regelmäßige Turniere?", "Are there regular tournaments at Beef Casino?"],
+  faq5a: [
+    "Ja, Beef Casino veranstaltet wöchentliche Turniere mit Preispools. VIP-Mitglieder erhalten Zugang zu exklusiven High-Stake-Turnieren.",
+    "Yes, Beef Casino hosts weekly tournaments with prize pools. VIP members get access to exclusive high-stake tournaments."
+  ],
+  faq6q: ["Welche Support-Kanäle bietet Beef Casino?", "Which support channels does Beef Casino offer?"],
+  faq6a: [
+    "Der Support ist rund um die Uhr per Live-Chat und E-Mail erreichbar. Zusätzlich gibt es einen FAQ-Bereich und einen Telegram-Bot.",
+    "Support is available 24/7 via live chat and email. There is also an FAQ section and a Telegram bot."
+  ],
+  faq7q: ["Wie hoch ist die Mindestauszahlung bei Beef Casino?", "What is the minimum payout at Beef Casino?"],
+  faq7a: [
+    "Die Mindestauszahlung beträgt 10 Euro. Je nach Zahlungsmethode können abweichende Mindestbeträge gelten.",
+    "The minimum payout is 10 euros. Depending on the payment method, different minimum amounts may apply."
+  ],
+  faq8q: ["Wie schnell erfolgt eine Auszahlung bei Beef Casino?", "How fast is a payout at Beef Casino?"],
+  faq8a: [
+    "Die Auszahlungsdauer hängt von der gewählten Methode ab. Kryptowährungen wie <strong>Solana</strong>, <strong>XRP</strong> oder <strong>Stellar</strong> werden oft innerhalb von Sekunden bis wenigen Minuten bestätigt. <strong>USDT über das Tron-Netzwerk (TRC20)</strong> ist ebenfalls nahezu sofort. Klassische Banküberweisungen dauern 1 bis 3 Werktage.",
+    "The payout duration depends on the chosen method. Cryptocurrencies such as <strong>Solana</strong>, <strong>XRP</strong>, or <strong>Stellar</strong> are often confirmed within seconds to a few minutes. <strong>USDT via the Tron network (TRC20)</strong> is also nearly instant. Classic bank transfers take 1 to 3 business days."
+  ],
+
+  /* Social proof template (uses __N__ placeholder) */
+  socialProof: [
+    "In den letzten 24 Stunden: <strong>__N__ Spieler</strong> haben über diese Seite zu Beef Casino gefunden.",
+    "In the last 24 hours: <strong>__N__ players</strong> found Beef Casino via this page."
+  ]
 };
 
 const GAMES = [
-  { id: "le-bandit", name: "Le Bandit", provider: "Hacksaw Gaming", symbol: "slots", rtp: "96,05 %", vol: "Hoch" },
-  { id: "gates-of-olympus", name: "Gates of Olympus", provider: "Pragmatic Play", symbol: "slots", rtp: "96,50 %", vol: "Sehr hoch" },
-  { id: "duck-hunters", name: "Duck Hunters", provider: "Nolimit City", symbol: "slots", rtp: "96,02 %", vol: "Hoch" },
-  { id: "big-bass-bonanza", name: "Big Bass Bonanza", provider: "Pragmatic Play", symbol: "slots", rtp: "96,71 %", vol: "Mittel" },
-  { id: "book-of-ra-magic", name: "Book of Ra Magic", provider: "Novomatic", symbol: "slots", rtp: "95,03 %", vol: "Mittel" },
-  { id: "chicken-road-2", name: "Chicken Road 2", provider: "Instant games", symbol: "crash", rtp: "97,00 %", vol: "Mittel" },
-  { id: "roulette", name: "Roulette", provider: "Table games", symbol: "sport", rtp: "97,30 %", vol: "Niedrig" },
-  { id: "blackjack", name: "Blackjack", provider: "Table games", symbol: "cards", rtp: "99,50 %", vol: "Niedrig" },
-  { id: "baccarat", name: "Baccarat", provider: "Table games", symbol: "cards", rtp: "98,94 %", vol: "Niedrig" },
-  { id: "sweet-bonanza", name: "Sweet Bonanza", provider: "Pragmatic Play", symbol: "live", rtp: "96,51 %", vol: "Hoch" }
+  { id: "le-bandit", name: "Le Bandit", provider: "Hacksaw Gaming", symbol: "slots", rtp: "96,05 %", vol: "Hoch", volEn: "High" },
+  { id: "gates-of-olympus", name: "Gates of Olympus", provider: "Pragmatic Play", symbol: "slots", rtp: "96,50 %", vol: "Sehr hoch", volEn: "Very high" },
+  { id: "duck-hunters", name: "Duck Hunters", provider: "Nolimit City", symbol: "slots", rtp: "96,02 %", vol: "Hoch", volEn: "High" },
+  { id: "big-bass-bonanza", name: "Big Bass Bonanza", provider: "Pragmatic Play", symbol: "slots", rtp: "96,71 %", vol: "Mittel", volEn: "Medium" },
+  { id: "book-of-ra-magic", name: "Book of Ra Magic", provider: "Novomatic", symbol: "slots", rtp: "95,03 %", vol: "Mittel", volEn: "Medium" },
+  { id: "chicken-road-2", name: "Chicken Road 2", provider: "Instant games", symbol: "crash", rtp: "97,00 %", vol: "Mittel", volEn: "Medium" },
+  { id: "roulette", name: "Roulette", provider: "Table games", symbol: "sport", rtp: "97,30 %", vol: "Niedrig", volEn: "Low" },
+  { id: "blackjack", name: "Blackjack", provider: "Table games", symbol: "cards", rtp: "99,50 %", vol: "Niedrig", volEn: "Low" },
+  { id: "baccarat", name: "Baccarat", provider: "Table games", symbol: "cards", rtp: "98,94 %", vol: "Niedrig", volEn: "Low" },
+  { id: "sweet-bonanza", name: "Sweet Bonanza", provider: "Pragmatic Play", symbol: "live", rtp: "96,51 %", vol: "Hoch", volEn: "High" }
 ];
 
 const CATEGORIES = [
   ["slots", "Slots", "Slots"],
-  ["live", "Live-Casino", "Live casino"],
+  ["live", "Live-Casino", "Live Casino"],
   ["sport", "Roulette", "Roulette"],
   ["cards", "Blackjack", "Blackjack"],
   ["cards", "Baccarat", "Baccarat"],
-  ["crash", "Sofortspiele", "Instant games"],
+  ["crash", "Sofortspiele", "Instant Games"],
   ["trophy", "Jackpots", "Jackpots"],
   ["cards", "Poker", "Poker"],
-  ["dice", "Craps & Würfel", "Craps & dice"],
+  ["dice", "Craps & Würfel", "Craps & Dice"],
   ["dice", "Keno", "Keno"],
-  ["gift", "Rubbellose", "Scratch cards"],
+  ["gift", "Rubbellose", "Scratch Cards"],
   ["dice", "Bingo", "Bingo"],
-  ["cards", "Video Poker", "Video poker"],
-  ["sport", "Sportwetten", "Sports betting"],
+  ["cards", "Video Poker", "Video Poker"],
+  ["sport", "Sportwetten", "Sports Betting"],
   ["sport", "eSports", "eSports"]
 ];
 
@@ -1179,11 +1406,38 @@ const HASH_TO_VIEW = Object.fromEntries(
   Object.entries(VIEW_TO_HASH).map(([k, v]) => [v, k])
 );
 
+/* Fallback Sofascore URLs (falls config.sportWidgets fehlt) */
+const SOFASCORE_FALLBACK = {
+  bundesliga: {
+    de: "https://widgets.sofascore.com/de-DE/embed/tournament/42/season/97464/standings/Bundesliga%2026%2F27?widgetTitle=Bundesliga%2026%2F27&showCompetitionLogo=true",
+    en: "https://widgets.sofascore.com/embed/tournament/42/season/97464/standings/Bundesliga%2026%2F27?widgetTitle=Bundesliga%2026%2F27&showCompetitionLogo=true"
+  },
+  premierLeague: {
+    de: "https://widgets.sofascore.com/de-DE/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true",
+    en: "https://widgets.sofascore.com/embed/tournament/1/season/96668/standings/Premier%20League%2026%2F27?widgetTitle=Premier%20League%2026%2F27&showCompetitionLogo=true"
+  }
+};
+
+/* Sofascore-Link (für Attribution) */
+const SOFASCORE_LINKS = {
+  bundesliga: {
+    de: "https://www.sofascore.com/de/football/tournament/germany/bundesliga/35#id:97464",
+    en: "https://www.sofascore.com/football/tournament/germany/bundesliga/35#id:97464"
+  },
+  premierLeague: {
+    de: "https://www.sofascore.com/de/football/tournament/england/premier-league/17#id:96668",
+    en: "https://www.sofascore.com/football/tournament/england/premier-league/17#id:96668"
+  }
+};
+
 let lang = "de";
 let view = "home";
 let query = "";
 let toastTimer;
 let trustAnimated = false;
+
+/* Aktuelle Liga: null = noch nicht manuell gesetzt → folgt Sprache */
+let currentLeague = null;
 
 try {
   const stored = localStorage.getItem("beef-lang");
@@ -1195,6 +1449,18 @@ try {
 
 const t = key => TEXT[key]?.[lang === "de" ? 0 : 1] || key;
 
+/* Config-Wert je nach Sprache */
+function localizedValue(deValue, enValue) {
+  if (lang === "en" && enValue) return enValue;
+  return deValue;
+}
+
+/* Aktive Liga: manuell gesetzt oder Sprache-Default */
+function activeLeague() {
+  if (currentLeague) return currentLeague;
+  return lang === "de" ? "bundesliga" : "premierLeague";
+}
+
 function notify(message) {
   const box = document.getElementById("toast");
   box.textContent = message;
@@ -1203,7 +1469,7 @@ function notify(message) {
   toastTimer = setTimeout(() => { box.hidden = true; }, 5000);
 }
 
-/* GTM dataLayer – alle Events werden hier eingereiht */
+/* GTM dataLayer */
 function trackEvent(name, params) {
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
@@ -1266,7 +1532,6 @@ function navigation() {
     button.onclick = event => {
       event.preventDefault();
       switchView(id, true);
-      // Auf Mobile: Sidebar schließen nach Klick
       if (window.matchMedia("(max-width: 800px)").matches) {
         document.getElementById("sidebar").classList.remove("open");
       }
@@ -1465,7 +1730,7 @@ function renderRtpTable() {
       '<td>' + g.name + '</td>' +
       '<td class="muted">' + g.provider + '</td>' +
       '<td class="rtp">' + g.rtp + '</td>' +
-      '<td class="vol muted">' + g.vol + '</td>';
+      '<td class="vol muted">' + localizedValue(g.vol, g.volEn) + '</td>';
     return tr;
   }));
 }
@@ -1484,7 +1749,8 @@ function renderTrustWidget() {
     wrap.className = "bar";
     const head = document.createElement("div");
     head.className = "bar-head";
-    head.innerHTML = '<b>' + item.label + '</b><span>' + item.value + '</span>';
+    const label = lang === "en" && item.labelEn ? item.labelEn : item.label;
+    head.innerHTML = '<b>' + label + '</b><span>' + item.value + '</span>';
     const track = document.createElement("div");
     track.className = "bar-track";
     const fill = document.createElement("div");
@@ -1528,7 +1794,6 @@ function renderTrustWidget() {
   }
 }
 
-/* Tägliche Social-Proof-Zeile: Zahl zwischen 11 und 21, ändert sich pro Tag */
 function renderSocialProof() {
   const el = document.getElementById("social-proof-line");
   if (!el) return;
@@ -1538,10 +1803,9 @@ function renderSocialProof() {
   const pseudoRandom = (seed * 9301 + 49297) % 233280;
   const value = 11 + (pseudoRandom % 11);
 
-  el.innerHTML = 'In den letzten 24 Stunden: <strong>' + value + ' Spieler</strong> haben über diese Seite zu Beef Casino gefunden.';
+  el.innerHTML = t("socialProof").replace("__N__", String(value));
 }
 
-/* Footer "Letzte Aktualisierung" mit <time datetime="..."> für Google */
 function renderFooterUpdated() {
   const el = document.getElementById("footer-updated");
   if (!el) return;
@@ -1672,8 +1936,8 @@ function facts() {
   const de = lang === "de";
   const data = [
     [de ? "Spiele" : "Games", CONFIG.gameCount],
-    [de ? "Spieleanbieter" : "Game providers", CONFIG.providerCount],
-    ["Support", CONFIG.supportHours],
+    [de ? "Spieleanbieter" : "Game providers", localizedValue(CONFIG.providerCount, CONFIG.providerCountEn)],
+    ["Support", localizedValue(CONFIG.supportHours, CONFIG.supportHoursEn)],
     [de ? "Länder" : "Countries", listText(CONFIG.geoCountries)],
     [de ? "Sprachen" : "Languages", listText(CONFIG.languages)],
     [de ? "Währungen" : "Currencies", listText(CONFIG.currencies)]
@@ -1784,22 +2048,34 @@ function setupRegEasterEgg() {
   });
 }
 
-/* Sport-Widget: iframe src + Attribution je nach Sprache */
+/* Sport-Widget: iframe src, Toggle-State, Attribution */
 function renderSportEmbed() {
   const iframe = document.getElementById("sofa-standings-embed-1-96668");
   if (!iframe) return;
 
-  const src = SOFASCORE_EMBED[lang] || SOFASCORE_EMBED.de;
-  if (iframe.getAttribute("src") !== src) {
+  const widgets = (CONFIG.sportWidgets && Object.keys(CONFIG.sportWidgets).length)
+    ? CONFIG.sportWidgets
+    : SOFASCORE_FALLBACK;
+  const leagueKey = activeLeague();
+  const league = widgets[leagueKey];
+  const src = league ? (league[lang] || league.de) : "";
+  if (src && iframe.getAttribute("src") !== src) {
     iframe.setAttribute("src", src);
   }
 
-  document.querySelectorAll(".attr-de").forEach(el => {
-    el.hidden = lang !== "de";
+  // Toggle-Buttons: aktiven Zustand setzen
+  document.querySelectorAll(".league-toggle [data-league]").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.league === leagueKey);
   });
-  document.querySelectorAll(".attr-en").forEach(el => {
-    el.hidden = lang !== "en";
-  });
+
+  // Attribution-Link (Sofascore) je nach Liga und Sprache
+  const attr = document.getElementById("sport-attribution");
+  if (attr) {
+    const links = SOFASCORE_LINKS[leagueKey] || SOFASCORE_LINKS.premierLeague;
+    const href = links[lang] || links.de;
+    const label = lang === "de" ? "Spielstände bereitgestellt von" : "Standings provided by";
+    attr.innerHTML = label + ' <a target="_blank" rel="noopener" href="' + href + '">Sofascore</a>';
+  }
 }
 
 function render() {
@@ -1810,9 +2086,9 @@ function render() {
   });
 
   document.getElementById("stat-games").textContent = CONFIG.gameCount;
-  document.getElementById("stat-providers").textContent = CONFIG.providerCount;
-  document.getElementById("stat-support").textContent = CONFIG.supportHours;
-  document.getElementById("support-hours").textContent = CONFIG.supportHours;
+  document.getElementById("stat-providers").textContent = localizedValue(CONFIG.providerCount, CONFIG.providerCountEn);
+  document.getElementById("stat-support").textContent = localizedValue(CONFIG.supportHours, CONFIG.supportHoursEn);
+  document.getElementById("support-hours").textContent = localizedValue(CONFIG.supportHours, CONFIG.supportHoursEn);
 
   document.getElementById("hero-description").textContent = lang === "de"
     ? "Ein vielseitiges Casino mit " + CONFIG.gameCount + " Spielen, Live-Tischen und Sportwetten. Über 100 Provider, 17 Zahlungsmethoden, Rakeback und ein mehrstufiges Bonussystem. Alles in einem Überblick."
@@ -1824,13 +2100,13 @@ function render() {
 
   const benefits = lang === "de" ? [
     CONFIG.gameCount + " Spiele und vielfältige Spielarten",
-    CONFIG.providerCount + " Anbieter im Spielangebot",
-    "Live-Tische und " + CONFIG.supportHours + "-Support",
+    localizedValue(CONFIG.providerCount, CONFIG.providerCountEn) + " Anbieter im Spielangebot",
+    "Live-Tische und " + localizedValue(CONFIG.supportHours, CONFIG.supportHoursEn) + "-Support",
     "VIP, Bonusaktionen und Rakeback entdecken"
   ] : [
     CONFIG.gameCount + " games and varied game types",
-    CONFIG.providerCount + " providers in the selection",
-    "Live tables and " + CONFIG.supportHours + " support",
+    localizedValue(CONFIG.providerCount, CONFIG.providerCountEn) + " providers in the selection",
+    "Live tables and " + localizedValue(CONFIG.supportHours, CONFIG.supportHoursEn) + " support",
     "Explore VIP benefits, promotions and rakeback"
   ];
 
@@ -1899,6 +2175,14 @@ if (mobileMenuBtn) {
   };
 }
 
+/* Liga-Toggle: manuell umschalten */
+document.querySelectorAll(".league-toggle [data-league]").forEach(btn => {
+  btn.addEventListener("click", () => {
+    currentLeague = btn.dataset.league;
+    renderSportEmbed();
+  });
+});
+
 function socialLink(id, url, symbol) {
   const link = document.getElementById(id);
   link.innerHTML = icon(symbol);
@@ -1924,6 +2208,8 @@ document.getElementById("search").oninput = event => {
 
 document.getElementById("language").onchange = event => {
   lang = event.target.value;
+  // Bei Sprachwechsel: Liga auf Sprach-Default zurücksetzen
+  currentLeague = null;
   try { localStorage.setItem("beef-lang", lang); } catch {}
   render();
 };
