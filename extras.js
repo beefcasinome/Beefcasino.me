@@ -28,15 +28,15 @@
   const DEFAULT_TRUST_LOGOS = [
     {
       name: "CGA",
-      image: "images/Trust/cga.svg"
+      image: "images/trust/cga.png"
     },
     {
       name: "Mr. Gamble",
-      image: "images/Trust/mr-gamble.svg"
+      image: "images/trust/mr-gamble.png"
     },
     {
       name: "AskGamblers",
-      image: "images/Trust/askgamblers.svg"
+      image: "images/trust/askgamblers.png"
     }
   ];
 

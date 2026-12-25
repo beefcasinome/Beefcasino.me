@@ -15,7 +15,7 @@ window.BEEF_CONFIG = {
    *                Provider, Kategorien, Sport-Widget, "Jetzt spielen",
    *                "Zum Casino-Support" – ALSO ALLES außer dem Easter Egg.
    *
-   * altCasinoUrl = NUR für den Easter Egg (10× Klick auf die
+   * altCasinoUrl = NUR für den Easter Egg (5× Klick auf die
    *                Überschrift "Registrierung & Verifizierung").
    *                Wird NIEMALS von anderen Buttons verwendet.
    */
@@ -43,8 +43,9 @@ window.BEEF_CONFIG = {
 
   /* Bilder */
   headerLogo: "images/Beefcasino.png",
+  heroLogo: "images/Beef.png",
   heroImage: "images/Platzhalter-Logo-1.png",
-  sportImage: "images/Sportwetten.webp",
+  sportImage: "images/sportwetten.webp",
   bonusImage: "images/bonus.webp",
 
   /* Anzeigewerte */
@@ -68,36 +69,37 @@ window.BEEF_CONFIG = {
   operator: "",
   licence: "",
   geoCountries: ["DE", "AT", "CH", "CA", "LT", "LV", "EE", "PL"],
-  languages: ["Deutsch", "Englisch"],
+  languages: ["Deutsch", "Englisch", "Russisch", "Französisch", "Polnisch"],
+  languagesEn: ["German", "English", "Russian", "French", "Polish"],
   currencies: ["EUR", "USD", "BTC", "USDT", "ETH", "CAD"],
 
   xUrl: "https://x.com/beefcasino_me",
   instagramUrl: "https://www.instagram.com/beefcasino.my.to/",
 
   trustLogos: [
-    { name: "CGA", image: "images/Trust/cga.png" },
-    { name: "Mr. Gamble", image: "images/Trust/mr-gamble.png" },
-    { name: "AskGamblers", image: "images/Trust/askgamblers.png" }
+    { name: "CGA", image: "images/trust/cga.png" },
+    { name: "Mr. Gamble", image: "images/trust/mr-gamble.png" },
+    { name: "AskGamblers", image: "images/trust/askgamblers.png" }
   ],
 
   payments: [
     { name: "BLIK", image: "images/payments/blik.png" },
-    { name: "Open Banking", image: "images/payments/open-banking.svg" },
-    { name: "Visa", image: "images/payments/visa.svg" },
-    { name: "Mastercard", image: "images/payments/mastercard.svg" },
-    { name: "Apple Pay", image: "images/payments/apple-pay.svg" },
-    { name: "Google Pay", image: "images/payments/google-pay.svg" },
-    { name: "Paysafecard", image: "images/payments/paysafecard.svg" },
-    { name: "Skrill", image: "images/payments/skrill.svg" },
-    { name: "Neteller", image: "images/payments/neteller.svg" },
-    { name: "Rapid Transfer", image: "images/payments/rapid-transfer.svg" },
-    { name: "Flexepin", image: "images/payments/flexepin.svg" },
-    { name: "MiFinity", image: "images/payments/mifinity.svg" },
-    { name: "Jeton Wallet", image: "images/payments/jeton-wallet.svg" },
-    { name: "Trustly", image: "images/payments/trustly.svg" },
-    { name: "eps", image: "images/payments/eps.svg" },
-    { name: "Crypto", image: "images/payments/crypto.svg" },
-    { name: "Binance Pay", image: "images/payments/binance-pay.svg" }
+    { name: "Open Banking", image: "images/payments/open-banking.png" },
+    { name: "Visa", image: "images/payments/visa.png" },
+    { name: "Mastercard", image: "images/payments/mastercard.png" },
+    { name: "Apple Pay", image: "images/payments/apple-pay.png" },
+    { name: "Google Pay", image: "images/payments/google-pay.png" },
+    { name: "Paysafecard", image: "images/payments/paysafecard.png" },
+    { name: "Skrill", image: "images/payments/skrill.png" },
+    { name: "Neteller", image: "images/payments/neteller.png" },
+    { name: "Rapid Transfer", image: "images/payments/rapid-transfer.png" },
+    { name: "Flexepin", image: "images/payments/flexepin.png" },
+    { name: "MiFinity", image: "images/payments/mifinity.png" },
+    { name: "Jeton Wallet", image: "images/payments/jeton-wallet.png" },
+    { name: "Trustly", image: "images/payments/trustly.png" },
+    { name: "eps", image: "images/payments/eps.png" },
+    { name: "Crypto", image: "images/payments/crypto.png" },
+    { name: "Binance Pay", image: "images/payments/binance-pay.png" }
   ],
 
   paymentLogos: {},
@@ -105,27 +107,26 @@ window.BEEF_CONFIG = {
   providerFallbackLogo: "",
 
   providerLogos: {
-    "Nolimit City": "images/providers/nolimit-city.svg",
-    "Novomatic": "images/providers/novomatic.svg",
-    "Pragmatic Play": "images/providers/pragmatic-play.svg",
-    "NetEnt": "images/providers/netent.svg",
-    "Evolution": "images/providers/evolution.svg",
-    "Hacksaw Gaming": "images/providers/hacksaw-gaming.svg",
-    "Microgaming": "images/providers/microgaming.svg",
-    "Play’n GO": "images/providers/playn-go.svg",
-    "Red Tiger": "images/providers/red-tiger.svg",
-    "Big Time Gaming": "images/providers/big-time-gaming.svg",
-    "Yggdrasil": "images/providers/yggdrasil.svg",
-    "Relax Gaming": "images/providers/relax-gaming.svg",
-    "Push Gaming": "images/providers/push-gaming.svg",
-    "Quickspin": "images/providers/quickspin.svg",
-    "ELK Studios": "images/providers/elk-studios.svg",
-    "Thunderkick": "images/providers/thunderkick.svg",
-    "BGaming": "images/providers/bgaming.svg",
-    "Betsoft": "images/providers/betsoft.svg",
-    "Amusnet": "images/providers/amusnet.svg",
-    "3 Oaks Gaming": "images/providers/3-oaks-gaming.svg",
-    "AvatarUX": "images/providers/avatarux.svg"
+    "Nolimit City": "images/providers/nolimit-city.png",
+    "Novomatic": "images/providers/novomatic.png",
+    "Pragmatic Play": "images/providers/pragmatic-play.png",
+    "NetEnt": "images/providers/netent.png",
+    "Evolution": "images/providers/evolution.png",
+    "Hacksaw Gaming": "images/providers/hacksaw-gaming.png",
+    "Microgaming": "images/providers/microgaming.png",
+    "Play’n GO": "images/providers/playn-go.png",
+    "Red Tiger": "images/providers/red-tiger.png",
+    "Big Time Gaming": "images/providers/big-time-gaming.png",
+    "Yggdrasil": "images/providers/yggdrasil.png",
+    "Relax Gaming": "images/providers/relax-gaming.png",
+    "Quickspin": "images/providers/quickspin.png",
+    "ELK Studios": "images/providers/elk-studios.png",
+    "Thunderkick": "images/providers/thunderkick.png",
+    "BGaming": "images/providers/bgaming.png",
+    "Betsoft": "images/providers/betsoft.png",
+    "Amusnet Interactive": "images/providers/amusnet.png",
+    "3 Oaks Gaming": "images/providers/3-oaks-gaming.png",
+    "AvatarUX": "images/providers/avatarux.png"
   },
 
   gameImages: {
@@ -137,7 +138,7 @@ window.BEEF_CONFIG = {
     "chicken-road-2": "images/chicken-road-2.png",
     "roulette": "images/R-O-U-L-E-T-T-E.png",
     "blackjack": "images/B-L-A-C-K-J-A-C-K.png",
-    "baccarat": "images/B-A-C-C-A-R-A-T.png",
+    "divine-fortune": "images/divine-fortune.webp",
     "sweet-bonanza": "images/sweet-bonanza.png"
   },
 
