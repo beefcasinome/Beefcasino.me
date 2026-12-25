@@ -14,7 +14,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <title>Beef Casino 2026: 13.000+ Slots, 100+ Spieleanbieter, Bonus & Einzahlungen</title>
 <meta name="description" content="Beef Casino im Überblick 2026: 13.000+ Slots, über 100 Spieleanbieter, bis zu 250 % Bonus + 600 Freispiele, schnelle Einzahlungen und Auszahlungen (Krypto unter 1 Min. bis 42 Std.). Trust-Score 9,4/10.">
-<meta name="keywords" content="Beef Casino, Beefcasino, Beef, 13.000 Slots, über 100 Spieleanbieter, Casino Einzahlungen, Beef Casino Einzahlungen, Casino Auszahlungen, 250 % Bonus, 600 Freispiele, BLIK, Krypto Casino, Live Casino, Sportwetten">
+<meta name="keywords" content="Beef Casino, Beefcasino, Beef, Beef Casino Login, Beefcasino Einzahlung, Casino Einzahlungen, Beef Casino Einzahlungen, Casino Auszahlungen, Casino Bonus, 250 % Bonus, 600 Freispiele, 13.000 Slots, über 100 Spieleanbieter, BLIK, Krypto Casino, Live Casino, Sportwetten">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://beefcasino.me/">
 
@@ -104,12 +104,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "Product",
         "@id": "https://beefcasino.me/#product",
         "name": "Beef Casino",
+        "alternateName": ["Beefcasino", "Beef Casino DE"],
         "image": "https://beefcasino.me/images/Beefcasino.png",
         "brand": {
           "@type": "Brand",
           "name": "Beef Casino"
         }
       },
+      "reviewBody": "Beef Casino bietet über 13.000 Slots, mehr als 100 Spieleanbieter, Sportwetten, 17 Zahlungsmethoden ab 10 € Einzahlung (inkl. BLIK, Visa und Krypto-Auszahlungen unter 1 Minute) sowie bis zu 250 % Bonus + 600 Freispiele ohne Promo-Code.",
       "reviewRating": {
         "@type": "Rating",
         "ratingValue": "9.4",
@@ -200,6 +202,11 @@ img{max-width:100%;height:auto;display:block}
 .nav-item:hover{background:rgba(255,255,255,.04);color:var(--text)}
 .nav-item.active{background:var(--surface-2);color:var(--text)}
 .nav-item.active .icon{color:var(--emerald-2)}
+.nav-group-toggle{justify-content:flex-start}
+.nav-chevron{width:15px;height:15px;margin-left:auto;color:var(--dim);transition:transform .2s ease,color .15s;flex-shrink:0}
+.nav-group-toggle:hover .nav-chevron,.nav-group-toggle[aria-expanded="true"] .nav-chevron{color:var(--emerald-2)}
+.nav-group-toggle[aria-expanded="true"] .nav-chevron{transform:rotate(180deg)}
+.nav-submenu{padding-left:14px;margin:2px 0 4px}
 .side-bottom{margin-top:auto;border-top:1px solid var(--line);padding:16px 8px 0}
 .socials{display:flex;gap:8px;margin-bottom:12px}
 .social{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line);color:var(--muted);transition:color .12s,border-color .12s}
@@ -228,8 +235,8 @@ h3{font-size:15px;margin:0 0 8px;letter-spacing:-.1px}
 p{color:var(--muted);margin:10px 0}
 .eyebrow{color:var(--emerald-2);font-size:10px;letter-spacing:1.6px;text-transform:uppercase;font-weight:600}
 .section{margin-top:28px}
-.section-head{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:14px}
-.section-head h2{margin:0}
+.section-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px 16px;margin-bottom:14px}
+.section-head h2,.section-head h3{margin:0;min-width:0}
 
 /* ---------- HERO ---------- */
 .hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;padding:32px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
@@ -258,23 +265,59 @@ p{color:var(--muted);margin:10px 0}
   background:var(--emerald);color:#052e22;
   font-weight:700;font-size:15px;letter-spacing:-.2px;
   border:none;
-  transition:background .15s, box-shadow .3s, transform .1s ease-out;
+  transition:background .15s, box-shadow .3s, transform .12s cubic-bezier(.22,1,.36,1);
   will-change:transform;
 }
 .primary:hover{background:var(--emerald-2);box-shadow:0 0 24px rgba(16,185,129,.35)}
+.primary:active{transform:scale(.95)!important}
 .primary .arrow{font-size:13px;opacity:.7}
+
+@keyframes buttonPress{
+  0%{transform:scale(1)}
+  35%{transform:scale(.94)}
+  70%{transform:scale(1.015)}
+  100%{transform:scale(1)}
+}
+.is-pressed{animation:buttonPress .28s cubic-bezier(.22,1,.36,1)!important}
 
 .secondary{
   display:inline-flex;align-items:center;gap:8px;
   padding:13px 18px;border-radius:8px;
   background:transparent;color:var(--text);
   border:1px solid var(--line-strong);font-weight:600;font-size:14px;
-  transition:border-color .12s,background .12s;
+  transition:border-color .12s,background .12s,transform .12s ease;
 }
 .secondary:hover{border-color:var(--emerald-2);background:rgba(16,185,129,.06)}
+.secondary:active,.fs-calc-btn:active,.league-toggle button:active,.support-mail-link:active{transform:scale(.96)}
 
-.link-button{background:none;padding:5px 0;color:var(--emerald-2);font-size:12px;text-decoration:underline}
-.link-button:hover{color:var(--text)}
+.link-button{
+  display:inline-flex;align-items:center;gap:7px;
+  padding:7px 12px;border-radius:7px;
+  background:rgba(16,185,129,.08);
+  border:1px solid rgba(16,185,129,.24);
+  color:var(--emerald-2);
+  font-size:12px;font-weight:600;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:background .15s,border-color .15s,color .15s,transform .12s ease;
+}
+.link-button::after{
+  content:"";
+  width:5px;height:5px;
+  border-right:1.6px solid currentColor;
+  border-top:1.6px solid currentColor;
+  transform:rotate(45deg);
+  opacity:.85;
+  transition:transform .15s ease;
+}
+.link-button:hover{
+  background:rgba(16,185,129,.16);
+  border-color:rgba(52,211,153,.5);
+  color:#fff;
+  transform:translateY(-1px);
+}
+.link-button:hover::after{transform:translateX(2px) rotate(45deg)}
+.link-button:active{transform:scale(.96)}
 .fine{font-size:11px;color:var(--dim);margin-top:8px}
 
 /* Trust-Score-Widget */
@@ -468,17 +511,15 @@ p{color:var(--muted);margin:10px 0}
 /* ---------- LOGOS ---------- */
 .logo-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .logo-chip{min-width:104px;height:52px;display:flex;align-items:center;justify-content:center;padding:0 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface-2);overflow:hidden;transition:border-color .15s,transform .15s}
-.logo-chip:hover{border-color:var(--emerald-2);transform:translateY(-1px)}
+.logo-chip:hover{border-color:var(--emerald-2);transform:translateY(-2px)}
 .logo-chip span{color:var(--text);font-size:11px;font-weight:600}
 .logo-chip img{max-width:100%;max-height:100%;width:100%;height:100%;object-fit:contain;display:block}
 .logo-chip.loaded{width:108px;height:52px;padding:6px 8px;background:var(--surface-2);border-color:var(--line)}
-#home-providers{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.15) transparent;padding-bottom:6px;-webkit-overflow-scrolling:touch}
-#home-providers::-webkit-scrollbar{height:5px}
-#home-providers::-webkit-scrollbar-track{background:transparent}
-#home-providers::-webkit-scrollbar-thumb{background:rgba(255,255,255,.15);border-radius:99px}
-#home-providers .logo-chip{flex:0 0 auto;min-width:auto;height:44px;padding:0 12px;white-space:nowrap}
-#home-providers .logo-chip.loaded{width:96px;height:44px;padding:5px 7px}
-#home-providers .logo-chip span{font-size:11px;white-space:nowrap}
+#home-providers{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin-top:8px}
+#home-providers .logo-chip,
+#home-providers .logo-chip.loaded{width:100%;min-width:0;height:34px;padding:5px 6px;border-radius:8px}
+#home-providers .logo-chip img{width:auto;height:auto;max-width:86%;max-height:20px;object-fit:contain}
+#home-providers .logo-chip span{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* ---------- HERO TRUST BADGES ---------- */
 .hero-badges{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
@@ -666,7 +707,7 @@ footer button:hover{color:var(--text)}
 
 /* ---------- COLLAPSED (Desktop) ---------- */
 body.collapsed{--side:68px}
-.collapsed .side-brand,.collapsed .side-caption,.collapsed .nav-label,.collapsed select,.collapsed .side-score{display:none}
+.collapsed .side-brand,.collapsed .side-caption,.collapsed .nav-label,.collapsed .nav-chevron,.collapsed .nav-submenu,.collapsed select,.collapsed .side-score{display:none}
 .collapsed .nav-item{justify-content:center;padding:12px 0}
 .collapsed .side-bottom{padding:16px 0}
 .collapsed .socials{flex-direction:column;align-items:center}
@@ -683,6 +724,7 @@ body.collapsed{--side:68px}
 @media(max-width:900px){
   .hero{grid-template-columns:1fr}
   .trust-widget{margin-top:4px}
+  #home-providers{grid-template-columns:repeat(6,minmax(0,1fr))}
 }
 @media(max-width:800px){
   .sidebar{
@@ -743,6 +785,8 @@ body.collapsed{--side:68px}
 @media(max-width:600px){
   .league-toggle button{padding:5px 9px;font-size:10px}
   .widget-head{padding:12px 16px}
+  .section-head{gap:8px 12px}
+  .section-head .link-button{max-width:100%;white-space:normal}
 }
 @media(max-width:480px){
   main{padding:0 12px 24px 12px}
@@ -767,6 +811,10 @@ body.collapsed{--side:68px}
   .trust-widget .score strong{font-size:36px}
   .sport-embed-wrap{padding:10px}
   .hero-copy .primary{padding:18px 28px;font-size:18px;min-height:60px}
+  #home-providers{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+  #home-providers .logo-chip,
+  #home-providers .logo-chip.loaded{height:30px;padding:4px 5px}
+  #home-providers .logo-chip img{max-height:18px}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
@@ -784,7 +832,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Menü öffnen">☰</button>
 
 <aside class="sidebar" id="sidebar">
-  <a class="side-brand" href="#/" data-casino data-location="sidebar_brand">Beefcasino<span>.me</span></a>
+  <a class="side-brand" href="./" data-casino data-location="sidebar_brand">Beefcasino<span>.me</span></a>
   <div class="side-caption">Casino · Sport · Guide</div>
 
   <div class="side-score">
@@ -811,7 +859,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <div class="page">
 <header>
   <div class="header-label"><span class="dot"></span><span data-t="header">Dein Überblick zu Casino & Sport</span></div>
-  <a class="brand" href="#/" aria-label="Beefcasino.me Startseite">
+  <a class="brand" href="./" aria-label="Beefcasino.me Startseite">
     <img id="brand-image" alt="Beef Casino" width="200" height="64" fetchpriority="high" hidden>
     <span class="brand-text" id="brand-text">Beefcasino<span>.me</span></span>
   </a>
@@ -850,7 +898,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span>/ 10</span>
         <em>Trust-Score</em>
       </div>
-      <div class="score-reviews" data-t="scoreReviews">auf Basis von 2.400+ Bewertungen</div>
+      <div class="score-reviews" data-t="scoreReviews">auf Basis von 2.420+ Bewertungen</div>
       <div id="trust-bars"></div>
       <div class="score-checked" data-t="scoreChecked">Zuletzt geprüft: Dezember 2026</div>
       <div class="social-proof-line" id="social-proof-line"></div>
@@ -880,15 +928,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="logo-list" id="trust-logos"></div>
   </section>
 
+  <section class="section panel">
+    <div class="section-head" style="margin-bottom:8px">
+      <h3 data-t="paymentMethodsTitle" style="margin:0">Zahlungsmethoden</h3>
+      <a class="link-button" data-casino data-location="payments_header_cta" data-t="allPaymentsLink">Alle 17 Zahlungsmethoden</a>
+    </div>
+    <p data-t="paymentsIntro">Einzahlungen erfolgen in der Regel sofort. Auszahlungen dauern je nach Methode weniger als 1 Minute (Krypto) bis zu 42 Stunden (Banktransfer). <strong>Am schnellsten geht es per Kryptowährung (z. B. Solana) in unter 1 Minute.</strong></p>
+    <div class="logo-list" id="home-payments"></div>
+  </section>
+
   <section class="section">
-    <div class="section-head"><h2 data-t="categories">Slots entdecken</h2><span class="eyebrow" data-t="categoriesEyebrow">Everything</span></div>
-    <div class="categories" id="home-categories"></div>
+    <div class="section-head" style="margin-bottom:6px">
+      <h3 data-t="providerHeading" style="margin:0">Bekannte Spieleanbieter</h3>
+      <a class="link-button" data-casino data-location="providers_header_cta" data-t="allProvidersLink">Alle 100+ Anbieter</a>
+    </div>
+    <div class="logo-list" id="home-providers"></div>
   </section>
 
   <section class="section">
     <div class="section-head">
       <h2 data-t="gameHeading">Spiele entdecken</h2>
-      <a class="link-button" data-casino data-location="games_header_all" data-t="allGames">Alle Spiele ↗</a>
+      <a class="link-button" data-casino data-location="games_header_all" data-t="allGames">Alle Spiele</a>
     </div>
     <div class="games" id="home-games"></div>
   </section>
@@ -910,7 +970,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section class="section">
-    <div class="section-head"><h2 data-t="bonusDetailTitle">Bonussystem im Detail</h2><span class="eyebrow" data-t="bonusDetailEyebrow">Willkommen & Reload</span></div>
+    <div class="section-head">
+      <h2 data-t="bonusDetailTitle">Bonussystem im Detail</h2>
+      <a class="link-button" data-casino data-location="bonus_header_cta" data-t="allBonusLink">Bonus ansehen</a>
+    </div>
     <div class="content-grid">
       <div class="content-card span-2">
         <span class="tag" data-t="bonusStep1Tag">Willkommensbonus</span>
@@ -945,7 +1008,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p data-t="bonusStep4Text">Wöchentlich 50 % Reload Cash, bis zu 180 Freispiele und ein VIP-Club mit bis zu 20 % Cashback, Geburtstagsgeschenken und bevorzugter Auszahlung.</p>
       </div>
     </div>
-    <p class="fine" data-t="bonusNote">Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.</p>
+    <p class="fine" data-t="bonusNote">Umsatzbedingung: 40x. Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.</p>
   </section>
 
   <section class="section">
@@ -964,18 +1027,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section class="section" id="home-sport"></section>
 
-  <section class="section panel">
-    <h3 data-t="paymentMethodsTitle">Zahlungsmethoden</h3>
-    <p data-t="paymentsIntro">Einzahlungen erfolgen in der Regel sofort. Auszahlungen dauern je nach Methode weniger als 1 Minute (Krypto) bis zu 42 Stunden (Banktransfer). <strong>Am schnellsten geht es per Kryptowährung (z. B. Solana) in unter 1 Minute.</strong></p>
-    <div class="logo-list" id="home-payments"></div>
+  <section class="section grid-two">
+    <div class="panel">
+      <h2 data-t="why">Warum Beefcasino.me?</h2>
+      <p data-t="whyText">Spielauswahl, Sport und Extras übersichtlich an einem Ort. Entdecke das Angebot und gelange mit einem Klick direkt zu Beef Casino.</p>
+      <ul class="benefits" id="benefits"></ul>
+      <a class="primary" data-casino data-magnetic data-location="why_cta" style="margin-top:18px"><span data-t="playNow">Jetzt spielen</span><span class="arrow">↗</span></a>
+    </div>
+    <div class="panel">
+      <div class="eyebrow">VIP / Rakeback</div>
+      <h2 style="margin-top:8px" data-t="rakebackTitle">Rakeback: ein besonderes Extra</h2>
+      <p class="rakeback-copy"></p>
+      <p class="fine" data-t="rakebackNote"></p>
+      <a class="link-button" data-casino data-location="rakeback_link" data-t="more">Mehr erfahren</a>
+    </div>
   </section>
-
-  <section class="section">
-    <h3 data-t="providerHeading">Bekannte Spieleanbieter</h3>
-    <div class="logo-list" id="home-providers"></div>
-  </section>
-
-  <section class="section" id="home-bonus"></section>
 
   <section class="section">
     <div class="panel cons-panel">
@@ -991,25 +1057,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
       <div class="cons-foot">
         <span data-t="consFootText">Trotz der genannten Punkte überzeugt das Gesamtpaket mit 13.000+ Slots und schnellen Krypto-Auszahlungen.</span>
-        <a class="link-button" data-casino data-location="cons_cta" data-t="consFootCta">Selbst überzeugen ↗</a>
+        <a class="link-button" data-casino data-location="cons_cta" data-t="consFootCta">Selbst überzeugen</a>
       </div>
     </div>
   </section>
 
-  <section class="section grid-two">
-    <div class="panel">
-      <h2 data-t="why">Warum Beefcasino.me?</h2>
-      <p data-t="whyText">Spielauswahl, Sport und Extras übersichtlich an einem Ort. Entdecke das Angebot und gelange mit einem Klick direkt zu Beef Casino.</p>
-      <ul class="benefits" id="benefits"></ul>
-      <a class="primary" data-casino data-magnetic data-location="why_cta" style="margin-top:18px"><span data-t="playNow">Jetzt spielen</span><span class="arrow">↗</span></a>
-    </div>
-    <div class="panel">
-      <div class="eyebrow">VIP / Rakeback</div>
-      <h2 style="margin-top:8px" data-t="rakebackTitle">Rakeback: ein besonderes Extra</h2>
-      <p class="rakeback-copy"></p>
-      <p class="fine" data-t="rakebackNote"></p>
-      <a class="link-button" data-casino data-location="rakeback_link" data-t="more">Mehr erfahren ↗</a>
-    </div>
+  <section class="section" id="home-bonus"></section>
+
+  <section class="section">
+    <div class="section-head"><h2 data-t="categories">Slots entdecken</h2><span class="eyebrow" data-t="categoriesEyebrow">Everything</span></div>
+    <div class="categories" id="home-categories"></div>
   </section>
 
   <section class="section grid-three">
@@ -1057,7 +1114,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="view" id="view-games">
   <div class="section-head">
     <h2 data-t="gameHeading">Spiele entdecken</h2>
-    <a class="link-button" data-casino data-location="games_view_header" data-t="casinoButton">Spielen ↗</a>
+    <a class="link-button" data-casino data-location="games_view_header" data-t="casinoButton">Spielen</a>
   </div>
   <input class="search" id="search" type="search" placeholder="Spiel oder Anbieter suchen …">
   <div class="categories" id="game-categories"></div>
@@ -1164,9 +1221,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="eyebrow">18+</div>
     <p data-t="safetyText">Glücksspiel kann süchtig machen und zu finanziellen Verlusten führen. Es ist keine Einkommensquelle. Spiele nicht mit Geld, das du für deine Lebenshaltung brauchst.</p>
     <p data-t="limits">Setze Zeit- und Geldlimits, mache Pausen und versuche nicht, Verluste durch weitere Einsätze zurückzugewinnen.</p>
-    <a class="link-button" href="https://www.check-dein-spiel.de/hilfe-fuer-spieler/" target="_blank" rel="noopener noreferrer">Check dein Spiel ↗</a>
+    <a class="link-button" href="https://www.check-dein-spiel.de/hilfe-fuer-spieler/" target="_blank" rel="noopener noreferrer">Check dein Spiel</a>
     <br>
-    <a class="link-button" href="https://www.gambleaware.org/tools-and-support/" target="_blank" rel="noopener noreferrer">GambleAware ↗</a>
+    <a class="link-button" href="https://www.gambleaware.org/tools-and-support/" target="_blank" rel="noopener noreferrer">GambleAware</a>
     <p class="fine" data-t="helpNote"></p>
     <p class="fine" data-t="regionNote"></p>
   </section>
@@ -1183,9 +1240,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <div class="footer-guides">
     <span>Ratgeber:</span>
-    <a href="./einzahlungen/">Einzahlungen &amp; Auszahlungen</a>
-    <a href="./bonus/">250 % Bonus &amp; 600 Freispiele</a>
-    <a href="./spiele/">13.000+ Slots &amp; 100+ Spieleanbieter</a>
+    <a href="./einzahlungen/index.html">Einzahlungen &amp; Auszahlungen</a>
+    <a href="./bonus/index.html">250 % Bonus &amp; 600 Freispiele</a>
+    <a href="./spiele/index.html">13.000+ Slots &amp; 100+ Spieleanbieter</a>
   </div>
   <p class="footer-updated" id="footer-updated"></p>
   <p data-t="disclosure">Werbung · Casino-Verlinkungen können Provisionen erzeugen. Diese Seite informiert und leitet weiter; sie betreibt keine Casinospiele.</p>
@@ -1270,6 +1327,8 @@ const PATHS = {
   chat: '<path d="M4 4h16v12H9l-5 4zM8 8h8m-8 4h5"/>',
   shield: '<path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6z"/><path d="m8 12 3 3 5-6"/>',
   check: '<path d="m5 12 4 4L19 6"/>',
+  tools: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>',
+  chevron: '<path d="m6 9 6 6 6-6"/>',
   instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/>',
   x: '<path d="m4 3 16 18M20 3 4 21M4 3h5l11 18h-5z"/>'
 };
@@ -1297,8 +1356,11 @@ const TEXT = {
   categories: ["Slots entdecken", "Explore slots"],
   categoriesEyebrow: ["Everything", "Everything"],
   gameHeading: ["Spiele entdecken", "Explore games"],
-  allGames: ["Alle Spiele ↗", "All games ↗"],
-  scoreReviews: ["auf Basis von 2.400+ Bewertungen", "based on 2,400+ reviews"],
+  allGames: ["Alle Spiele", "All games"],
+  allPaymentsLink: ["Alle 17 Zahlungsmethoden", "All 17 payment methods"],
+  allProvidersLink: ["Alle 100+ Anbieter", "All 100+ providers"],
+  allBonusLink: ["Bonus ansehen", "View bonus"],
+  scoreReviews: ["auf Basis von 2.420+ Bewertungen", "based on 2,420+ reviews"],
   scoreChecked: ["Zuletzt geprüft: Dezember 2026", "Last checked: December 2026"],
   trustStripTitle: ["Spielersicherheit & Spielerschutz", "Player Safety & Protection"],
   rtpSectionTitle: ["RTP-Werte im Überblick", "RTP Values at a Glance"],
@@ -1335,8 +1397,8 @@ const TEXT = {
     "Weekly 50% reload cash, up to 180 free spins, and a VIP club with up to 20% cashback, birthday gifts, and prioritized payouts."
   ],
   bonusNote: [
-    "Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.",
-    "Only eligible bets count. Calculation, exclusions, and availability depend on operator terms. Rakeback and bonuses do not guarantee winnings."
+    "Umsatzbedingung: 40x. Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.",
+    "Wagering requirement: 40x. Only eligible bets count. Calculation, exclusions, and availability depend on operator terms. Rakeback and bonuses do not guarantee winnings."
   ],
 
   /* Registration */
@@ -1376,7 +1438,7 @@ const TEXT = {
     "Trotz der genannten Punkte überzeugt das Gesamtpaket mit 13.000+ Slots und schnellen Krypto-Auszahlungen.",
     "Despite these points, the overall package stands out with 13,000+ slots and fast crypto payouts."
   ],
-  consFootCta: ["Selbst überzeugen ↗", "See for yourself ↗"],
+  consFootCta: ["Selbst überzeugen", "See for yourself"],
 
   /* Payments */
   paymentMethodsTitle: ["Zahlungsmethoden", "Payment Methods"],
@@ -1396,7 +1458,7 @@ const TEXT = {
     "Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback garantiert keine Gewinne.",
     "Only eligible bets count. Calculation, exclusions and availability depend on operator terms. Rakeback does not guarantee winnings."
   ],
-  more: ["Mehr erfahren ↗", "Learn more ↗"],
+  more: ["Mehr erfahren", "Learn more"],
   payments: ["Zahlungsoptionen", "Payment options"],
   providerHeading: ["Bekannte Spieleanbieter", "Well-known game providers"],
   liveTitle: ["Live-Casino", "Live casino"],
@@ -1623,19 +1685,17 @@ const PROVIDERS = [
   ["ELK Studios", "elk-studios"]
 ];
 
-const VIEW_TO_HASH = {
-  home: "#/",
-  games: "#/spiele",
-  sport: "#/sport",
-  facts: "#/casino-daten",
-  bonus: "#/bonus",
-  support: "#/support",
-  safety: "#/spielerschutz"
+const VIEW_TITLES = {
+  home: "Beef Casino 2026: 13.000+ Slots, 100+ Spieleanbieter, Bonus & Einzahlungen",
+  games: "Spiele & 13.000+ Slots | Beef Casino 2026",
+  sport: "Sportwetten & Live-Quoten | Beef Casino 2026",
+  facts: "Casino-Daten & 17 Zahlungsmethoden | Beef Casino 2026",
+  bonus: "Bis zu 250 % Bonus + 600 Freispiele | Beef Casino 2026",
+  support: "Support & Kontakt | Beefcasino.me",
+  safety: "Spielerschutz & Verantwortung | Beefcasino.me"
 };
 
-const HASH_TO_VIEW = Object.fromEntries(
-  Object.entries(VIEW_TO_HASH).map(([k, v]) => [v, k])
-);
+let toolsMenuOpen = false;
 
 /* Fallback Sofascore URLs (falls config.sportWidgets fehlt) */
 const SOFASCORE_FALLBACK = {
@@ -1746,15 +1806,43 @@ function navigation() {
     ["sport", "sport", "Sportwetten", "Sports betting"],
     ["bonus", "gift", "Bonus & Rakeback", "Bonus & rakeback"],
     ["facts", "facts", "Casino-Daten", "Casino facts"],
+    ["tools-group", "tools", "Weitere Tools", "More tools"],
     ["support", "chat", "Support", "Support"],
     ["safety", "shield", "Spielerschutz", "Safer gambling"]
   ];
   const root = document.getElementById("navigation");
   root.replaceChildren();
   items.forEach(([id, symbol, de, en]) => {
-    const button = document.createElement("a");
+    if (id === "tools-group") {
+      const toggleBtn = document.createElement("button");
+      toggleBtn.type = "button";
+      toggleBtn.className = "nav-item nav-group-toggle";
+      toggleBtn.title = lang === "de" ? de : en;
+      toggleBtn.setAttribute("aria-expanded", String(toolsMenuOpen));
+      toggleBtn.innerHTML = icon(symbol);
+      const label = document.createElement("span");
+      label.className = "nav-label";
+      label.textContent = toggleBtn.title;
+      const chevron = document.createElement("span");
+      chevron.innerHTML = '<svg class="nav-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + PATHS.chevron + '</svg>';
+      toggleBtn.append(label, chevron.firstChild);
+
+      const submenu = document.createElement("div");
+      submenu.className = "nav-submenu";
+      submenu.hidden = !toolsMenuOpen;
+
+      toggleBtn.onclick = () => {
+        toolsMenuOpen = !toolsMenuOpen;
+        toggleBtn.setAttribute("aria-expanded", String(toolsMenuOpen));
+        submenu.hidden = !toolsMenuOpen;
+      };
+      root.append(toggleBtn, submenu);
+      return;
+    }
+
+    const button = document.createElement("button");
+    button.type = "button";
     button.className = "nav-item" + (view === id ? " active" : "");
-    button.href = VIEW_TO_HASH[id];
     button.title = lang === "de" ? de : en;
     if (view === id) button.setAttribute("aria-current", "page");
     button.innerHTML = icon(symbol);
@@ -1762,9 +1850,8 @@ function navigation() {
     label.className = "nav-label";
     label.textContent = button.title;
     button.append(label);
-    button.onclick = event => {
-      event.preventDefault();
-      switchView(id, true);
+    button.onclick = () => {
+      switchView(id);
       if (window.matchMedia("(max-width: 800px)").matches) {
         document.getElementById("sidebar").classList.remove("open");
       }
@@ -1773,19 +1860,19 @@ function navigation() {
   });
 }
 
-function switchView(id, push = true) {
+function switchView(id, pushHistory = true) {
   if (!document.getElementById("view-" + id)) return;
+  const changed = view !== id;
   view = id;
   document.querySelectorAll(".view").forEach(node => {
     node.classList.toggle("active", node.id === "view-" + id);
   });
-  navigation();
-  if (push) {
-    const hash = VIEW_TO_HASH[id] || "#/";
-    if (location.hash !== hash) {
-      history.pushState({ view: id }, "", hash);
-    }
+  if (VIEW_TITLES[id]) document.title = VIEW_TITLES[id];
+  if (changed && pushHistory && window.history && history.pushState) {
+    history.pushState({ view: id }, "", location.pathname + location.search);
   }
+  navigation();
+  updateStickyMobileCta();
   trackEvent("page_view", {
     page_title: document.title,
     page_location: location.href,
@@ -1794,14 +1881,15 @@ function switchView(id, push = true) {
   window.scrollTo(0, 0);
 }
 
-window.addEventListener("popstate", () => {
-  const id = HASH_TO_VIEW[location.hash] || "home";
-  switchView(id, false);
-});
-
 function initialViewFromHash() {
-  const id = HASH_TO_VIEW[location.hash] || "home";
-  switchView(id, false);
+  if (window.history && history.replaceState) {
+    history.replaceState({ view: "home" }, "", location.pathname + location.search);
+  }
+  window.addEventListener("popstate", event => {
+    const targetView = (event.state && event.state.view) || "home";
+    switchView(targetView, false);
+  });
+  switchView("home", false);
 }
 
 function mountImage(container, paths, symbol, label) {
@@ -2575,16 +2663,35 @@ function setupFreeSpinsCalc() {
   buttons.forEach(btn => btn.addEventListener("click", () => select(btn)));
 }
 
+function updateStickyMobileCta() {
+  const bar = document.getElementById("mobile-sticky-cta");
+  if (!bar) return;
+  const hideOnView = view === "support" || view === "safety";
+  const show = !hideOnView && window.scrollY > 380 && window.matchMedia("(max-width: 800px)").matches;
+  bar.classList.toggle("visible", show);
+}
+
 function setupStickyMobileCta() {
   const bar = document.getElementById("mobile-sticky-cta");
   if (!bar) return;
-  function update() {
-    const show = window.scrollY > 380 && window.matchMedia("(max-width: 800px)").matches;
-    bar.classList.toggle("visible", show);
-  }
-  window.addEventListener("scroll", update, { passive: true });
-  window.addEventListener("resize", update, { passive: true });
-  update();
+  window.addEventListener("scroll", updateStickyMobileCta, { passive: true });
+  window.addEventListener("resize", updateStickyMobileCta, { passive: true });
+  updateStickyMobileCta();
+}
+
+function setupButtonPress() {
+  document.addEventListener("pointerdown", e => {
+    const el = e.target.closest(".primary, .secondary, .fs-calc-btn, .league-toggle button, .support-mail-link");
+    if (!el) return;
+    el.classList.remove("is-pressed");
+    void el.offsetWidth;
+    el.classList.add("is-pressed");
+  });
+  document.addEventListener("animationend", e => {
+    if (e.animationName === "buttonPress") {
+      e.target.classList.remove("is-pressed");
+    }
+  });
 }
 
 loadLogo();
@@ -2594,6 +2701,7 @@ setupRegEasterEgg();
 setupSupportEmailCopy();
 setupFreeSpinsCalc();
 setupStickyMobileCta();
+setupButtonPress();
 
 if (!window.BEEF_CONFIG) {
   notify(lang === "de"
