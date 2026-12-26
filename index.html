@@ -68,7 +68,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "about": { "@id": "https://beefcasino.me/#product" },
       "inLanguage": "de-DE",
       "datePublished": "2026-01-01",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-26",
       "breadcrumb": { "@id": "https://beefcasino.me/#breadcrumb" },
       "mainEntity": { "@id": "https://beefcasino.me/#article" }
     },
@@ -78,7 +78,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "headline": "Beef Casino 2026: 13.000+ Slots, 100+ Spieleanbieter, Bonus & Einzahlungen",
       "description": "Beef Casino im Überblick 2026: 13.000+ Slots, über 100 Spieleanbieter, bis zu 250 % Bonus + 600 Freispiele, schnelle Einzahlungen und Auszahlungen (Krypto unter 1 Min. bis 42 Std.). Trust-Score 9,4/10.",
       "datePublished": "2026-01-01",
-      "dateModified": "2026-12-25",
+      "dateModified": "2026-12-26",
       "author": { "@id": "https://beefcasino.me/#organization" },
       "publisher": { "@id": "https://beefcasino.me/#organization" },
       "mainEntityOfPage": { "@id": "https://beefcasino.me/#webpage" },
@@ -132,7 +132,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "mainEntity": [
         {"@type": "Question", "name": "Wie hoch ist der Willkommensbonus bei Beef Casino?", "acceptedAnswer": {"@type": "Answer", "text": "Neukunden erhalten bis zu 250 % Bonus + bis zu 600 Freispiele. Die Freispiele richten sich nach dem Einzahlungsbetrag (10 € → 35 FS, 30 € → 150 FS, 120 € → 600 FS)."}},
         {"@type": "Question", "name": "Welche Zahlungsmethoden stehen bei Beef Casino zur Verfügung?", "acceptedAnswer": {"@type": "Answer", "text": "Verfügbar sind unter anderem Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay sowie Krypto-Währungen wie Bitcoin, Solana, XRP und USDT. Auszahlungen dauern je nach Methode weniger als 1 Minute (Krypto) bis zu 42 Stunden (Banktransfer)."}},
-        {"@type": "Question", "name": "Ist Beef Casino in Deutschland legal?", "acceptedAnswer": {"@type": "Answer", "text": "Beef Casino operiert unter einer Curaçao-Lizenz. Eine deutsche Glücksspiellizenz (GGL) liegt nicht vor. Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland."}},
+        {"@type": "Question", "name": "Ist Beef Casino lizenziert?", "acceptedAnswer": {"@type": "Answer", "text": "Bei Beef Casino liegt eine Curaçao-Lizenz vor (keine deutsche GGL-Lizenz). Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland."}},
         {"@type": "Question", "name": "Gibt es bei Beef Casino regelmäßige Turniere?", "acceptedAnswer": {"@type": "Answer", "text": "Ja, Beef Casino veranstaltet wöchentliche Turniere mit Preispools. VIP-Mitglieder erhalten Zugang zu exklusiven High-Stake-Turnieren."}},
         {"@type": "Question", "name": "Welche Support-Kanäle bietet Beef Casino?", "acceptedAnswer": {"@type": "Answer", "text": "Der Support ist rund um die Uhr per Live-Chat und E-Mail erreichbar. Zusätzlich gibt es einen FAQ-Bereich und einen Telegram-Bot."}},
         {"@type": "Question", "name": "Wie hoch ist die Mindestauszahlung bei Beef Casino?", "acceptedAnswer": {"@type": "Answer", "text": "Die Mindestauszahlung beträgt 10 Euro. Je nach Zahlungsmethode können abweichende Mindestbeträge gelten."}},
@@ -367,6 +367,7 @@ p{color:var(--muted);margin:10px 0}
   text-transform:none;
   line-height:1.35;
 }
+#stat-games,#stat-providers{font-size:26px;line-height:1.15;letter-spacing:-.3px}
 .stat a{color:var(--emerald-2);text-decoration:underline;font-size:11px}
 
 /* ---------- PANELS / CARDS ---------- */
@@ -433,6 +434,66 @@ p{color:var(--muted);margin:10px 0}
   border-radius:50%;
   background:var(--lime);
   animation:liveRing 1.7s cubic-bezier(0,0,.2,1) infinite;
+}
+.coming-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:6px 13px;
+  border-radius:999px;
+  background:rgba(16,185,129,.12);
+  border:1px solid rgba(52,211,153,.45);
+  color:var(--emerald-2);
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.6px;
+  text-transform:uppercase;
+  box-shadow:0 0 16px rgba(16,185,129,.22);
+}
+/* ---------- GIVEAWAYS / SPIRE GAME ---------- */
+.spire-layout{display:grid;grid-template-columns:280px 1fr;gap:18px;align-items:start;margin-top:16px}
+.spire-side{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:12px;display:flex;flex-direction:column;gap:14px}
+.spire-field label{display:block;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin-bottom:6px;font-weight:700}
+.spire-input{width:100%;padding:11px 12px;background:var(--surface-2);border:1px solid var(--line-strong);border-radius:8px;color:var(--text);font-size:13px}
+.spire-input::placeholder{color:var(--dim)}
+.spire-input:disabled{opacity:.65;cursor:not-allowed}
+.spire-info-box{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.spire-stat{padding:10px 12px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px}
+.spire-stat small{display:block;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.spire-stat strong{display:block;font-size:15px;color:var(--emerald-2);margin-top:2px;font-variant-numeric:tabular-nums}
+.spire-status{padding:12px 14px;border-radius:8px;background:var(--surface-2);border:1px solid var(--line);font-size:12.5px;color:var(--muted);line-height:1.5}
+.spire-status.win{border-color:rgba(16,185,129,.45);background:rgba(16,185,129,.1);color:var(--text)}
+.spire-status.lose{border-color:rgba(239,68,68,.45);background:rgba(239,68,68,.1);color:#fecaca}
+.spire-rules{font-size:12px;color:var(--dim);line-height:1.55;margin:0}
+.spire-board-wrap{padding:20px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.spire-board-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.spire-board-title{display:flex;align-items:center;gap:10px;font-size:16px;font-weight:800;letter-spacing:-.2px}
+.spire-prize-pill{padding:5px 10px;border-radius:999px;background:rgba(16,185,129,.12);border:1px solid rgba(52,211,153,.35);color:var(--emerald-2);font-size:11px;font-weight:700}
+.spire-grid{display:flex;flex-direction:column;gap:7px;max-width:620px;margin:0 auto}
+.spire-row{display:grid;grid-template-columns:46px repeat(4,minmax(0,1fr));gap:7px;align-items:center}
+.spire-step{font-size:11px;font-weight:700;color:var(--dim);text-align:right;padding-right:4px;font-variant-numeric:tabular-nums}
+.spire-row.is-active .spire-step{color:var(--emerald-2)}
+.spire-row.is-done .spire-step{color:var(--muted)}
+.spire-row.is-top .spire-step{color:var(--lime)}
+.spire-tile{position:relative;height:36px;border-radius:7px;border:1px solid var(--line-strong);background:var(--surface-2);background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.025) 0 6px,transparent 6px 12px);display:grid;place-items:center;color:var(--dim);transition:border-color .14s,background-color .14s,transform .1s}
+.spire-tile:disabled{cursor:default}
+.spire-row.is-active .spire-tile{border-color:rgba(52,211,153,.55);background-color:#222b38;color:var(--text);cursor:pointer}
+.spire-row.is-active .spire-tile:hover{border-color:var(--emerald-2);background-color:rgba(16,185,129,.14);transform:translateY(-1px)}
+.spire-tile.is-safe{border-color:rgba(241,245,249,.35);background:rgba(255,255,255,.03);color:var(--muted)}
+.spire-tile.is-safe.is-picked{border-color:var(--emerald-2);background:rgba(16,185,129,.16);color:#fff}
+.spire-tile.is-bomb{border-color:#ef4444;background:rgba(239,68,68,.2);color:#f87171}
+.spire-tile.is-bomb.is-picked{background:rgba(239,68,68,.32);color:#fff}
+.spire-arrows{display:inline-flex;align-items:center;gap:4px}
+.spire-arrows svg{width:13px;height:13px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.spire-bomb-icon{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.spire-top-badge{position:absolute;top:-7px;right:6px;padding:1px 6px;border-radius:4px;background:var(--emerald);color:#052e22;font-size:9px;font-weight:800;letter-spacing:.3px}
+@media(max-width:900px){.spire-layout{grid-template-columns:1fr}}
+@media(max-width:480px){
+  .spire-board-wrap,.spire-side{padding:14px}
+  .spire-row{grid-template-columns:34px repeat(4,minmax(0,1fr));gap:5px}
+  .spire-grid{gap:5px}
+  .spire-tile{height:32px}
+  .spire-step{font-size:10px}
 }
 @keyframes liveRing{
   0%{transform:scale(1);opacity:.85}
@@ -517,8 +578,8 @@ p{color:var(--muted);margin:10px 0}
 .logo-chip.loaded{width:108px;height:52px;padding:6px 8px;background:var(--surface-2);border-color:var(--line)}
 #home-providers{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:5px;margin-top:8px}
 #home-providers .logo-chip,
-#home-providers .logo-chip.loaded{width:100%;min-width:0;height:34px;padding:5px 6px;border-radius:8px}
-#home-providers .logo-chip img{width:auto;height:auto;max-width:86%;max-height:20px;object-fit:contain}
+#home-providers .logo-chip.loaded{width:100%;min-width:0;height:44px;padding:6px 8px;border-radius:8px}
+#home-providers .logo-chip img{width:auto;height:auto;max-width:88%;max-height:26px;object-fit:contain}
 #home-providers .logo-chip span{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 
 /* ---------- HERO TRUST BADGES ---------- */
@@ -571,7 +632,7 @@ p{color:var(--muted);margin:10px 0}
 .trust-emblem{display:grid;place-items:center;flex:0 0 48px;width:48px;height:48px;border-radius:10px;background:rgba(16,185,129,.1);color:var(--emerald-2);border:1px solid rgba(16,185,129,.2)}
 .trust-emblem svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
 .trust-copy strong{display:block;color:var(--text);font-size:14px;font-weight:700;line-height:1.4}
-.trust-copy p{margin:4px 0 0;color:var(--muted);font-size:11px;line-height:1.5;max-width:340px}
+.trust-copy p{margin:4px 0 0;color:var(--muted);font-size:12px;line-height:1.5;max-width:440px}
 .trust-strip .logo-list{margin:0;justify-content:flex-end}
 
 /* ---------- FEATURE ---------- */
@@ -673,6 +734,7 @@ p{color:var(--muted);margin:10px 0}
 .fact strong{font-size:15px;letter-spacing:-.2px}
 
 /* ---------- SAFETY ---------- */
+.safety-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 14px}
 .safety-tools{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .safety-card{padding:22px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
 .safety-symbol{display:grid;place-items:center;width:40px;height:40px;margin-bottom:14px;border:1px solid rgba(16,185,129,.25);border-radius:10px;background:rgba(16,185,129,.08);color:var(--emerald-2)}
@@ -805,16 +867,17 @@ body.collapsed{--side:68px}
   .grid-three,.grid-two,.fact-grid{grid-template-columns:1fr}
   .stat{padding:14px}
   .stat strong{font-size:18px}
+  #stat-games,#stat-providers{font-size:22px}
   .stat .stat-sub{font-size:9px}
   .panel,.content-card{padding:18px}
   .trust-widget{padding:18px}
   .trust-widget .score strong{font-size:36px}
   .sport-embed-wrap{padding:10px}
   .hero-copy .primary{padding:18px 28px;font-size:18px;min-height:60px}
-  #home-providers{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}
+  #home-providers{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
   #home-providers .logo-chip,
-  #home-providers .logo-chip.loaded{height:30px;padding:4px 5px}
-  #home-providers .logo-chip img{max-height:18px}
+  #home-providers .logo-chip.loaded{height:38px;padding:5px 6px}
+  #home-providers .logo-chip img{max-height:22px}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important}
@@ -888,7 +951,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="fine" data-t="warning">18+ · Bedingungen beachten. Glücksspiel kann süchtig machen.</div>
       <div class="hero-badges" aria-label="Vorteile">
         <span class="hero-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg><span data-t="heroBadge1">Kein Promo-Code nötig</span></span>
-        <span class="hero-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h8l-1 8 10-12h-8l1-8z"/></svg><span data-t="heroBadge2">Krypto &lt; 1 Min.</span></span>
+        <span class="hero-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg><span data-t="heroBadge2">Non-Sticky Bonus</span></span>
         <span class="hero-badge"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H9l-5 4z"/></svg><span data-t="heroBadge3">24/7 Live-Chat</span></span>
       </div>
     </div>
@@ -923,6 +986,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <div class="trust-copy">
         <strong id="trust-title" data-t="trustStripTitle">Spielersicherheit & Spielerschutz</strong>
+        <p data-t="trustStripText">Betrieb mit Curaçao-Lizenz (CGA), SSL-Verschlüsselung sowie eigenen Einzahlungs-, Verlust- und Zeitlimits direkt im Konto.</p>
       </div>
     </div>
     <div class="logo-list" id="trust-logos"></div>
@@ -939,7 +1003,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <section class="section">
     <div class="section-head" style="margin-bottom:6px">
-      <h3 data-t="providerHeading" style="margin:0">Bekannte Spieleanbieter</h3>
+      <h3 data-t="providerHeading" style="margin:0">Verfügbare Spieleanbieter</h3>
       <a class="link-button" data-casino data-location="providers_header_cta" data-t="allProvidersLink">Alle 100+ Anbieter</a>
     </div>
     <div class="logo-list" id="home-providers"></div>
@@ -954,22 +1018,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </section>
 
   <section class="section">
-    <div class="section-head"><h2 data-t="rtpSectionTitle">RTP-Werte im Überblick</h2><span class="eyebrow" data-t="rtpSectionEyebrow">Return to Player</span></div>
-    <div class="panel" style="padding:0;overflow:hidden">
-      <table class="rtp-table" id="rtp-table">
-        <thead><tr>
-          <th data-t="rtpTableGame">Spiel</th>
-          <th data-t="rtpTableProvider">Anbieter</th>
-          <th data-t="rtpTableRtp">RTP</th>
-          <th data-t="rtpTableVolatility">Volatilität</th>
-        </tr></thead>
-        <tbody></tbody>
-      </table>
-    </div>
-    <p class="fine" data-t="rtpNote">RTP bezeichnet die theoretische Rückzahlung über sehr viele Spielrunden. Einzelne Gewinne sind nicht garantiert.</p>
-  </section>
-
-  <section class="section">
     <div class="section-head">
       <h2 data-t="bonusDetailTitle">Bonussystem im Detail</h2>
       <a class="link-button" data-casino data-location="bonus_header_cta" data-t="allBonusLink">Bonus ansehen</a>
@@ -980,9 +1028,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <h3 data-t="bonusStep1Title">Bis zu 250 % Bonus + bis zu 600 Freispiele</h3>
         <p data-t="bonusStep1Text">Neukunden erhalten bis zu 250 % Bonus plus bis zu 600 Freispiele. Der Bonus wird automatisch gutgeschrieben, ganz <strong>ohne Promo-Code</strong>.</p>
         <ul>
-          <li data-t="bonusStep1Item1">Automatische Gutschrift</li>
-          <li data-t="bonusStep1Item2">Keine Aktivierung nötig</li>
-          <li data-t="bonusStep1Item3">Sofortige Echtgeld-Gewinnchancen</li>
+          <li data-t="bonusStep1Item1">Ab 20 € Mindesteinzahlung</li>
+          <li data-t="bonusStep1Item2">40x Umsatzbedingung</li>
+          <li data-t="bonusStep1Item3">7 Tage Zeit zur Umsetzung</li>
         </ul>
       </div>
       <div class="content-card">
@@ -1008,7 +1056,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p data-t="bonusStep4Text">Wöchentlich 50 % Reload Cash, bis zu 180 Freispiele und ein VIP-Club mit bis zu 20 % Cashback, Geburtstagsgeschenken und bevorzugter Auszahlung.</p>
       </div>
     </div>
-    <p class="fine" data-t="bonusNote">Umsatzbedingung: 40x. Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.</p>
+    <p class="fine" data-t="bonusNote">Umsatzbedingung: 40x. Nur qualifizierende Einsätze zählen.</p>
   </section>
 
   <section class="section">
@@ -1017,11 +1065,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span class="eyebrow" data-t="regEyebrow">In 4 Schritten</span>
     </div>
     <div class="grid-three">
-      <div class="content-card"><h3 data-t="regStep1Title">1. Website aufrufen</h3><p data-t="regStep1Text">Offizielle Casino-Homepage öffnen und „Registrieren" auswählen.</p></div>
+      <div class="content-card"><h3 data-t="regStep1Title">1. Website aufrufen</h3><p data-t="regStep1Text">Offizielle Beef Casino Website öffnen und „Registrieren" wählen – danach ist der Beef Casino Login jederzeit per E-Mail und Passwort möglich.</p></div>
       <div class="content-card"><h3 data-t="regStep2Title">2. Grunddaten</h3><p data-t="regStep2Text">E-Mail-Adresse, sicheres Passwort und Benutzernamen festlegen.</p></div>
       <div class="content-card"><h3 data-t="regStep3Title">3. Persönliche Angaben</h3><p data-t="regStep3Text">Vollständiger Name, Geburtsdatum und deutsche Adresse angeben.</p></div>
       <div class="content-card"><h3 data-t="regStep4Title">4. Verifizierung</h3><p data-t="regStep4Text">Bestätigungscode aus der E-Mail eingeben und Ausweisdokument hochladen.</p></div>
-      <div class="content-card"><h3 data-t="regNoteTitle">Hinweis</h3><p data-t="regNoteText">Nach der Registrierung erhältst du Zugang zu Demo-Versionen und zur Berechtigung für den Willkommensbonus.</p></div>
+      <div class="content-card"><h3 data-t="regNoteTitle">Hinweis</h3><p data-t="regNoteText">Nach der Registrierung lassen sich Slots im Demo-Modus testen und der Willkommensbonus direkt nutzen.</p></div>
     </div>
   </section>
 
@@ -1065,14 +1113,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="section" id="home-bonus"></section>
 
   <section class="section">
-    <div class="section-head"><h2 data-t="categories">Slots entdecken</h2><span class="eyebrow" data-t="categoriesEyebrow">Everything</span></div>
+    <div class="section-head"><h2 data-t="categories">Slots entdecken</h2><span class="eyebrow" data-t="categoriesEyebrow">Kategorien</span></div>
     <div class="categories" id="home-categories"></div>
   </section>
 
   <section class="section grid-three">
-    <div class="info"><h3 data-t="liveTitle">Live-Casino</h3><p data-t="liveText">Roulette, Blackjack und Baccarat mit Live-Dealern. Tische und Spielregeln findest du direkt beim Betreiber.<br><span class="live-badge"><span class="live-dot" aria-hidden="true"></span>11 Spieler aktiv</span></p></div>
-    <div class="info"><h3 data-t="mobileTitle">Auch unterwegs</h3><p data-t="mobileText">Diese Übersicht passt sich Smartphone, Tablet und Desktop an. Mit einem Klick gelangst du zum Casino.</p></div>
-    <div class="info"><h3 data-t="shopTitle">Bonus-Shop</h3><p data-t="shopText">Informationen zu verfügbaren Extras und Teilnahmebedingungen findest du direkt im Bonus-Shop des Betreibers.</p></div>
+    <div class="info"><h3 data-t="liveTitle">Live-Casino</h3><p data-t="liveText">Roulette, Blackjack, Baccarat und Game-Shows mit echten Dealern rund um die Uhr – inklusive deutschsprachiger und High-Roller-Tische.<br><span class="live-badge"><span class="live-dot" aria-hidden="true"></span>11 Spieler aktiv</span></p></div>
+    <div class="info"><h3 data-t="mobileTitle">Auch unterwegs</h3><p data-t="mobileText">Alle 13.000+ Slots, Live-Tische und Krypto-Einzahlungen laufen direkt im mobilen Browser ohne App-Download.</p></div>
+    <div class="info"><h3 data-t="shopTitle">Bonus-Shop</h3><p data-t="shopText">Gesammelte Punkte lassen sich jederzeit direkt gegen Freispiele, Bonusguthaben oder Lootboxen eintauschen.</p></div>
   </section>
 
   <section class="section">
@@ -1087,8 +1135,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="faq-body" data-t="faq3a">Verfügbar sind unter anderem Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay sowie Krypto-Währungen wie Bitcoin, Solana, XRP und USDT. Auszahlungen dauern je nach Methode weniger als 1 Minute (Krypto) bis zu 42 Stunden (Banktransfer).</div>
       </details>
       <details>
-        <summary data-t="faq4q">Ist Beef Casino in Deutschland legal?</summary>
-        <div class="faq-body" data-t="faq4a">Beef Casino operiert unter einer Curaçao-Lizenz. Eine deutsche Glücksspiellizenz (GGL) liegt nicht vor. Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland.</div>
+        <summary data-t="faq4q">Ist Beef Casino lizenziert?</summary>
+        <div class="faq-body" data-t="faq4a">Bei Beef Casino liegt eine Curaçao-Lizenz vor (keine deutsche GGL-Lizenz). Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland.</div>
       </details>
       <details>
         <summary data-t="faq5q">Gibt es bei Beef Casino regelmäßige Turniere?</summary>
@@ -1121,6 +1169,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="games section" id="all-games"></div>
   <p id="empty" hidden data-t="empty">Keine passenden Titel in dieser Auswahl.</p>
   <div class="panel section"><h3>RTP</h3><p data-t="rtp">RTP bezeichnet eine theoretische Rückzahlung über sehr viele Spielrunden. Prüfe die konkrete Spielversion; einzelne Gewinne sind nicht garantiert.</p></div>
+  <section class="section">
+    <div class="section-head"><h2 data-t="rtpSectionTitle">RTP-Werte im Überblick</h2><span class="eyebrow" data-t="rtpSectionEyebrow">Return to Player</span></div>
+    <div class="panel" style="padding:0;overflow:hidden">
+      <table class="rtp-table" id="rtp-table">
+        <thead><tr>
+          <th data-t="rtpTableGame">Spiel</th>
+          <th data-t="rtpTableProvider">Anbieter</th>
+          <th data-t="rtpTableRtp">RTP</th>
+          <th data-t="rtpTableVolatility">Volatilität</th>
+        </tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p class="fine" data-t="rtpNote">RTP bezeichnet die theoretische Rückzahlung über sehr viele Spielrunden. Einzelne Gewinne sind nicht garantiert.</p>
+  </section>
 </section>
 
 <!-- ================= SPORT ================= -->
@@ -1161,7 +1224,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <h2 data-t="facts">Casino im Profil</h2>
   <div class="fact-grid section" id="facts"></div>
   <section class="section panel"><h3 data-t="payments">Zahlungsoptionen</h3><div class="logo-list" id="all-payments"></div></section>
-  <section class="section"><h3 data-t="providerHeading">Bekannte Spieleanbieter</h3><div class="logo-list" id="all-providers"></div></section>
+  <section class="section"><h3 data-t="providerHeading">Verfügbare Spieleanbieter</h3><div class="logo-list" id="all-providers"></div></section>
   <section class="section panel"><h3 data-t="reliability">Angaben zur Zuverlässigkeit</h3><p id="reliability-text"></p></section>
   <p class="fine" data-t="regionNote"></p>
 </section>
@@ -1178,9 +1241,49 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="primary" data-casino data-location="bonus_view_cta" style="margin-top:16px"><span data-t="playNow">Jetzt spielen</span><span class="arrow">↗</span></a>
   </section>
   <div class="grid-three section">
-    <div class="info"><h3 data-t="vipTitle">VIP-Club</h3><p data-t="vipText">Zusätzliche Vorteile je nach Status. Aktuelle Stufen und Bedingungen findest du beim Betreiber.</p></div>
-    <div class="info"><h3 data-t="shopTitle">Bonus-Shop</h3><p data-t="shopText">Informationen zu verfügbaren Extras und Teilnahmebedingungen findest du direkt im Bonus-Shop des Betreibers.</p></div>
-    <div class="info"><h3 data-t="eventsTitle">Turniere & Aktionen</h3><p data-t="eventsText">Entdecke den Aktionsbereich. Für jedes Angebot gelten die jeweiligen Teilnahmebedingungen.</p></div>
+    <div class="info"><h3 data-t="vipTitle">VIP-Club</h3><p data-t="vipText">Mehrere VIP-Stufen mit bis zu 20 % Cashback, persönlichen Geburtstagsboni, eigenem Manager und schnelleren Auszahlungen.</p></div>
+    <div class="info"><h3 data-t="shopTitle">Bonus-Shop</h3><p data-t="shopText">Gesammelte Punkte lassen sich jederzeit direkt gegen Freispiele, Bonusguthaben oder Lootboxen eintauschen.</p></div>
+    <div class="info"><h3 data-t="eventsTitle">Turniere & Aktionen</h3><p data-t="eventsText">Wöchentliche Slot-Turniere mit festen Preispools sowie zeitlich begrenzte Provider-Drops von Top-Studios.</p></div>
+  </div>
+</section>
+
+<!-- ================= GIVEAWAYS ================= -->
+<section class="view" id="view-giveaways">
+  <div class="section-head">
+    <h2 data-t="giveawaysTitle">Gewinnspiel</h2>
+    <span class="spire-prize-pill" data-t="giveawaysPrizePill">Täglich gratis · 10 € Guthaben</span>
+  </div>
+  <div class="spire-layout">
+    <aside class="spire-side">
+      <div class="spire-field">
+        <label for="spire-username" data-t="spireUserLabel">Casino-Benutzername</label>
+        <input type="text" class="spire-input" id="spire-username" maxlength="40" placeholder="Benutzername eingeben …" autocomplete="off">
+      </div>
+      <div class="spire-info-box">
+        <div class="spire-stat">
+          <small data-t="spireStageLabel">Stufe</small>
+          <strong id="spire-stage-value">0 / 15</strong>
+        </div>
+        <div class="spire-stat">
+          <small data-t="spireRewardLabel">Hauptgewinn</small>
+          <strong>10 €</strong>
+        </div>
+      </div>
+      <button type="button" class="primary" id="spire-start-btn" style="width:100%;justify-content:center">
+        <span data-t="spireStartBtn">Gratis starten</span>
+      </button>
+      <div class="spire-status" id="spire-status"></div>
+      <p class="spire-rules" data-t="spireRulesText">15 Reihen, jeweils 4 Felder (3 Treffer, 1 Niete). Erreichst du Reihe 15 ohne Fehlgriff, gewinnst du 10 € Casino-Guthaben. Ein Versuch pro Tag und Benutzername.</p>
+    </aside>
+    <div class="spire-board-wrap">
+      <div class="spire-board-head">
+        <div class="spire-board-title">
+          <span data-t="spireBoardTitle">Spire-Gewinnspiel</span>
+        </div>
+        <span class="eyebrow" id="spire-today-label"></span>
+      </div>
+      <div class="spire-grid" id="spire-grid" aria-label="Spire Spielfeld"></div>
+    </div>
   </div>
 </section>
 
@@ -1198,7 +1301,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <ul class="benefits">
       <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel1">Live-Chat: sofortige Hilfe bei dringenden Fragen</span></li>
       <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel2">E-Mail-Support: detaillierte Bearbeitung komplexer Anfragen</span></li>
-      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel3">FAQ-Bereich: umfassende Selbstbedienungs-Ressourcen</span></li>
+      <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel3">FAQ-Bereich: schnelle Antworten zu Einzahlungen, Bonus und Konto</span></li>
       <li><svg class="icon" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg><span data-t="supportChannel4">Telegram-Bot: direkte Hilfe unterwegs</span></li>
     </ul>
   </section>
@@ -1221,9 +1324,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="eyebrow">18+</div>
     <p data-t="safetyText">Glücksspiel kann süchtig machen und zu finanziellen Verlusten führen. Es ist keine Einkommensquelle. Spiele nicht mit Geld, das du für deine Lebenshaltung brauchst.</p>
     <p data-t="limits">Setze Zeit- und Geldlimits, mache Pausen und versuche nicht, Verluste durch weitere Einsätze zurückzugewinnen.</p>
-    <a class="link-button" href="https://www.check-dein-spiel.de/hilfe-fuer-spieler/" target="_blank" rel="noopener noreferrer">Check dein Spiel</a>
-    <br>
-    <a class="link-button" href="https://www.gambleaware.org/tools-and-support/" target="_blank" rel="noopener noreferrer">GambleAware</a>
+    <div class="safety-links">
+      <a class="link-button" href="https://www.check-dein-spiel.de/hilfe-fuer-spieler/" target="_blank" rel="noopener noreferrer">Check dein Spiel</a>
+      <a class="link-button" href="https://www.gambleaware.org/tools-and-support/" target="_blank" rel="noopener noreferrer">GambleAware</a>
+    </div>
     <p class="fine" data-t="helpNote"></p>
     <p class="fine" data-t="regionNote"></p>
   </section>
@@ -1240,9 +1344,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
   <div class="footer-guides">
     <span>Ratgeber:</span>
-    <a href="./einzahlungen/index.html">Einzahlungen &amp; Auszahlungen</a>
-    <a href="./bonus/index.html">250 % Bonus &amp; 600 Freispiele</a>
-    <a href="./spiele/index.html">13.000+ Slots &amp; 100+ Spieleanbieter</a>
+    <a href="./einzahlungen/">Einzahlungen &amp; Auszahlungen</a>
+    <a href="./bonus/">250 % Bonus &amp; 600 Freispiele</a>
+    <a href="./spiele/">13.000+ Slots &amp; 100+ Spieleanbieter</a>
   </div>
   <p class="footer-updated" id="footer-updated"></p>
   <p data-t="disclosure">Werbung · Casino-Verlinkungen können Provisionen erzeugen. Diese Seite informiert und leitet weiter; sie betreibt keine Casinospiele.</p>
@@ -1344,7 +1448,7 @@ const TEXT = {
   playNow: ["Jetzt spielen", "Play now"],
   warning: ["18+ · Bedingungen beachten. Glücksspiel kann süchtig machen.", "18+ · Terms apply. Gambling can be addictive."],
   heroBadge1: ["Kein Promo-Code nötig", "No promo code needed"],
-  heroBadge2: ["Krypto &lt; 1 Min.", "Crypto &lt; 1 min"],
+  heroBadge2: ["Non-Sticky Bonus", "Non-Sticky Bonus"],
   heroBadge3: ["24/7 Live-Chat", "24/7 Live Chat"],
   stickySub: ["13.000+ Slots · Krypto &lt; 1 Min.", "13,000+ slots · Crypto &lt; 1 min"],
   games: ["Spiele", "Games"],
@@ -1354,7 +1458,7 @@ const TEXT = {
   minDepositValue: ["ab 10 €", "from €10"],
   payoutCrypto: ["Krypto-Auszahlung &lt; 1 Min. (Solana)", "Crypto payout &lt; 1 min (Solana)"],
   categories: ["Slots entdecken", "Explore slots"],
-  categoriesEyebrow: ["Everything", "Everything"],
+  categoriesEyebrow: ["Kategorien", "Categories"],
   gameHeading: ["Spiele entdecken", "Explore games"],
   allGames: ["Alle Spiele", "All games"],
   allPaymentsLink: ["Alle 17 Zahlungsmethoden", "All 17 payment methods"],
@@ -1363,13 +1467,20 @@ const TEXT = {
   scoreReviews: ["auf Basis von 2.420+ Bewertungen", "based on 2,420+ reviews"],
   scoreChecked: ["Zuletzt geprüft: Dezember 2026", "Last checked: December 2026"],
   trustStripTitle: ["Spielersicherheit & Spielerschutz", "Player Safety & Protection"],
+  trustStripText: [
+    "Betrieb mit Curaçao-Lizenz (CGA), SSL-Verschlüsselung sowie eigenen Einzahlungs-, Verlust- und Zeitlimits direkt im Konto.",
+    "Operated under a Curaçao licence (CGA) with SSL encryption and self-set deposit, loss, and session limits in your account."
+  ],
   rtpSectionTitle: ["RTP-Werte im Überblick", "RTP Values at a Glance"],
   rtpSectionEyebrow: ["Return to Player", "Return to Player"],
   rtpTableGame: ["Spiel", "Game"],
   rtpTableProvider: ["Anbieter", "Provider"],
   rtpTableRtp: ["RTP", "RTP"],
   rtpTableVolatility: ["Volatilität", "Volatility"],
-  rtpNote: ["RTP bezeichnet die theoretische Rückzahlung über sehr viele Spielrunden. Einzelne Gewinne sind nicht garantiert.", "RTP describes theoretical returns over many rounds. Individual winnings are not guaranteed."],
+  rtpNote: [
+    "RTP bezeichnet die theoretische Rückzahlung über sehr viele Spielrunden. Einzelne Gewinne sind nicht garantiert.",
+    "RTP describes theoretical returns over many rounds. Individual winnings are not guaranteed."
+  ],
 
   /* Bonus section */
   bonusDetailTitle: ["Bonussystem im Detail", "Bonus System in Detail"],
@@ -1380,9 +1491,9 @@ const TEXT = {
     "Neukunden erhalten bis zu 250 % Bonus plus bis zu 600 Freispiele. Der Bonus wird automatisch gutgeschrieben, ganz <strong>ohne Promo-Code</strong>.",
     "New customers receive up to 250% bonus plus up to 600 free spins. The bonus is credited automatically with <strong>no promo code required</strong>."
   ],
-  bonusStep1Item1: ["Automatische Gutschrift", "Automatic credit"],
-  bonusStep1Item2: ["Keine Aktivierung nötig", "No activation required"],
-  bonusStep1Item3: ["Sofortige Echtgeld-Gewinnchancen", "Instant real-money winning chances"],
+  bonusStep1Item1: ["Ab 20 € Mindesteinzahlung", "From €20 minimum deposit"],
+  bonusStep1Item2: ["40x Umsatzbedingung", "40x wagering requirement"],
+  bonusStep1Item3: ["7 Tage Zeit zur Umsetzung", "7 days to complete wagering"],
   bonusStep2Tag: ["Freispiele", "Free Spins"],
   bonusStep2Title: ["Freispiele bis zu 600 FS", "Free Spins up to 600 FS"],
   bonusStep2Text: [
@@ -1397,15 +1508,15 @@ const TEXT = {
     "Weekly 50% reload cash, up to 180 free spins, and a VIP club with up to 20% cashback, birthday gifts, and prioritized payouts."
   ],
   bonusNote: [
-    "Umsatzbedingung: 40x. Nur qualifizierende Einsätze zählen. Berechnung, Ausschlüsse und Verfügbarkeit richten sich nach den Betreiberbedingungen. Rakeback und Boni garantieren keine Gewinne.",
-    "Wagering requirement: 40x. Only eligible bets count. Calculation, exclusions, and availability depend on operator terms. Rakeback and bonuses do not guarantee winnings."
+    "Umsatzbedingung: 40x. Nur qualifizierende Einsätze zählen.",
+    "Wagering requirement: 40x. Only eligible bets count."
   ],
 
   /* Registration */
   regTitle: ["Registrierung & Verifizierung", "Registration & Verification"],
   regEyebrow: ["In 4 Schritten", "In 4 steps"],
   regStep1Title: ["1. Website aufrufen", "1. Visit the website"],
-  regStep1Text: ["Offizielle Casino-Homepage öffnen und „Registrieren\" auswählen.", "Open the official casino homepage and select “Register”."],
+  regStep1Text: ["Offizielle Beef Casino Website öffnen und „Registrieren\" wählen – danach ist der Beef Casino Login jederzeit per E-Mail und Passwort möglich.", "Open the official Beef Casino website and select “Register” — your Beef Casino login is then ready anytime via email and password."],
   regStep2Title: ["2. Grunddaten", "2. Basic data"],
   regStep2Text: ["E-Mail-Adresse, sicheres Passwort und Benutzernamen festlegen.", "Set your email address, secure password, and username."],
   regStep3Title: ["3. Persönliche Angaben", "3. Personal details"],
@@ -1413,7 +1524,7 @@ const TEXT = {
   regStep4Title: ["4. Verifizierung", "4. Verification"],
   regStep4Text: ["Bestätigungscode aus der E-Mail eingeben und Ausweisdokument hochladen.", "Enter the confirmation code from your email and upload your ID document."],
   regNoteTitle: ["Hinweis", "Note"],
-  regNoteText: ["Nach der Registrierung erhältst du Zugang zu Demo-Versionen und zur Berechtigung für den Willkommensbonus.", "After registration, you get access to demo versions and eligibility for the welcome bonus."],
+  regNoteText: ["Nach der Registrierung lassen sich Slots im Demo-Modus testen und der Willkommensbonus direkt nutzen.", "After registering, you can test slots in demo mode and claim the welcome bonus right away."],
 
   /* Cons / Nachteile */
   consTitle: ["Nachteile im Überblick", "Drawbacks at a Glance"],
@@ -1460,32 +1571,32 @@ const TEXT = {
   ],
   more: ["Mehr erfahren", "Learn more"],
   payments: ["Zahlungsoptionen", "Payment options"],
-  providerHeading: ["Bekannte Spieleanbieter", "Well-known game providers"],
+  providerHeading: ["Verfügbare Spieleanbieter", "Available game providers"],
   liveTitle: ["Live-Casino", "Live casino"],
   liveText: [
-    "Roulette, Blackjack und Baccarat mit Live-Dealern. Tische und Spielregeln findest du direkt beim Betreiber.<br><span class=\"live-badge\"><span class=\"live-dot\" aria-hidden=\"true\"></span>11 Spieler aktiv</span>",
-    "Roulette, blackjack and baccarat with live dealers. Find tables and rules with the operator.<br><span class=\"live-badge\"><span class=\"live-dot\" aria-hidden=\"true\"></span>11 players active</span>"
+    "Roulette, Blackjack, Baccarat und Game-Shows mit echten Dealern rund um die Uhr – inklusive deutschsprachiger und High-Roller-Tische.<br><span class=\"live-badge\"><span class=\"live-dot\" aria-hidden=\"true\"></span>11 Spieler aktiv</span>",
+    "Roulette, blackjack, baccarat, and game shows with real dealers 24/7, including localized and high-limit tables.<br><span class=\"live-badge\"><span class=\"live-dot\" aria-hidden=\"true\"></span>11 players active</span>"
   ],
   mobileTitle: ["Auch unterwegs", "On the go"],
   mobileText: [
-    "Diese Übersicht passt sich Smartphone, Tablet und Desktop an. Mit einem Klick gelangst du zum Casino.",
-    "This overview adapts to smartphones, tablets and desktops. Access the casino with a click."
+    "Alle 13.000+ Slots, Live-Tische und Krypto-Einzahlungen laufen direkt im mobilen Browser ohne App-Download.",
+    "All 13,000+ slots, live tables, and crypto deposits run directly in your mobile browser with no app download required."
   ],
   shopTitle: ["Bonus-Shop", "Bonus shop"],
   shopText: [
-    "Informationen zu verfügbaren Extras und Teilnahmebedingungen findest du direkt im Bonus-Shop des Betreibers.",
-    "Find available extras and participation terms in the operator's bonus shop."
+    "Gesammelte Punkte lassen sich jederzeit direkt gegen Freispiele, Bonusguthaben oder Lootboxen eintauschen.",
+    "Collected points can be exchanged directly for free spins, bonus funds, or reward boxes at any time."
   ],
 
   /* Sport feature */
   sportLabel: ["Sportwetten", "Sports betting"],
   sportTitle: ["Die besten Quoten für Sportwetten", "The best odds for sports betting"],
   sportText: [
-    "Fußball, Tennis, Basketball und weitere Sportarten entdecken. Aktuelle Quoten, Pre-Match und Live-Märkte findest du direkt bei Beef Casino.",
-    "Explore football, tennis, basketball and more. Find current odds, pre-match and live markets at Beef Casino."
+    "Über 25 Sportarten von Fußball, Basketball, Eishockey und Tennis bis hin zu E-Sports, Formel 1, Kampfsport, Darts, American Football, Handball, Golf, Biathlon und virtuellem Sport – inklusive Pre-Match- und Live-Märkten.",
+    "Over 25 sports from football, basketball, ice hockey, and tennis to eSports, Formula 1, MMA, darts, American football, handball, golf, biathlon, and virtual sports — with pre-match and live markets."
   ],
   sportButton: ["Zu den besten Quoten", "Get the best odds"],
-  sportNote: ["Quoten können sich ändern. Gewinne sind nicht garantiert.", "Odds can change. Winnings are not guaranteed."],
+  sportNote: ["Quoten variieren je nach Spielverlauf; ein Gewinn ist nicht garantiert. 18+.", "Odds vary during play; winnings are not guaranteed. 18+."],
   sportWidgetTitle: ["Sportwetten & Live-Quoten", "Sports Betting & Live Odds"],
   allSports: ["Alle Sportwetten ansehen", "View All Sports Betting"],
   preMatchTitle: ["Pre-Match", "Pre-Match"],
@@ -1493,7 +1604,7 @@ const TEXT = {
   liveBetTitle: ["Live-Wetten", "Live betting"],
   liveBet: ["Während des Spiels können sich Quoten und verfügbare Märkte schnell ändern.", "Odds and available markets can change quickly during an event."],
   oddsTitle: ["Quoten vergleichen", "Compare odds"],
-  odds: ["Vergleiche identische Ereignisse und Wettmärkte. Beachte Abrechnungsregeln und Limits.", "Compare identical events and markets. Check settlement rules and limits."],
+  odds: ["Große Auswahl von Fußball, Eishockey und Basketball bis zu Nischensportarten wie Snooker, Futsal, Radfahren oder Wasserball – Limits und Abrechnung gelten pro Markt.", "Wide coverage from football, ice hockey, and basketball to niche sports like snooker, futsal, cycling, or water polo — market limits and settlement rules apply."],
 
   /* Sport attribution */
   sportAttributionDe: ["Spielstände bereitgestellt von", "Standings provided by"],
@@ -1505,19 +1616,19 @@ const TEXT = {
   bonus: ["Bonus & Aktionen", "Bonuses & Promotions"],
   bonusTitle: ["Dein Einstieg bei Beef Casino", "Your start at Beef Casino"],
   bonusText: [
-    "Sichere dir bis zu 250 % Bonus + bis zu 600 Freispiele, ganz <strong>ohne Promo-Code</strong>. Umfang, Fristen und Umsatzbedingungen findest du direkt auf der Casino-Website.",
-    "Claim up to 250% bonus + up to 600 free spins with <strong>no promo code required</strong>. Find details, deadlines and wagering terms on the casino website."
+    "Sichere dir bis zu 250 % Bonus + bis zu 600 Freispiele, ganz <strong>ohne Promo-Code</strong>. Der Bonus greift ab 20 € Einzahlung (40x Umsatz, 7 Tage Zeit) und wird automatisch gutgeschrieben.",
+    "Claim up to 250% bonus + up to 600 free spins with <strong>no promo code required</strong>. Available from a €20 deposit (40x wagering, 7 days) and credited automatically."
   ],
   bonusButton: ["Angebot ansehen", "View offer"],
   vipTitle: ["VIP-Club", "VIP club"],
   vipText: [
-    "Zusätzliche Vorteile je nach Status. Aktuelle Stufen und Bedingungen findest du beim Betreiber.",
-    "Additional benefits depending on status. Find current tiers and terms with the operator."
+    "Mehrere VIP-Stufen mit bis zu 20 % Cashback, persönlichen Geburtstagsboni, eigenem Manager und schnelleren Auszahlungen.",
+    "Multiple VIP tiers offering up to 20% cashback, birthday bonuses, a dedicated manager, and prioritized withdrawals."
   ],
   eventsTitle: ["Turniere & Aktionen", "Tournaments & Promotions"],
   eventsText: [
-    "Entdecke den Aktionsbereich. Für jedes Angebot gelten die jeweiligen Teilnahmebedingungen.",
-    "Explore the promotions section. Individual participation terms apply."
+    "Wöchentliche Slot-Turniere mit festen Preispools sowie zeitlich begrenzte Provider-Drops von Top-Studios.",
+    "Weekly slot tournaments with fixed prize pools alongside limited-time provider drops from top studios."
   ],
   empty: [
     "Keine passenden Titel in dieser Auswahl. Den vollständigen Katalog findest du direkt im Casino.",
@@ -1538,7 +1649,7 @@ const TEXT = {
   supportChannelsTitle: ["Support-Kanäle", "Support Channels"],
   supportChannel1: ["Live-Chat: sofortige Hilfe bei dringenden Fragen", "Live chat: instant help for urgent questions"],
   supportChannel2: ["E-Mail-Support: detaillierte Bearbeitung komplexer Anfragen", "Email support: detailed handling of complex requests"],
-  supportChannel3: ["FAQ-Bereich: umfassende Selbstbedienungs-Ressourcen", "FAQ section: comprehensive self-service resources"],
+  supportChannel3: ["FAQ-Bereich: schnelle Antworten zu Einzahlungen, Bonus und Konto", "FAQ section: quick answers on deposits, bonuses, and your account"],
   supportChannel4: ["Telegram-Bot: direkte Hilfe unterwegs", "Telegram bot: direct help on the go"],
   siteContactEyebrow: ["Webseiten-Kontakt", "Website Contact"],
   siteContactTitle: ["Support-E-Mail dieser Seite", "Support Email for This Site"],
@@ -1584,10 +1695,10 @@ const TEXT = {
     "Verfügbar sind unter anderem Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay sowie Krypto-Währungen wie Bitcoin, Solana, XRP und USDT. Auszahlungen dauern je nach Methode weniger als 1 Minute (Krypto) bis zu 42 Stunden (Banktransfer).",
     "Available methods include Visa, Mastercard, BLIK, Skrill, Neteller, Paysafecard, Trustly, Apple Pay, Google Pay, and cryptocurrencies such as Bitcoin, Solana, XRP, and USDT. Withdrawals take from under 1 minute (crypto) up to 42 hours (bank transfer), depending on the method."
   ],
-  faq4q: ["Ist Beef Casino in Deutschland legal?", "Is Beef Casino legal in Germany?"],
+  faq4q: ["Ist Beef Casino lizenziert?", "Is Beef Casino licensed?"],
   faq4a: [
-    "Beef Casino operiert unter einer Curaçao-Lizenz. Eine deutsche Glücksspiellizenz (GGL) liegt nicht vor. Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland.",
-    "Beef Casino operates under a Curaçao license. A German gambling license (GGL) is not available. Check the legality in your country of residence before use."
+    "Bei Beef Casino liegt eine Curaçao-Lizenz vor (keine deutsche GGL-Lizenz). Prüfe vor der Nutzung die Zulässigkeit in deinem Wohnsitzland.",
+    "Beef Casino holds a Curaçao licence (no German GGL licence). Check the legality in your country of residence before use."
   ],
   faq5q: ["Gibt es bei Beef Casino regelmäßige Turniere?", "Are there regular tournaments at Beef Casino?"],
   faq5a: [
@@ -1608,6 +1719,19 @@ const TEXT = {
   faq8a: [
     "Auszahlungen dauern je nach Methode <strong>weniger als 1 Minute (Krypto)</strong> bis zu <strong>42 Stunden (Banktransfer)</strong>. Kryptowährungen wie <strong>Solana</strong>, <strong>XRP</strong>, <strong>Stellar</strong> oder <strong>USDT (TRC20)</strong> werden in der Regel in unter einer Minute bestätigt.",
     "Withdrawals take from <strong>under 1 minute (crypto)</strong> up to <strong>42 hours (bank transfer)</strong>, depending on the method. Cryptocurrencies such as <strong>Solana</strong>, <strong>XRP</strong>, <strong>Stellar</strong>, or <strong>USDT (TRC20)</strong> are usually confirmed in under a minute."
+  ],
+
+  /* Giveaways */
+  giveawaysTitle: ["Gewinnspiel", "Giveaways"],
+  giveawaysPrizePill: ["Täglich gratis · 10 € Guthaben", "Free daily · €10 balance"],
+  spireUserLabel: ["Casino-Benutzername", "Casino username"],
+  spireStageLabel: ["Stufe", "Stage"],
+  spireRewardLabel: ["Hauptgewinn", "Top prize"],
+  spireStartBtn: ["Gratis starten", "Start for free"],
+  spireBoardTitle: ["Spire-Gewinnspiel", "Spire Giveaway"],
+  spireRulesText: [
+    "15 Reihen, jeweils 4 Felder (3 Treffer, 1 Niete). Erreichst du Reihe 15 ohne Fehlgriff, gewinnst du 10 € Casino-Guthaben. Ein Versuch pro Tag und Benutzername.",
+    "15 rows with 4 tiles each (3 safe, 1 miss). Reach row 15 without hitting a miss to win €10 casino balance. One free attempt per day per username."
   ],
 
   /* Social proof template (uses __N__ placeholder) */
@@ -1690,6 +1814,7 @@ const VIEW_TITLES = {
   games: "Spiele & 13.000+ Slots | Beef Casino 2026",
   sport: "Sportwetten & Live-Quoten | Beef Casino 2026",
   facts: "Casino-Daten & 17 Zahlungsmethoden | Beef Casino 2026",
+  giveaways: "Gewinnspiel & Giveaways | Beefcasino.me",
   bonus: "Bis zu 250 % Bonus + 600 Freispiele | Beef Casino 2026",
   support: "Support & Kontakt | Beefcasino.me",
   safety: "Spielerschutz & Verantwortung | Beefcasino.me"
@@ -1806,6 +1931,7 @@ function navigation() {
     ["sport", "sport", "Sportwetten", "Sports betting"],
     ["bonus", "gift", "Bonus & Rakeback", "Bonus & rakeback"],
     ["facts", "facts", "Casino-Daten", "Casino facts"],
+    ["giveaways", "trophy", "Gewinnspiel", "Giveaways"],
     ["tools-group", "tools", "Weitere Tools", "More tools"],
     ["support", "chat", "Support", "Support"],
     ["safety", "shield", "Spielerschutz", "Safer gambling"]
@@ -2305,8 +2431,8 @@ function facts() {
 
   document.getElementById("reliability-text").textContent =
     localizedConfigText(supplied.reliabilityText, de
-      ? "Prüfe Lizenzangaben und Nachweise direkt beim Betreiber. Ein Logo allein ist kein Nachweis."
-      : "Check licence information and evidence with the operator. A logo alone is not proof.");
+      ? "Alle Angaben basieren auf redaktioneller Prüfung der Betreiber- und Lizenzinformationen (Curaçao). Maßgeblich bleiben stets die aktuellen Bedingungen sowie die gesetzliche Zulässigkeit im eigenen Wohnsitzland."
+      : "All details are based on an editorial review of operator and licence information (Curaçao). Current operator terms and local gambling regulations in your country of residence always apply.");
 }
 
 function rakebackText() {
@@ -2505,6 +2631,13 @@ function render() {
     search.setAttribute("aria-label", search.placeholder);
   }
 
+  const spireUser = document.getElementById("spire-username");
+  if (spireUser) {
+    spireUser.placeholder = lang === "de"
+      ? "Benutzername eingeben …"
+      : "Enter username …";
+  }
+
   navigation();
   categories();
   games();
@@ -2518,6 +2651,7 @@ function render() {
   facts();
   renderSafetyTools();
   renderFooterUpdated();
+  if (typeof renderSpireGame === "function") renderSpireGame();
 
   bindCasinoLinks();
   bindViews();
@@ -2694,6 +2828,268 @@ function setupButtonPress() {
   });
 }
 
+/* ---------- SPIRE GIVEAWAY GAME (15 Reihen, 4 Spalten, 1× täglich) ---------- */
+const SPIRE_ROWS = 15;
+const SPIRE_COLS = 4;
+const SPIRE_STORAGE_KEY = "beef-spire-daily-v1";
+
+function spireTodayKey() {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, "0");
+  const d = String(now.getDate()).padStart(2, "0");
+  return y + "-" + m + "-" + d;
+}
+
+function spireRandomCol() {
+  if (window.crypto && window.crypto.getRandomValues) {
+    const arr = new Uint32Array(1);
+    window.crypto.getRandomValues(arr);
+    return arr[0] % SPIRE_COLS;
+  }
+  return Math.floor(Math.random() * SPIRE_COLS);
+}
+
+function loadSpireStore() {
+  try {
+    const raw = localStorage.getItem(SPIRE_STORAGE_KEY);
+    const parsed = raw ? JSON.parse(raw) : null;
+    if (parsed && parsed.date === spireTodayKey() && parsed.users && typeof parsed.users === "object") {
+      return parsed;
+    }
+  } catch {}
+  return { date: spireTodayKey(), users: {}, devicePlayed: false, lastUser: "" };
+}
+
+function saveSpireStore(store) {
+  try {
+    localStorage.setItem(SPIRE_STORAGE_KEY, JSON.stringify(store));
+  } catch {}
+}
+
+function spireBombForRow(state, rowIndex) {
+  if (state.bombs && Number.isInteger(state.bombs[rowIndex])) {
+    return state.bombs[rowIndex];
+  }
+  return spireRandomCol();
+}
+
+let spireRuntime = null;
+
+function createFreshSpireRun(username) {
+  const bombs = {};
+  for (let r = 0; r < SPIRE_ROWS; r++) bombs[r] = spireRandomCol();
+  return {
+    date: spireTodayKey(),
+    username: username,
+    step: 0,
+    status: "playing",
+    picks: [],
+    bombs: bombs
+  };
+}
+
+function renderSpireGame() {
+  const grid = document.getElementById("spire-grid");
+  const statusEl = document.getElementById("spire-status");
+  const stageEl = document.getElementById("spire-stage-value");
+  const userInput = document.getElementById("spire-username");
+  const startBtn = document.getElementById("spire-start-btn");
+  const todayLabel = document.getElementById("spire-today-label");
+  if (!grid || !statusEl || !stageEl || !userInput || !startBtn) return;
+
+  const today = spireTodayKey();
+  if (todayLabel) todayLabel.textContent = today.split("-").reverse().join(".");
+
+  const store = loadSpireStore();
+  if (!spireRuntime && store.lastUser && store.users[store.lastUser.toLowerCase()]) {
+    spireRuntime = store.users[store.lastUser.toLowerCase()];
+  }
+  if (spireRuntime && !userInput.value && spireRuntime.username) {
+    userInput.value = spireRuntime.username;
+  }
+
+  const active = spireRuntime;
+  const isPlaying = Boolean(active && active.status === "playing");
+  const isWon = Boolean(active && active.status === "won");
+  const isLost = Boolean(active && active.status === "lost");
+  const currentStep = active ? active.step : 0;
+
+  stageEl.textContent = currentStep + " / " + SPIRE_ROWS;
+  userInput.disabled = isPlaying || isWon || isLost;
+  startBtn.disabled = isPlaying || isWon || isLost || store.devicePlayed;
+
+  if (store.devicePlayed && active) {
+    startBtn.querySelector("span").textContent = lang === "de" ? "Heute bereits gespielt" : "Already played today";
+  } else if (isPlaying) {
+    startBtn.querySelector("span").textContent = lang === "de" ? "Runde läuft …" : "Round active …";
+  } else {
+    startBtn.querySelector("span").textContent = t("spireStartBtn");
+  }
+
+  statusEl.className = "spire-status" + (isWon ? " win" : isLost ? " lose" : "");
+  if (!active) {
+    statusEl.textContent = lang === "de"
+      ? "Gib deinen Casino-Benutzernamen ein und starte deine kostenlose Tagesrunde."
+      : "Enter your casino username and start your free daily round.";
+  } else if (isPlaying) {
+    statusEl.textContent = lang === "de"
+      ? "Reihe " + (currentStep + 1) + " von " + SPIRE_ROWS + ": Wähle eines der 4 Felder."
+      : "Row " + (currentStep + 1) + " of " + SPIRE_ROWS + ": Pick one of the 4 tiles.";
+  } else if (isWon) {
+    statusEl.textContent = lang === "de"
+      ? "Alle 15 Reihen geschafft (" + active.username + ")! Gewinn: 10 € Casino-Guthaben. Nächster Versuch morgen."
+      : "All 15 rows cleared (" + active.username + ")! Prize: €10 casino balance. Next attempt tomorrow.";
+  } else {
+    statusEl.textContent = lang === "de"
+      ? "Niete getroffen in Reihe " + (currentStep + 1) + " (" + active.username + "). Morgen wartet ein neuer Gratisversuch."
+      : "Missed on row " + (currentStep + 1) + " (" + active.username + "). Come back tomorrow for a new free try.";
+  }
+
+  const arrowsSvg = '<span class="spire-arrows" aria-hidden="true">' +
+    '<svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>' +
+    '<svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>' +
+    '<svg viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>' +
+    '</span>';
+  const bombSvg = '<svg class="spire-bomb-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="10" r="6"/><path d="M9 16v3h6v-3M10 10h.01M14 10h.01M10 14h4"/></svg>';
+
+  grid.replaceChildren();
+  for (let row = SPIRE_ROWS - 1; row >= 0; row--) {
+    const rowEl = document.createElement("div");
+    const isCurrentRow = isPlaying && row === currentStep;
+    const isFinishedRow = active && (row < currentStep || (isLost && row === currentStep));
+    rowEl.className = "spire-row" +
+      (isCurrentRow ? " is-active" : "") +
+      (isFinishedRow ? " is-done" : "") +
+      (row === SPIRE_ROWS - 1 ? " is-top" : "");
+
+    const stepEl = document.createElement("div");
+    stepEl.className = "spire-step";
+    stepEl.textContent = "#" + (row + 1);
+    rowEl.append(stepEl);
+
+    const bombCol = active && isFinishedRow ? spireBombForRow(active, row) : -1;
+    const pickedCol = active && Number.isInteger(active.picks[row]) ? active.picks[row] : -1;
+
+    for (let col = 0; col < SPIRE_COLS; col++) {
+      const tile = document.createElement("button");
+      tile.type = "button";
+      tile.className = "spire-tile";
+      tile.disabled = !isCurrentRow;
+      tile.setAttribute("aria-label", (lang === "de" ? "Reihe " : "Row ") + (row + 1) + ", " + (lang === "de" ? "Feld " : "Tile ") + (col + 1));
+
+      if (row === SPIRE_ROWS - 1 && col === 0 && !isFinishedRow) {
+        const badge = document.createElement("span");
+        badge.className = "spire-top-badge";
+        badge.textContent = "10 €";
+        tile.append(badge);
+      }
+
+      if (isFinishedRow) {
+        if (col === bombCol) {
+          tile.classList.add("is-bomb");
+          if (pickedCol === col) tile.classList.add("is-picked");
+          tile.innerHTML = bombSvg;
+        } else {
+          tile.classList.add("is-safe");
+          if (pickedCol === col) tile.classList.add("is-picked");
+          tile.innerHTML = arrowsSvg;
+        }
+      }
+
+      if (isCurrentRow) {
+        tile.addEventListener("click", () => handleSpirePick(row, col));
+      }
+      rowEl.append(tile);
+    }
+    grid.append(rowEl);
+  }
+}
+
+function handleSpirePick(row, col) {
+  if (!spireRuntime || spireRuntime.status !== "playing" || spireRuntime.step !== row) return;
+
+  const bombCol = spireBombForRow(spireRuntime, row);
+  spireRuntime.picks[row] = col;
+
+  if (col === bombCol) {
+    spireRuntime.status = "lost";
+  } else if (row + 1 >= SPIRE_ROWS) {
+    spireRuntime.step = SPIRE_ROWS;
+    spireRuntime.status = "won";
+  } else {
+    spireRuntime.step = row + 1;
+  }
+
+  const store = loadSpireStore();
+  store.date = spireTodayKey();
+  store.devicePlayed = true;
+  store.lastUser = spireRuntime.username;
+  store.users[spireRuntime.username.toLowerCase()] = {
+    date: spireRuntime.date,
+    username: spireRuntime.username,
+    step: spireRuntime.step,
+    status: spireRuntime.status,
+    picks: spireRuntime.picks,
+    bombs: spireRuntime.bombs
+  };
+  saveSpireStore(store);
+
+  if (spireRuntime.status === "won") {
+    trackEvent("spire_giveaway_win", { username: spireRuntime.username });
+  } else if (spireRuntime.status === "lost") {
+    trackEvent("spire_giveaway_loss", { step: row + 1 });
+  }
+
+  renderSpireGame();
+}
+
+function setupSpireGame() {
+  const startBtn = document.getElementById("spire-start-btn");
+  const userInput = document.getElementById("spire-username");
+  if (!startBtn || !userInput) return;
+
+  startBtn.addEventListener("click", () => {
+    const rawName = (userInput.value || "").trim();
+    if (rawName.length < 2) {
+      notify(lang === "de"
+        ? "Bitte zuerst einen Casino-Benutzernamen (mind. 2 Zeichen) eingeben."
+        : "Please enter a casino username first (at least 2 characters).");
+      userInput.focus();
+      return;
+    }
+
+    const store = loadSpireStore();
+    const key = rawName.toLowerCase();
+    if (store.devicePlayed || store.users[key]) {
+      if (store.users[key]) spireRuntime = store.users[key];
+      notify(lang === "de"
+        ? "Du hast heute bereits teilgenommen. Morgen gibt es einen neuen Versuch."
+        : "You already played today. Try again tomorrow.");
+      renderSpireGame();
+      return;
+    }
+
+    spireRuntime = createFreshSpireRun(rawName);
+    store.date = spireTodayKey();
+    store.devicePlayed = true;
+    store.lastUser = rawName;
+    store.users[key] = {
+      date: spireRuntime.date,
+      username: spireRuntime.username,
+      step: 0,
+      status: "playing",
+      picks: [],
+      bombs: spireRuntime.bombs
+    };
+    saveSpireStore(store);
+    trackEvent("spire_giveaway_start", { username: rawName });
+    renderSpireGame();
+  });
+
+  renderSpireGame();
+}
+
 loadLogo();
 render();
 initialViewFromHash();
@@ -2702,6 +3098,7 @@ setupSupportEmailCopy();
 setupFreeSpinsCalc();
 setupStickyMobileCta();
 setupButtonPress();
+setupSpireGame();
 
 if (!window.BEEF_CONFIG) {
   notify(lang === "de"

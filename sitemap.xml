@@ -1,32 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
     <loc>https://beefcasino.me/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/Beefcasino.png</image:loc>
+      <image:title>Beef Casino Logo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/bonus.webp</image:loc>
+      <image:title>Beef Casino Bonus ohne Promo-Code</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/sportwetten.webp</image:loc>
+      <image:title>Beef Casino Sportwetten</image:title>
+    </image:image>
   </url>
 
   <url>
     <loc>https://beefcasino.me/einzahlungen/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://beefcasino.me/bonus/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/bonus.webp</image:loc>
+      <image:title>Beef Casino 250 Prozent Bonus und 600 Freispiele</image:title>
+    </image:image>
   </url>
 
   <url>
     <loc>https://beefcasino.me/spiele/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/L-E-B-A-N-D-I-T.png</image:loc>
+      <image:title>Le Bandit Slot bei Beef Casino</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/G-A-T-E-S-O-F-O-L-Y-M-P-U-S.png</image:loc>
+      <image:title>Gates of Olympus Slot bei Beef Casino</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/divine-fortune.webp</image:loc>
+      <image:title>Divine Fortune Slot bei Beef Casino</image:title>
+    </image:image>
   </url>
 
 </urlset>

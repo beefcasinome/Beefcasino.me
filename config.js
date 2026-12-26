@@ -148,8 +148,8 @@ window.BEEF_CONFIG = {
   },
 
   reliabilityText: {
-    de: "Prüfe Betreiber, Lizenzangaben und die Zulässigkeit der konkreten Website in deinem Wohnsitzland. Ein Logo oder ein angegebener Sicherheitsindex ist allein kein Nachweis einer Glücksspielerlaubnis.",
-    en: "Check the operator, licence information and legality of the specific website in your country. A logo or stated safety index alone does not establish gambling authorisation."
+    de: "Alle Angaben basieren auf redaktioneller Prüfung der Betreiber- und Lizenzinformationen (Curaçao). Maßgeblich bleiben stets die aktuellen Bedingungen sowie die gesetzliche Zulässigkeit im eigenen Wohnsitzland.",
+    en: "All details are based on an editorial review of operator and licence information (Curaçao). Current operator terms and local gambling regulations in your country of residence always apply."
   },
 
   debugExtras: false
