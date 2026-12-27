@@ -7,13 +7,13 @@
 
 window.BEEF_CONFIG = {
   /* ═══════════════════════════════════════════════════════════════
-   * CASINO-URLS – BITTE GENAU LESEN
+   * CASINO-URLS: BITTE GENAU LESEN
    * ═══════════════════════════════════════════════════════════════
    *
    * casinoUrl    = HAUPT-URL. Wird verwendet für:
    *                Hero-Button, "Spielen", Game-Cards, Payment-Logos,
    *                Provider, Kategorien, Sport-Widget, "Jetzt spielen",
-   *                "Zum Casino-Support" – ALSO ALLES außer dem Easter Egg.
+   *                "Zum Casino-Support", also ALLES außer dem Easter Egg.
    *
    * altCasinoUrl = NUR für den Easter Egg (5× Klick auf die
    *                Überschrift "Registrierung & Verifizierung").
