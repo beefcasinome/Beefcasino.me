@@ -152,5 +152,8 @@ window.BEEF_CONFIG = {
     en: "All details are based on an editorial review of operator and licence information (Curaçao). Current operator terms and local gambling regulations in your country of residence always apply."
   },
 
+  /* Optional: Google Apps Script Web-App-URL für die Live-Gewinnspiel-Tabelle */
+  spireSheetUrl: "https://script.google.com/macros/s/AKfycbxn4wTYBchMoFcAP5VlzCmFLOe3doAb60AG29V1Pw7ExKeLqq5iVBt_QlZr_VQbNOdi/exec",
+
   debugExtras: false
 };

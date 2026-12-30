@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
 
   <url>
     <loc>https://beefcasino.me/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/"/>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -22,26 +26,25 @@
   </url>
 
   <url>
-    <loc>https://beefcasino.me/einzahlungen/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <loc>https://beefcasino.me/en/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/"/>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
-    <loc>https://beefcasino.me/bonus/</loc>
-    <lastmod>2026-12-26</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
     <image:image>
-      <image:loc>https://beefcasino.me/images/bonus.webp</image:loc>
-      <image:title>Beef Casino 250 Prozent Bonus und 600 Freispiele</image:title>
+      <image:loc>https://beefcasino.me/images/Beefcasino.png</image:loc>
+      <image:title>Beef Casino Logo</image:title>
     </image:image>
   </url>
 
   <url>
     <loc>https://beefcasino.me/spiele/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/spiele/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/spiele/"/>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -56,6 +59,160 @@
       <image:loc>https://beefcasino.me/images/divine-fortune.webp</image:loc>
       <image:title>Divine Fortune Slot bei Beef Casino</image:title>
     </image:image>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/games/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/spiele/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/games/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/spiele/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/sportwetten/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/sportwetten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/sports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/sportwetten/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/sports/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/sportwetten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/sports/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/sportwetten/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/bonus/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/bonus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/bonus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/bonus/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://beefcasino.me/images/bonus.webp</image:loc>
+      <image:title>Beef Casino 250 Prozent Bonus und 600 Freispiele</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/bonus/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/bonus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/bonus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/bonus/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/einzahlungen/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/einzahlungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/payments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/einzahlungen/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/payments/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/einzahlungen/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/payments/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/einzahlungen/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/casino-daten/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/casino-daten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/casino-facts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/casino-daten/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/casino-facts/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/casino-daten/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/casino-facts/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/casino-daten/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/gewinnspiel/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/gewinnspiel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/giveaways/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/gewinnspiel/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/giveaways/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/gewinnspiel/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/giveaways/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/gewinnspiel/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/support/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/support/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/support/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/support/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/support/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/support/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/spielerschutz/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/spielerschutz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/safer-gambling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/spielerschutz/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://beefcasino.me/en/safer-gambling/</loc>
+    <xhtml:link rel="alternate" hreflang="de" href="https://beefcasino.me/spielerschutz/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://beefcasino.me/en/safer-gambling/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://beefcasino.me/spielerschutz/"/>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 
 </urlset>
